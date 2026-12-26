@@ -836,7 +836,11 @@
    "https://github.com/lemomo-ai/lemo-opuscar",
    "https://lemomo-ai.github.io/lemo-opuscar/"
   ],
-  "checked": "2026-12-24"
+  "checked": "2026-12-24",
+  "heads_up": {
+   "vi": "Mỗi lần làm phim, skill tải lệnh và code mới nhất của tác giả về rồi chạy theo.",
+   "en": "For every film the skill downloads the author's newest instructions and code, then follows them."
+  }
  },
  {
   "id": "godgod126-86-styles-in-motion",
@@ -1720,7 +1724,11 @@
   "evidence": [
    "https://github.com/nexu-io/html-video"
   ],
-  "checked": "2026-12-24"
+  "checked": "2026-12-24",
+  "heads_up": {
+   "vi": "App studio cho Qoder, Copilot, Trae và Windsurf chạy mà không hỏi quyền.",
+   "en": "The studio app lets Qoder, Copilot, Trae and Windsurf act without asking permission."
+  }
  },
  {
   "id": "remocn",
@@ -1765,7 +1773,11 @@
    "https://remocn.dev/",
    "https://github.com/Remocn/remocn"
   ],
-  "checked": "2026-12-24"
+  "checked": "2026-12-24",
+  "heads_up": {
+   "vi": "Những gì trợ lý tìm trong kho Remocn được hãng lưu lại.",
+   "en": "What the assistant searches for in the Remocn library is stored by the maker."
+  }
  },
  {
   "id": "scenes-design",
@@ -2130,12 +2142,12 @@
    "3d",
    "showreel"
   ],
-  "size": "2,313 videos, 469 with the creator's own prompt; the rest are guessed from the frames and labelled so",
+  "size": "2,313 videos, 173 with the creator's own prompt; the rest are guessed from the frames and labelled so",
   "license": "MIT",
   "reuse_terms": "MIT covers the repository; the videos come from posts on X",
   "can_adapt": false,
   "price": "free",
-  "stars": 164,
+  "stars": 196,
   "last_update": "2026-12-23",
   "language": [
    "en",
@@ -2146,13 +2158,13 @@
    "Claude Opus 5.6"
   ],
   "summary": {
-   "vi": "Danh sách lớn nhất về Opus 5.6: 2.313 video từ X, video nào cũng có prompt. 469 prompt là của chính tác giả; số còn lại do kho suy ra từ khung hình và có ghi rõ.",
-   "en": "The largest Opus 5.6 list: 2,313 videos from X, each with a prompt. 469 prompts are the creators' own; the rest were guessed from the frames and are labelled as such."
+   "vi": "Danh sách lớn nhất về Opus 5.6: 2.313 video từ X, video nào cũng có prompt. 173 prompt là của chính tác giả; số còn lại do kho suy ra từ khung hình và có ghi rõ.",
+   "en": "The largest Opus 5.6 list: 2,313 videos from X, each with a prompt. 173 prompts are the creators' own; the rest were guessed from the frames and are labelled as such."
   },
   "evidence": [
    "https://github.com/KinGao294/awesome-opus5-6-videos"
   ],
-  "checked": "2026-12-24"
+  "checked": "2026-12-27"
  },
  {
   "id": "yihui-awesome-opus5-6-videos",
@@ -2283,51 +2295,6 @@
   },
   "evidence": [
    "https://github.com/fengyiqicoder/awesome-opus-5.6"
-  ],
-  "checked": "2026-12-24"
- },
- {
-  "id": "jackchen-awesome-claude-opus-5-6-videos",
-  "kind": "prompt-repo",
-  "name": "Awesome Claude Opus 5.6 Videos (JackChen)",
-  "url": "https://github.com/JackChen-me/awesome-claude-opus-5.6-videos",
-  "repo": "JackChen-me/awesome-claude-opus-5.6-videos",
-  "author": "JackChen-me",
-  "official": false,
-  "agents": [
-   "claude"
-  ],
-  "engines": [
-   "mixed"
-  ],
-  "focus": [
-   "general",
-   "showreel",
-   "launch-video",
-   "3d"
-  ],
-  "size": "65 videos, 17 with the creator's own prompt",
-  "license": "CC0-1.0",
-  "reuse_terms": "Each video credits its creator and links to the original post",
-  "can_adapt": false,
-  "price": "free",
-  "stars": 3,
-  "last_update": "2026-12-24",
-  "language": [
-   "en",
-   "zh",
-   "ja"
-  ],
-  "notability": "Small and clean; puts the videos that have the creator's real prompt first.",
-  "models": [
-   "Claude Opus 5.6"
-  ],
-  "summary": {
-   "vi": "65 video chọn lọc làm bằng Opus 5.6; 17 video có prompt do chính tác giả chia sẻ, được xếp lên đầu.",
-   "en": "65 picked videos made with Opus 5.6; the 17 with the creator's own prompt come first."
-  },
-  "evidence": [
-   "https://github.com/JackChen-me/awesome-claude-opus-5.6-videos"
   ],
   "checked": "2026-12-24"
  },
@@ -2506,7 +2473,11 @@
   "evidence": [
    "https://github.com/millZach/agent-demos"
   ],
-  "checked": "2026-12-24"
+  "checked": "2026-12-24",
+  "heads_up": {
+   "vi": "Skill phụ x-video chạy thêm một trợ lý nhiều giờ, không hỏi quyền, và tự cài Blender, ffmpeg.",
+   "en": "The optional x-video skill runs a second assistant for hours without permission questions and installs Blender and ffmpeg."
+  }
  },
  {
   "id": "snow-globe-film",
@@ -2634,7 +2605,11 @@
    "https://github.com/lumtekvn/lumreels",
    "https://reels.lumtek.net/"
   ],
-  "checked": "2026-12-24"
+  "checked": "2026-12-24",
+  "heads_up": {
+   "vi": "Trên Mac và Linux, app được cài bằng cách chạy thẳng file từ web và tự cài phần mềm còn thiếu.",
+   "en": "On Mac and Linux the app installs by running a script straight from the web, and it adds missing software itself."
+  }
  },
  {
   "id": "cpp-3d-styles",
@@ -2672,48 +2647,6 @@
   },
   "evidence": [
    "https://github.com/petergpt/cpp-3d-styles"
-  ],
-  "checked": "2026-12-24"
- },
- {
-  "id": "jackchen-gpt-6-3-astra-blender",
-  "kind": "prompt-repo",
-  "name": "Awesome GPT-6.3 Astra Blender and 3D videos",
-  "url": "https://github.com/JackChen-me/awesome-gpt-6.3-astra-blender",
-  "repo": "JackChen-me/awesome-gpt-6.3-astra-blender",
-  "author": "JackChen-me",
-  "official": false,
-  "agents": [
-   "codex",
-   "claude"
-  ],
-  "engines": [
-   "other",
-   "three"
-  ],
-  "focus": [
-   "3d",
-   "showreel"
-  ],
-  "size": "407 videos, 134 with the creator's prompt",
-  "license": "CC0-1.0",
-  "reuse_terms": "CC0 covers the list only; prompts and videos stay with their creators",
-  "can_adapt": false,
-  "price": "free",
-  "stars": 22,
-  "last_update": "2026-12-24",
-  "language": [
-   "en",
-   "zh",
-   "ja"
-  ],
-  "notability": "Updated as creators post new work.",
-  "summary": {
-   "vi": "Danh sách 407 video Blender và 3D làm bằng GPT-6.3 Astra, 134 video có prompt của tác giả. Video thuộc về người làm ra.",
-   "en": "407 Blender and 3D videos made with GPT-6.3 Astra, 134 with the creator's prompt. The videos belong to their makers."
-  },
-  "evidence": [
-   "https://github.com/JackChen-me/awesome-gpt-6.3-astra-blender"
   ],
   "checked": "2026-12-24"
  },
@@ -3000,5 +2933,54 @@
    "https://github.com/kokonut-labs/kokonutui"
   ],
   "checked": "2026-12-24"
+ },
+ {
+  "id": "hy-skill-collection",
+  "kind": "gallery",
+  "name": "Hy, kho skill dựng video",
+  "url": "https://hy-skills-collection.vercel.app/",
+  "repo": null,
+  "author": "Hy",
+  "official": false,
+  "agents": [
+   "claude",
+   "chatgpt",
+   "antigravity"
+  ],
+  "engines": [
+   "mixed",
+   "hyperframes",
+   "remotion",
+   "three",
+   "blender"
+  ],
+  "focus": [
+   "social-vertical",
+   "explainer",
+   "kinetic-type",
+   "captions"
+  ],
+  "size": "101 skills with Vietnamese guides, vertical video templates and animated film styles",
+  "license": "terms",
+  "reuse_terms": "Hy's own skills are free to use; ask before reselling. Other skills belong to their authors, named on each page.",
+  "can_adapt": false,
+  "price": "free",
+  "stars": null,
+  "last_update": "2026-12-24",
+  "language": [
+   "vi"
+  ],
+  "notability": "The most complete Vietnamese guide site for video skills we found; each skill was tried and says what was not tested.",
+  "summary": {
+   "vi": "101 skill dựng video kèm hướng dẫn tiếng Việt từng bước, cùng kho mẫu video dọc và phong cách phim vẽ bằng code. Trang ghi rõ phần nào đã chạy thử.",
+   "en": "101 video skills with step-by-step Vietnamese guides, plus vertical video templates and film styles drawn in code. Each page says what was tested."
+  },
+  "evidence": [
+   "https://hy-skills-collection.vercel.app/",
+   "https://hy-skills-collection.vercel.app/skill/",
+   "https://hy-skills-collection.vercel.app/mau/",
+   "https://hy-skills-collection.vercel.app/phong-cach/"
+  ],
+  "checked": "2026-12-27"
  }
 ]

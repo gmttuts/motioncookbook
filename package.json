@@ -10,6 +10,7 @@
   },
   "scripts": {
     "validate": "node tools/validate.mjs",
+    "safety": "node tools/safety.test.mjs && node tools/safety.mjs",
     "build": "node tools/build.mjs",
     "build:baseline": "node tools/build.mjs --update-baseline",
     "catalog": "node tools/catalog.mjs",

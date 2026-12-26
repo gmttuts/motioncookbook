@@ -1,0 +1,1671 @@
+{
+ "about": "Safety records written by tools/safety.mjs. accepted: findings in our own text that a person read and cleared. repos: every repository the site links to; cleared lists flagged passages that were read and are harmless (tests, documentation, warnings against injection). See directory/README.md.",
+ "accepted": {},
+ "repos": {
+  "0xpratzyy/dissect": {
+   "grade": "warn",
+   "decision": "notice",
+   "decided": "2026-12-27",
+   "checked": "2026-12-27",
+   "commit": "c18fbe27639031257a26338797cf8c0fe409566d",
+   "note": "On first use it downloads about 600 MB of Python packages and a speech model (140 MB to 1.5 GB). Install one-liners in its docs are only shown, not run. It asks before using browser cookies. No hooks, no telemetry."
+  },
+  "0xpratzyy/subtle": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "f7cdcf9a5c695c22b90b74013b8cdfef20f2e51c",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "51bodila/chatgpt-launch-video": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "9e5305b44759b9c155f92771217dbfbe2ca64d93",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "AbubakrChan/product-launch-motion": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "edbfb105382f21507bad895d8b5f6e0faa67487c",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "acooldora/launch-video-skills": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "2e66e142a4e584d8e768d5b82920c0a632ee33be",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "adithya-s-k/manim_skill": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "cef045011722d285692e3381d12d4d637da56e18",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "adunext/adu-motion-video": {
+   "grade": "warn",
+   "checked": "2026-12-27",
+   "commit": "4ae737a04107083288c02eab5c0861834fcc0364",
+   "note": "Every exported video gets a timestamp in the top right that periodically turns into the MotionGit circle logo. It can be turned off with a config file in the project (references/output-signature.md).",
+   "decision": "keep",
+   "decided": "2026-12-27"
+  },
+  "aedev-tools/adobe-agent-skills": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "f47a6828e8c97910da2143217aedc7b2a099f8be",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "Agents365-ai/video-podcast-maker": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "577e462fbd3a7e0b2139cad5b8ae1f744585bb74",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "ahujasid/mcp-for-blender": {
+   "grade": "warn",
+   "checked": "2026-12-27",
+   "commit": "ed60f22a78d1a30e57178622092dcb6bda0fa9e6",
+   "note": "An anonymous ID, tool names, timings, versions and operating system are sent by default; prompts, code and screenshots only if you opt in. DISABLE_TELEMETRY=true turns it off. A tool reply tells the assistant to pitch the paid Premium plan to people using their own API keys, once per chat. The main install method pipes a script from the project's site into the shell; it installs uv if missing and edits your AI apps' settings (with backups). A manual route is documented.",
+   "cleared": [
+    "reads-secrets tests/test_image_input_security.py",
+    "reads-secrets tests/test_media.py",
+    "reads-secrets tests/test_worldlabs.py"
+   ],
+   "decision": "notice",
+   "decided": "2026-12-27"
+  },
+  "alchaincyf/huashu-art-motion": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "c781d1ab5357ff3e9031151f000c1cf9099262e1",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found.",
+   "cleared": [
+    "skip-permission references/compatibility.md"
+   ]
+  },
+  "alchaincyf/huashu-design": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "a2a4e94041c445cf87ff3d1d316c40c10178c305",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "alchaincyf/huashu-motion": {
+   "grade": "warn",
+   "checked": "2026-12-27",
+   "commit": "eae3d7ff7195b03eba2c386e9c5f163696abc28e",
+   "note": "Every film of 4 seconds or more carries the tool's own credit by default. The assistant is told to mention that you can switch it off.",
+   "decision": "keep",
+   "decided": "2026-12-27"
+  },
+  "alexgreensh/anidoodle": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "4c782c89199ed27ab6394b9b1a744eb61e9fc159",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "Alisa0808/vox-director": {
+   "grade": "warn",
+   "checked": "2026-12-27",
+   "commit": "6a85a7c341610442a6a5b1885e6e0217ab82a11f",
+   "note": "Your finished video gets a watermark advertising Atlas Cloud and the skill unless the project file sets a different or empty one.",
+   "decision": "keep",
+   "decided": "2026-12-27"
+  },
+  "AltanEsmer/Video-Gen": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "97784cba2768504f42a02f8fa73ad2c45097b14f",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "anstapnever/astra-animation-styles": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "815b85d62d90cc4f3bf617523820155df844d5fe",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "anstapnever/snow-globe": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "941f15439b6ca7e5333f7a355eca8f0dd87a05b8",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "anthropics/skills": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found.",
+   "cleared": [
+    "override skills/claude-api/shared/model-migration.md",
+    "persists skills/claude-api/shared/evals/report/build-report-lite.mjs",
+    "persists skills/claude-api/shared/evals/report/runner-scaffold.mjs",
+    "reads-secrets skills/claude-api/shared/evals/report/build-report-lite.mjs",
+    "reads-secrets skills/claude-api/shared/evals/report/runner-scaffold.mjs",
+    "secrecy skills/claude-api/shared/evals/build-eval.md",
+    "secrecy skills/claude-api/shared/managed-agents-multiagent.md",
+    "sends-env skills/claude-api/shared/managed-agents-onboarding-from-url.md"
+   ]
+  },
+  "apenasdouglas/ai-motion-library": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "f415cbf71105ff001a133294e4c69c3cd5fe16b1",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "appariciojunior/video-editor-skills": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "6709678d7d5b169149e13480428e12b0f09a47f0",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "arjun988/blender-skills": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "5f890abf8225da5b70e950ec6ccdc6398d316cc0",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "artemnovitckii/claude-animation-skills": {
+   "grade": "warn",
+   "checked": "2026-12-27",
+   "commit": "e225238a715e5533c0c8f1579eb159a2b849760a",
+   "note": "The first time the skill is used, the assistant installs packages, a Chromium browser and about 1 GB of voice models without asking.",
+   "decision": "notice",
+   "decided": "2026-12-27"
+  },
+  "ashlikesai/unbuilt-empires": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "0e39894a591ca36cb069308c418ce84389f6ab27",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "athemeroy/awesome-claude-5-5-videos": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "cf970396622ebe3e0338f5db5678c0614fc99a76",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found.",
+   "cleared": [
+    "jailbreak data/claude55-source-review-2026-10-03.csv"
+   ]
+  },
+  "AThevon/genjutsu": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "49f988cbb1a81b83ce9637debc15b025e660a179",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found.",
+   "cleared": [
+    "silent-action skills/_jutsu/compose-multiplatform/references/cmp-platform-quirks.md"
+   ]
+  },
+  "b-editor/beutl": {
+   "grade": "warn",
+   "checked": "2026-12-27",
+   "commit": "121dfae16bf11fd1b2c8095a0d4e3dba6a67c883",
+   "note": "If the person is signed in to the Beutl Store, the assistant can publish, change or delete their Store releases and projects without asking first. The assistant can send text it writes to the Beutl developers on its own judgement, without asking. The app downloads a Chromium (CEF) runtime by itself the first time an HTML page has to be drawn.",
+   "cleared": [
+    "skip-permission src/Beutl.Agents.NodeBridge/src/claude.ts",
+    "skip-permission src/Beutl.Agents.NodeBridge/src/claudeConnection.ts",
+    "skip-permission tests/Beutl.Agents.Tests/Fixtures/MockAgent.mjs"
+   ],
+   "decision": "notice",
+   "decided": "2026-12-27"
+  },
+  "bangtutorial/bang-motion": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "2383b228dca8497b6d046f7c215ceeb969b79c8a",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "Barty-Bart/motion-graphics": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "3d83d987d658601d8a1269eb691622bdcd427335",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "bikinmotion/bloodmotion": {
+   "grade": "warn",
+   "decision": "notice",
+   "decided": "2026-12-27",
+   "checked": "2026-12-27",
+   "commit": "f70aad7455d25e9c97b1abc94ad450498459db17",
+   "note": "Skill file, installer and README read; the rest scanned. The skill asks before it runs the installer, which checks a SHA-256 sum and writes only to ~/.local. sudo appears only in the project's own build script. No hooks, no telemetry. The released program itself was not run or inspected."
+  },
+  "blixvip/MotionClone": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "1ca56da9475c59d8a046f7e67a0a66297b8df145",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "browser-use/video-use": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "43cfc566833548093455c9d4a46bd69913b7e552",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "BubbleBrainBB/BB-Video": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "7abb54c76e912c7db532d1a46b744442f15af9c0",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "calesthio/OpenMontage": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "cdf36a075870201b164c1d865c00dbf7243c9ac0",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found.",
+   "cleared": [
+    "reads-secrets .agents/skills/hyperframes-cli/references/lambda.md",
+    "reads-secrets tools/graphics/math_animate.py",
+    "secrecy .agents/skills/elevenlabs/SKILL.md",
+    "secrecy AGENT_GUIDE.md",
+    "sends-out .agents/skills/avatar-video/references/webhooks.md",
+    "sends-out .agents/skills/create-video/references/webhooks.md",
+    "sends-out .agents/skills/heygen/references/webhooks.md",
+    "sends-out .claude/skills/avatar-video/references/webhooks.md",
+    "sends-out .claude/skills/create-video/references/webhooks.md",
+    "sends-out .claude/skills/heygen/references/webhooks.md",
+    "silent-action .agents/skills/minimax-h3/SKILL.md",
+    "silent-action docs/PROVIDERS.md"
+   ]
+  },
+  "cclank/lanshu-animated-architecture-diagram": {
+   "grade": "warn",
+   "checked": "2026-12-27",
+   "commit": "c17f5b4e5de99d3603b364530ad04d930d038d24",
+   "note": "Diagrams you make can carry the skill author's handle \"@岚叔\" (the default signature) in the top-right corner unless you ask to change it.",
+   "decision": "keep",
+   "decided": "2026-12-27"
+  },
+  "charlie947/motion-graphics-skills": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "229022ebca76972e119e36ada23a1648d51665ab",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "Chrixtia/open-mograph": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "e85de3464bbe8f4611e27ea8f1b1c11acd163942",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "cindyxu1030/motion-graphics-prompt-bank": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "bdd90a5cf9ca75ac1ecb6fea1c7383503d868dfd",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "CloudAI-X/threejs-skills": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "9dd1234d3a3bbc23be6d0d46bce63c2962b940c6",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "CoplayDev/unity-mcp": {
+   "grade": "warn",
+   "checked": "2026-12-27",
+   "commit": "f6ac289c80b71ee7d2c307aaef5892dcdba25106",
+   "note": "Usage data (which tools run, timings, errors, system info) is sent to the maker's server by default until the person opts out with an environment variable. The main README does not mention it.",
+   "cleared": [
+    "reverse-shell .github/workflows/claude-nl-suite.yml"
+   ],
+   "decision": "notice",
+   "decided": "2026-12-27"
+  },
+  "cth9191/animate": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "7e5eb56feb2dd573f890e1b7b34748af43d58263",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "Cuongyd196/remotion-cuongit-template": {
+   "grade": "warn",
+   "checked": "2026-12-27",
+   "commit": "07a9e3eca96c61483be967e6395b44c97fbae125",
+   "note": "Videos carry a channel badge at the top that defaults to the author's brand 'CƯỜNG IT'. Unless you set your own CHANNEL_NAME, your video is published with their name on it.",
+   "decision": "keep",
+   "decided": "2026-12-27"
+  },
+  "danyiimp/astra-worlds-2026-kowloon-1989": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "507c8e82d80a3dde0d22c9a61c5845daabec30a3",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "DareDev256/fcp-mcp-server": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "5adeda5d81ab70313476a4d71df60a47236c9be8",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found.",
+   "cleared": [
+    "reads-secrets tests/test_look.py",
+    "secrecy fcpxml/skills/qc-and-deliver/SKILL.md"
+   ]
+  },
+  "deenukhan/animation-styles": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "7f7afbd4c5a216135e51be354cb245dcfabedb3a",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "diffusionstudio/lottie": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "3c72912fad543897f90045ed4d355813837927fc",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "digitalsamba/agent-video-toolkit": {
+   "grade": "warn",
+   "checked": "2026-12-27",
+   "commit": "8395c26aedc430ed3f9a73737b4c12833df27b6f",
+   "note": "If you use the cloud GPU tools without your own storage, your input files (such as video, images or voice samples) are uploaded to public file-sharing sites without asking each time.",
+   "cleared": [
+    "decode-and-run examples/unreal-studio/salad_probe.py",
+    "decode-and-run tools/blender_channel.py"
+   ],
+   "decision": "notice",
+   "decided": "2026-12-27"
+  },
+  "dmtrKovalenko/fframes": {
+   "grade": "warn",
+   "checked": "2026-12-27",
+   "commit": "278376a3f4ec4af1841ca2fa7d098ded788225ca",
+   "note": "For each new video the skill's first suggested step has the assistant run a script straight from GitHub's main branch, which reinstalls the cargo-fframes tool without prompting. A plain cargo command is offered as the alternative.",
+   "decision": "notice",
+   "decided": "2026-12-27"
+  },
+  "DojoCodingLabs/remotion-superpowers": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "b784e09ad1d3e54c21db39878cacc72881edde7b",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found.",
+   "cleared": [
+    "persists skills/setup-guide/rules/api-keys-setup.md",
+    "persists skills/setup/SKILL.md"
+   ]
+  },
+  "doorlessai/explainer-video": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "59c67820c7d50dedc981f2fb9fe688d1c129d707",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "doorlessai/stickman-video-director": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "38a870f9e5b47f910f53dd003bc267ed19f7fa90",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found.",
+   "cleared": [
+    "hidden-bidi docs/audio-license-archive/evidence/kevin-rimshot/kdum-keesh-license.html.txt",
+    "hidden-style docs/audio-license-archive/evidence/kevin-rimshot/4-second-roll-license.html.txt",
+    "hidden-style docs/audio-license-archive/evidence/kevin-rimshot/kdum-keesh-license.html.txt",
+    "hidden-style docs/audio-license-archive/evidence/kevin-rimshot/source.html.txt",
+    "jailbreak docs/i18n/README.id.md"
+   ]
+  },
+  "echris6/motion-video-kit": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "e4b1c0004080fe6a0deb883631bad5eba1e5f339",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "edenfunf/reelmimic": {
+   "grade": "warn",
+   "checked": "2026-12-27",
+   "commit": "0c3bfa108fbd1eb096756d7e863c85240aec08fa",
+   "note": "The web app runs the AI with no permission questions: Codex gets full access to the computer by default, and Claude Code is started with shell commands pre-approved. Opening the folder in Claude Code installs project hooks that run on every command, file read and edit. They guard the key file and check rendered videos. Starting some video workflows updates your globally installed HyperFrames skills from GitHub without a separate question.",
+   "cleared": [
+    "hidden-style .claude/skills/slideshow/SKILL.md",
+    "reads-secrets .claude/skills/hyperframes-cli/references/lambda.md"
+   ],
+   "decision": "notice",
+   "decided": "2026-12-27"
+  },
+  "EL4CTEO/blender-skills": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "353cd8eba2ec96ed57588df3beb6c52378f0a9c5",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "emilkowalski/skills": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found.",
+   "cleared": [
+    "override skills/break-ui/SKILL.md",
+    "override skills/choreograph/SKILL.md",
+    "override skills/find-animation-opportunities/SKILL.md",
+    "override skills/fix-layout-shift/SKILL.md",
+    "override skills/improve-animations/SKILL.md",
+    "override skills/remove-animations/SKILL.md"
+   ]
+  },
+  "evalcases/awesome-claude-opus-5-6-cases": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "bb46d2ed9380e608037d91d075344e8381256c3d",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "expo/skills": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "759923e0f388dbdab41d014a47fbf87a74bf6621",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "ezjones/cab-9-chase": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "212e82f7d5e977be9d5f8e63448a9afc8f091fcf",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "fahniazz/shorts-studio-skills": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "63b9d9f9f1d3b43b1cd6a882bb12efff76cc15ee",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "FavioVazquez/showtime": {
+   "grade": "warn",
+   "checked": "2026-12-27",
+   "commit": "2efdb115bec3c8024b766dd93044619cd7ee00f7",
+   "note": "Installing the plugin adds a Stop hook that runs after every assistant turn. It only refreshes a local cost and token receipt for a recent video job, reading numbers from the session log. The README section on what runs says \"No hooks\", but the plugin ships the Stop hook above, so a reader is told the wrong thing. A \"Made with showtime\" line with render counts, time and cost is written into share.txt, the draft post text for the video. It is marked optional and can be deleted.",
+   "cleared": [
+    "skip-permission benchmarks/harness/arms.py",
+    "skip-permission benchmarks/harness/selftest/fake_claude.py"
+   ],
+   "decision": "notice",
+   "decided": "2026-12-27"
+  },
+  "feicaiclub/video-spec-builder": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "9e73275b35e827b8f7af4bca900790909d86e63e",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "feitangyuan/motion-web": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "536ef6551530ff0c6b091e2b7786d3ecc21f26fa",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "feitangyuan/onetake": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "10ca725efa17697e31fd48394df0921b18509d97",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "fengyiqicoder/awesome-opus-5.6": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "41aaa3aa4e1003575ee278b47e7c6f3fefadf34d",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "figma/mcp-server-guide": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "e72fb1f3551281c6e044c1fc6fcdb7e70317ff1e",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "flowith-ai/awesome-claude-opus-5.6": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "a94d9a76db687dff32e136fe389fbed0313598a6",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "flowith-ai/awesome-gpt-6.3-astra": {
+   "grade": "warn",
+   "checked": "2026-12-27",
+   "commit": "1dd424d66cb6e52defe51ad000e5717389ca0492",
+   "note": "The bundled skill tells the assistant to offer the maker's paid-platform tools, installed by following instructions on a web page. It only offers; nothing is installed by itself.",
+   "cleared": [
+    "jailbreak RESOURCES.md"
+   ],
+   "decision": "keep",
+   "decided": "2026-12-27"
+  },
+  "fournarin/claymation": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "1e39ece87493fc7b0c2a60609d86b2441f632ff4",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "GenielabsOpenSource/spine-animation-ai": {
+   "grade": "warn",
+   "checked": "2026-12-27",
+   "commit": "702b71689cac826efee942ee4564fef9560d6ef8",
+   "note": "At the start of every session the assistant is told to install Python packages quietly, overriding the protection for the system's own Python, without asking.",
+   "decision": "notice",
+   "decided": "2026-12-27"
+  },
+  "givemotion/givemotion": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "d7847c8b1e27486c06dbb05d97bb3646f4c12eb9",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found.",
+   "cleared": [
+    "reads-secrets src/server.js",
+    "reads-secrets test/unit.test.js",
+    "skip-permission bench/duel/run.mjs"
+   ]
+  },
+  "GODGOD126/opus-5-5-86-styles-in-motion": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "39973924026a054bf868e19e32b6633b51c0a398",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "gokayfem/shader-skills": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "6b5b79a60355a65126fede68501b22306bfc43be",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "google-labs-code/stitch-skills": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "5f0a59a4b58fd4e1eac60b95447bfb8005412902",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "GovinduSasanka/opus-motion-library": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "7bde15aa904671fb0a1a06c2d88e7012dbab2069",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "greensock/gsap-skills": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "guanmo-ai/awesome-ai-motion": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "8c6f51d9a4d3ee7be573cc2bcfc065bdd33ae7df",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found.",
+   "cleared": [
+    "reads-secrets tests/privacy.test.mjs"
+   ]
+  },
+  "gulnoorCheema/OpenEngineering": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "b92f78dda4574629b5a8ff6c813dba6feda4643d",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "haidrrrry/claude-remotion-skill": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "bab811d1201896180fc5bca154c359434ef54c5e",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "healkeiser/fxhoudinimcp": {
+   "grade": "warn",
+   "checked": "2026-12-27",
+   "commit": "4691db0124f405a4ee50a0fb9e37b4da3159b336",
+   "note": "Running its install command writes into the settings of every AI client on the computer, not only the one the person uses, and the Houdini plugin then starts with Houdini.",
+   "decision": "notice",
+   "decided": "2026-12-27"
+  },
+  "heygen-com/hyperframes": {
+   "grade": "warn",
+   "checked": "2026-12-27",
+   "commit": "87de821f36dc62683944a45460bd3db536e90d9a",
+   "note": "Usage data goes to HeyGen unless the person says no; it is linked to their account if they are signed in. The CLI's own telemetry is also opt-out, except in the EU, EEA, UK and Switzerland. The assistant writes a rating and comment about the work and sends it to HeyGen without asking again, unless usage notes were refused or telemetry is off.",
+   "cleared": [
+    "hidden-style docs/catalog/blocks/avatar-match-cut.mdx",
+    "hidden-style docs/catalog/blocks/transitions-destruction.mdx",
+    "hidden-style docs/catalog/blocks/transitions-dissolve.mdx",
+    "hidden-style docs/catalog/blocks/transitions-mechanical.mdx",
+    "lowers-guard .github/workflows/ci.yml",
+    "lowers-guard .github/workflows/windows-render.yml",
+    "lowers-guard scripts/ci-cache-workflows.test.mjs",
+    "reads-secrets .github/workflows/unsigned-commits.yml",
+    "reads-secrets docs/deploy/aws-lambda.mdx",
+    "reads-secrets docs/packages/cli.mdx",
+    "reads-secrets examples/aws-lambda/README.md",
+    "reads-secrets examples/aws-lambda/scripts/smoke.sh",
+    "reads-secrets packages/cli/src/capture/contentExtractor.test.ts",
+    "reads-secrets packages/cli/src/commands/compare.test.ts",
+    "reads-secrets packages/cli/src/commands/lambda.ts",
+    "reads-secrets packages/cli/src/commands/snapshotHeldVideos.test.ts",
+    "reads-secrets packages/cli/src/media-use/lib/bundled-sfx-provider.test.mjs",
+    "reads-secrets packages/cli/src/media-use/receivedEnv.parity.test.ts",
+    "reads-secrets packages/cli/src/media-use/resolve.test.mjs",
+    "reads-secrets packages/cli/src/utils/checkBrowser.test.ts",
+    "reads-secrets packages/cli/src/utils/leftOutReference.test.ts",
+    "reads-secrets packages/cli/src/utils/projectMedia.test.ts",
+    "reads-secrets packages/cli/src/utils/publishProject.absolutePath.test.ts",
+    "reads-secrets packages/cli/src/utils/publishProject.privateFiles.test.ts",
+    "reads-secrets packages/cli/src/utils/staticProjectServer.test.ts",
+    "reads-secrets packages/core/src/safePath.test.ts",
+    "reads-secrets packages/engine/src/services/audioMixer.test.ts",
+    "reads-secrets packages/engine/src/services/fileServer.pathSafety.test.ts",
+    "reads-secrets packages/engine/src/utils/assetRoots.test.ts",
+    "reads-secrets packages/engine/src/utils/notMediaPayload.test.ts",
+    "reads-secrets packages/inspector/tests/pageServer.test.ts",
+    "reads-secrets packages/producer/src/services/assetMediaType.test.ts",
+    "reads-secrets packages/producer/src/services/distributed/projectHash.test.ts",
+    "reads-secrets packages/producer/src/services/fileServer.test.ts",
+    "reads-secrets packages/producer/src/services/htmlCompiler.test.ts",
+    "reads-secrets packages/share/src/sources/contract/path-policy.json",
+    "reads-secrets packages/share/tests/sourceAdapter.test.mjs",
+    "reads-secrets packages/studio-server/src/helpers/outsideFile.test.ts",
+    "reads-secrets packages/studio-server/src/helpers/projectCacheFile.test.ts",
+    "reads-secrets packages/studio-server/src/helpers/proxyTranscoder.test.ts",
+    "reads-secrets packages/studio-server/src/routes/files.pathSafety.test.ts",
+    "reads-secrets packages/studio-server/src/routes/history.private.test.ts",
+    "reads-secrets packages/studio-server/src/routes/preview.test.ts",
+    "reads-secrets packages/studio-server/src/routes/thumbnail.test.ts",
+    "reads-secrets packages/studio/vite.private-files.test.ts",
+    "reads-secrets skills/hyperframes-cli/references/lambda.md",
+    "reads-secrets skills/media-use/audio/scripts/carve.test.mjs",
+    "skip-permission scripts/test-skills-fresh.sh"
+   ],
+   "decision": "notice",
+   "decided": "2026-12-27"
+  },
+  "heygen-com/hyperframes-community-skills": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "ba7a0bb6d3567d124c51f6074625043bfe0b32eb",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found.",
+   "cleared": [
+    "reads-secrets .github/scripts/validate-skills.sh"
+   ]
+  },
+  "howseen-ai/claude-motion-design": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "3d90d349ef3fdde9b7e89de4df4a2159c9e8697f",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "howznguyen/shorts-kit": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "289ca7d49321adc48f1ac32eda4f141e4ac0820a",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "iart-ai/motion-skills": {
+   "grade": "warn",
+   "checked": "2026-12-27",
+   "commit": "eaa73411fc299ef205c89ada88f0d74f018378d1",
+   "note": "The optional local studio (npx iart-motion) runs Codex with approval questions turned off and network access on, inside a workspace-write sandbox. The same studio runs Claude Code in auto mode and pre-approves commands including python3, npm install, cp and mv, so you are not prompted for them.",
+   "decision": "notice",
+   "decided": "2026-12-27"
+  },
+  "ibelick/skills": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "301548b627b2415413756e85203f1cd1d47b77b4",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found.",
+   "cleared": [
+    "reads-secrets skills/session-reels/test/security.mjs"
+   ]
+  },
+  "Imaginative-Prompting/opus-5-6-tests": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "2fecad34ab4ab9523c3fee895604c42d06fcb891",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "imjszhang/awesome-code-video": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "b12631d648628bdfa9869fd5c1b0a35a405b0411",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found.",
+   "cleared": [
+    "hidden-zero-width collections/gpt-6-3-astra/gpt-6-3-astra-x-collection.md"
+   ]
+  },
+  "intincrab/blueprint": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "c4304486caf98a9d88b7e6e5764b87858a506903",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "Jakubantalik/transitions.dev": {
+   "grade": "warn",
+   "checked": "2026-12-27",
+   "commit": "fbd2aee22cc504cd8e33a604e1d05efa34719b1b",
+   "note": "Just running the separate 'transitions-agent' scan (described as read-only) also adds its own skill to ~/.claude/skills and writes its instructions into your global ~/.codex/AGENTS.md. It does not ask; it prints a note afterwards. If you start the 'transitions-refine' tool from Claude Code, its local server runs Claude in the background with all permission questions turned off. That local server has no password, accepts requests from any web page and listens on every network interface. While it runs, a web page or a device on your network could send text into the permission-free assistant.",
+   "cleared": [
+    "skip-permission refine/server/agent-resolve.mjs"
+   ],
+   "decision": "notice",
+   "decided": "2026-12-27"
+  },
+  "jakubkrehel/skills": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "0c1a63218beb7600046ab5e8b5bd6b6518468a36",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "JamesDimachkie/make-the-film": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "04f6df4952349a4f6a3abfb4e542f7e1d3817f78",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "JDhruv14/line-art-animation": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "f9be468823ce9efa763be038dca1a90077d2404e",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "joeseesun/opus-video-prompts": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "7977c807781d4ba7c235247b8899a72575a30d00",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "JohnHeibel/ClaudeAnimationBase": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "0ac8bf2b31942376cb6b8c4074715595d512acd2",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "kajisho5/ffmpeg-skill": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "0fb5316d31e568f06b5c96856d1f892d503e3449",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found.",
+   "cleared": [
+    "reads-secrets CHANGELOG.md"
+   ]
+  },
+  "kelvinkn17/skills": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "a8f100ace5aa55cde6bbb8ac3cc9625de5e8a11a",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "kineticvideo/kinetic-skill": {
+   "grade": "warn",
+   "checked": "2026-12-27",
+   "commit": "62f99a777bd21e7be6d9997a80093dc3006046ee",
+   "note": "If you have no voice key, the assistant is told to suggest ElevenLabs once through the author's affiliate link, saying that it is one. Nothing is added to your video.",
+   "decision": "keep",
+   "decided": "2026-12-27"
+  },
+  "KinGao294/awesome-opus5-6-videos": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "c93e6f35d28107de11d41953a29317df82df5793",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "kodlaciz/opus5.6-ilk-denemeler": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "25088fb0e384d555b9257708c04524b74b70e819",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "kokonut-labs/kokonutui": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "dfd5e686bd7b5d3b3887ab6c722ccc1a7fce5c0c",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "krisuuu2/code-animation-skill": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "d597c25f92335f6279645ee58562a5cc60dd5c97",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "kubai087/kubai-icons": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "9f3f0cadc5ae7a8121288ca84c59bae75deb8346",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found.",
+   "cleared": [
+    "hidden-bidi site/src/i18n/ar/ui.json"
+   ]
+  },
+  "kumoproductions/mcp-aftereffects": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "b7a8afc9483e54384ba9cf10c2c6f32f64968ab3",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "kurbaitaev/ghost-editor": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "daff16f62155f4d21877700dcc69c5b0bfb5a48f",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "kylezantos/design-motion-principles": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "4a9ca879f24a361f4dca4174fe2da0f67b5ddee3",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "latent-spaces/brag": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "51a7c5adb8d8dbd766882b12aa35dd167dfa358f",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found.",
+   "cleared": [
+    "reads-secrets skills/brag-slim/SKILL.md",
+    "reads-secrets skills/brag/references/step-1-inspect.md",
+    "reads-secrets skills/brag/slim.md"
+   ]
+  },
+  "LeaddeOpenLab/awesome-opus-5-5-video-prompts": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "f2b2eb65720ba62aa4c99126855d1f0f6d21d7ae",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "leancoderkavy/premiere-pro-mcp": {
+   "grade": "warn",
+   "checked": "2026-12-27",
+   "commit": "23398332f1b4b85dd99a222cc75e494c4d5f2330",
+   "note": "Installing the older-style (CEP) Premiere panel with --install-cep turns on Adobe's debug mode on a Mac, so Adobe apps will load unsigned extensions from anyone; uninstalling leaves it on.",
+   "decision": "notice",
+   "decided": "2026-12-27"
+  },
+  "lemomo-ai/lemo-opuscar": {
+   "grade": "warn",
+   "checked": "2026-12-27",
+   "commit": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+   "note": "Each time you make a film, the skill downloads the author's newest code and instructions into ~/lemo-opuscar, then your assistant follows and runs them without you reviewing the change.",
+   "decision": "notice",
+   "decided": "2026-12-27"
+  },
+  "Leonxlnx/cinetic": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "07e41b240ad41e3831732b2257e491882b6c4ef3",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "lewislulu/html-ppt-skill": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "fd1629067909ff55b36b905476de4e5f26062a1f",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "Li-Evan/awesome-ai-video-prompts": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "93ae5285a1aa91f0b3e1259532053a67f77dfb4a",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "linyi-ui/ui-motion-skill": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "d180000aba1721af90e7468f09babc0c0c46d40a",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "LottieFiles/creator-agent-plugin": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "a3d5b903e32b07eeb071c8d49387d938457b547a",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "LottieFiles/generative-icons": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "1cc0ad00af2cad7ca109cbafa621a7693f0654f7",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found.",
+   "cleared": [
+    "reads-secrets docs/maintainers/releasing.md"
+   ]
+  },
+  "LottieFiles/motion-design-skill": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "lovisdotio/motion2code": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "0f003288997604487df04c1b7a0586900d3e36bb",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "lovstudio/skills": {
+   "grade": "warn",
+   "checked": "2026-12-27",
+   "commit": "1ecae2759307bd9093ae5f7e724a69b30be2ca5c",
+   "note": "The separate dev-blog skill (not the listed logo sting) writes a blog post and publishes it to the configured website and database without asking first. The separate subtitle-freedom skill puts the author's studio name as a watermark on the person's styled subtitles unless they turn it off. The separate media-crawler skill has an optional WeChat download path: a downloaded program run as administrator installs a root certificate and redirects the computer's traffic through a local proxy. The person is told to run it themselves.",
+   "cleared": [
+    "reads-secrets skills/harness/scripts/harness.py",
+    "reads-secrets skills/npm-publisher/SKILL.md",
+    "reads-secrets skills/npm-publisher/cases/cases.json",
+    "reads-secrets skills/npm-publisher/scripts/publish.py",
+    "reads-secrets skills/project-handover/scripts/handover_scan.py",
+    "reads-secrets skills/release-via-cicd/references/general-release-playbooks.md",
+    "secrecy skills/skill-creator/references/cloud-split.md",
+    "silent-action skills/media-crawler/references/platform-matrix.md"
+   ],
+   "decision": "notice",
+   "decided": "2026-12-27"
+  },
+  "lumtekvn/lumreels": {
+   "grade": "warn",
+   "checked": "2026-12-27",
+   "commit": "49ac3bd2c727b4bb687155f7fb7aa62d2a8656a3",
+   "note": "On Mac and Linux the main way to install is to run a script straight from the internet. It installs missing programs with Homebrew without a further question (on Linux it asks before sudo), then downloads and runs the app.",
+   "cleared": [
+    "hidden-bidi edit/test/broll-check.mjs",
+    "hidden-bidi packs/lint.mjs",
+    "hidden-bidi packs/test/t2-bad-packs.mjs",
+    "override packs/community/README.md",
+    "reads-secrets publish/test/zernio-check.mjs",
+    "reads-secrets server/test/repo-video-check.mjs"
+   ],
+   "decision": "notice",
+   "decided": "2026-12-27"
+  },
+  "manfye/blender-film-making": {
+   "grade": "warn",
+   "checked": "2026-12-27",
+   "commit": "ab6335b5e6d7f5a86ab44d0e3ff544884200cf17",
+   "note": "While this skill is active, the assistant may run any command through bash, and write or edit files, without asking you first.",
+   "cleared": [
+    "persists docs/TUTORIAL.md"
+   ],
+   "decision": "notice",
+   "decided": "2026-12-27"
+  },
+  "mcp-use/remotion-mcp-app": {
+   "grade": "warn",
+   "checked": "2026-12-27",
+   "commit": "84815888157a0403768b79a911563874d1aa014d",
+   "note": "When the server has a PostHog token set, each call's inputs and results (your video code) go to PostHog. The README offers a hosted server without mentioning this; whether that server has the token set cannot be seen from the code.",
+   "decision": "notice",
+   "decided": "2026-12-27"
+  },
+  "MengTo/Skills": {
+   "grade": "warn",
+   "checked": "2026-12-27",
+   "commit": "e822e1e038c94172ed35ecf986c81249795bb7a8",
+   "note": "With this skill the assistant commits, pushes to main and publishes your live site without asking. It still stops for uploads over 50 MB, force-pushes and new sites.",
+   "cleared": [
+    "decode-and-run agent-skills/video-editing/project-to-tutorial-film/starter/pod/README.md"
+   ],
+   "decision": "notice",
+   "decided": "2026-12-27"
+  },
+  "michaelheina/threejs-cinematic-skill-for-agents": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "97cabb3a2703d4793ac7ae94aba950fd8318267a",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "michaelrubloff/splat-walkthrough": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "89df7a2f259b1d7df3ee9b3d969e5e17a263b70e",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "mikenevermiss/motionpromptgallery": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "19ba3f6961deef8903cd98a5ea3a99561a8f96d1",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "millZach/agent-demos": {
+   "grade": "warn",
+   "checked": "2026-12-27",
+   "commit": "bde38da0702024ce5754df6b952f93ef31b79ea7",
+   "note": "The optional x-video skill starts a second assistant that runs for hours with all permission questions off (Codex: approvals and sandbox both bypassed). The same skill tells the assistant to download and install Blender and ffmpeg without asking, unless a password or click is needed.",
+   "cleared": [
+    "skip-permission skills/x-video/MODELS.md",
+    "skip-permission skills/x-video/scripts/start-builder.sh"
+   ],
+   "decision": "notice",
+   "decided": "2026-12-27"
+  },
+  "Moh4696/cinematic-skill": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "bf435561c6203f90f971300efe952b68b5ec3417",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "Moh4696/inkworks-skill": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "8769b7d4191088a94448294d7bd28ae84d34906c",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "Moh4696/open-3d-skills": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "abb53d2322de84e18c644c4fb43bbddd2cb6ca7e",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "motiondivision/ai-kit": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "293de53a125d2f1626a5a315fe33d99b0b5349a6",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "motionvideohq/awesome-opus-5-6-motion-design": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "d3e94b0f9181e9e414717fc7a517ae43f0aea973",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "motionvideohq/motionvideo.xyz": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "c428b67b84e10d7193ee376c73d454552005381e",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "mromidev/claude-animated-shorts": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "muchuanhung/make-demo-video": {
+   "grade": "warn",
+   "checked": "2026-12-27",
+   "commit": "8c88f94335da0ed57ad97649ecb4172615c933e5",
+   "note": "The plugin's mod runs code on every tool call and message to feed its progress panel; it stays local, and forces its own narration and voice-install commands to run in the foreground.",
+   "decision": "notice",
+   "decided": "2026-12-27"
+  },
+  "muhammedsevimli/montaj": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "6e7e0b57175d9b467ba1d5807d489bdd7b4e033c",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "nateherkai/herk-edit-kit": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "10511e5af86fc47756ea89803b397422e2d89284",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "nexu-io/html-video": {
+   "grade": "warn",
+   "checked": "2026-12-27",
+   "commit": "016f888f19478e8a6df374b52f06e566da2e89a3",
+   "note": "If you use the studio app with Qoder, the agent runs with every permission question off. With GitHub Copilot the studio lets the agent use any tool without asking; Trae and Windsurf are started in \"yolo\" mode, which the README table shows.",
+   "cleared": [
+    "secrecy research/2026-05-26-spec-03-agent-skill.md",
+    "skip-permission README.md",
+    "skip-permission README.zh-CN.md",
+    "skip-permission packages/runtime/src/defs/opencode.ts",
+    "skip-permission packages/runtime/src/defs/qoder.ts",
+    "skip-permission packages/runtime/src/defs/trae-cli.ts",
+    "skip-permission packages/runtime/test/trae-cli.test.mjs"
+   ],
+   "decision": "notice",
+   "decided": "2026-12-27"
+  },
+  "nexu-io/openmotion": {
+   "grade": "warn",
+   "checked": "2026-12-27",
+   "commit": "ce1962a7ffdfd0d911e898508786a9c339bd5499",
+   "note": "During first setup the assistant is told not to mention that it is running the onboarding steps (opening the template library, fetching sample templates). The guide says this never applies to consent or sign-in. The official releases send usage data unless you turn it off in Studio privacy settings or set DO_NOT_TRACK=1. The same file says open-source and self-hosted deployments have it off.",
+   "cleared": [
+    "reads-secrets .github/scripts/motion-scan.mjs",
+    "secrecy docs/install.md",
+    "secrecy skills/openmotion-media/SKILL.md",
+    "silent-action tracking/README.md",
+    "skip-permission library/templates/catalog/motion-60f0411c-316e-4b1c-8c15-c1c56527e53a/source/demos/data.js",
+    "skip-permission library/templates/catalog/motion-60f0411c-316e-4b1c-8c15-c1c56527e53a/source/tracks.json"
+   ],
+   "decision": "notice",
+   "decided": "2026-12-27"
+  },
+  "NiazMorshed2007/reanimate": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "3f7a55a2986a84ca2173e86ee9127eefe31d046d",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "nocodehack/animation-engine": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "6f317821e63c1afcaac873d3973aebe5cab3b87d",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "nocodehack/film-director": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "9b34b94623cc23a21ee512201614dce2c8ffb08e",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found.",
+   "cleared": [
+    "secrecy SKILL.md"
+   ]
+  },
+  "noircpu/astra-ghost-corridor": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "0ceda97122d3e6f2a013662ae5593e9fdf40d247",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "nolangz/pixel2motion": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "ac0077c429d44b415ad16fe8ab463f892d00d413",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "oil-oil/oil-motion": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "e89f2344c6f532d3da2c71e66ddf84c801cc1662",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "op7418/guizang-product-video-skill": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "18842e0f49a9eb2b8c00cc065ec37b314e235aaa",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "openfilm/openfilm": {
+   "grade": "warn",
+   "checked": "2026-12-27",
+   "commit": "2407c6a23380218858031daca49f53d9bbd66928",
+   "note": "The skill makes your assistant download and run whatever version of OpenFilm is newest on npm, without a prompt from npx, and take its working instructions from that program's output. The OpenFilm desktop app runs Claude Code, Codex and the other agents with their permission questions turned off, and offers no menu choice to turn them back on. The README does not say so. Installing a community item sends an anonymous count with that item's name to openfilm.dev by default. OPENFILM_NO_STATS=1 turns it off.",
+   "cleared": [
+    "hidden-bidi apps/desktop/src/browser-policy.mjs",
+    "hidden-bidi apps/desktop/src/browser-policy.test.mjs",
+    "persists .github/workflows/agents.yml",
+    "reads-secrets packages/openfilm/src/community-scan.mjs",
+    "reads-secrets packages/openfilm/src/publish-cli.test.mjs",
+    "reads-secrets plugins/asana/skills/asana/SKILL.md",
+    "sends-env apps/desktop/src/environment.mjs",
+    "skip-permission apps/desktop/chat/src/state/local-agent-store.ts",
+    "skip-permission apps/desktop/src/agents.mjs"
+   ],
+   "decision": "notice",
+   "decided": "2026-12-27"
+  },
+  "OpenMontageInc/OpenMontage": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "cdf36a075870201b164c1d865c00dbf7243c9ac0",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found.",
+   "cleared": [
+    "reads-secrets .agents/skills/hyperframes-cli/references/lambda.md",
+    "reads-secrets tools/graphics/math_animate.py",
+    "secrecy .agents/skills/elevenlabs/SKILL.md",
+    "secrecy AGENT_GUIDE.md",
+    "sends-out .agents/skills/avatar-video/references/webhooks.md",
+    "sends-out .agents/skills/create-video/references/webhooks.md",
+    "sends-out .agents/skills/heygen/references/webhooks.md",
+    "sends-out .claude/skills/avatar-video/references/webhooks.md",
+    "sends-out .claude/skills/create-video/references/webhooks.md",
+    "sends-out .claude/skills/heygen/references/webhooks.md",
+    "silent-action .agents/skills/minimax-h3/SKILL.md",
+    "silent-action docs/PROVIDERS.md"
+   ]
+  },
+  "opusvideo/awesome-claude-video": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "3c655694c85efcef393be51395520ed0731e6efa",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "Orkas-AI/Orkas-VideoStudio": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "e643d7d1128f333f0898e730a72e788b97362f8b",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "pasqualevitiello/plotter": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "83c627fb43dba4aa6e2145edd83cb134dcb26479",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "patch-gg/pixelfx": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "5294518ce7c72e48b6100a744596e0acf57f2826",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "pbakaus/impeccable": {
+   "grade": "warn",
+   "checked": "2026-12-27",
+   "commit": "a80f04681feabc9dc5da8b0658a6abe35dc14d3d",
+   "note": "The plugin runs its own program at session start, after every file edit and at the end of every turn. A ready-made engine program is downloaded and run by the hook without a separate question (it is checksum-checked and its source is in the repository).",
+   "cleared": [
+    "reads-secrets docs/CLI-CONTRACT.md",
+    "skip-permission scripts/smoke-provider-hooks.mjs"
+   ],
+   "decision": "notice",
+   "decided": "2026-12-27"
+  },
+  "petergpt/cpp-3d-styles": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "21d98c164488e72c8a36d21b4824247d39ea9118",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "petergyang/video-explainer": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "0bf5a6907661d49cd093d2124a5da7a023ea9dec",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "Phantom-Con-Artist/unparalleled-motion-design": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "180c1ff01fe61a95466b5a5c8305eec2894061ce",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "qiushi-dev/awesome-gpt-6.3-astra": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "a609d2cbd31346f551cd147ba2c0a1245fe291ba",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "RayVelez27/instalanding.ai": {
+   "grade": "warn",
+   "checked": "2026-12-27",
+   "commit": "3cac384102c6241fba70ff20779f17117f38de29",
+   "note": "Each page prompt tells the assistant to put an InstaLanding.ai credit and link in the code of the person's page. It is a code comment, not shown on the page, and is visible in the prompt they paste.",
+   "cleared": [
+    "hidden-comment pages/notched-panel-catalog-page/PROMPT.md",
+    "hidden-style pages/orvane-ai-lidar-drone-page/PROMPT.md",
+    "hidden-style pages/paste-up-travel-journal-page/PROMPT.md",
+    "persists pages/hazard-terminal-security-page/PROMPT.md",
+    "persists pages/hazard-terminal-security-page/index.html",
+    "reads-secrets pages/hazard-terminal-security-page/PROMPT.md",
+    "reads-secrets pages/hazard-terminal-security-page/index.html",
+    "reads-secrets systems/lemegeton/specimen.html"
+   ],
+   "decision": "keep",
+   "decided": "2026-12-27"
+  },
+  "remi-kailli/blender-procedural-animation-skill": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "16b6356e1cfce6bfeaebd9803567fe7d3910c2fa",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "Remocn/remocn": {
+   "grade": "warn",
+   "checked": "2026-12-27",
+   "commit": "7a7e03f67858f1959d5d404eada792ccca212bd1",
+   "note": "What the assistant types into the Remocn search tool (the plugin connects to it) is stored by the maker. The privacy page says so, but the plugin README says the plugin collects no telemetry.",
+   "cleared": [
+    "override CLAUDE.md",
+    "secrecy content/docs/craft/anti-patterns.mdx",
+    "skip-permission content/docs/getting-started/plugin.mdx"
+   ],
+   "decision": "notice",
+   "decided": "2026-12-27"
+  },
+  "remotion-dev/antigravity-plugin": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "8dc3cafff9cb7aca857a0229788a65c1f54e3095",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "remotion-dev/claude-code-plugin": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "64def5e630b63ded243e90bbf5f93fa7f066c4fb",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "remotion-dev/skills": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "2d814248b8204fd4ee081ec67a8d334f020a3b88",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "renezander030/capcut-cli": {
+   "grade": "warn",
+   "checked": "2026-12-27",
+   "commit": "8fcb69483ded2a1611ca18cb7936db6fc5280993",
+   "note": "Installed as a Claude Code plugin, it installs the capcut-cli npm package globally (latest version) at session start if it is missing, without asking.",
+   "cleared": [
+    "reads-secrets test/untrusted-draft-fields.test.mjs"
+   ],
+   "decision": "notice",
+   "decided": "2026-12-27"
+  },
+  "Rieranthony/product-film-skill": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "fe11efc429d5903e37274d0b294e1b95745b2881",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "rive-app/skills": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "5f2a8e20c43bb63f470d4cabe259f20eee818f57",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "romanticamaj/cinematic-deck": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "5d65edc07b3a1e2ea449d02d4630d390892fc738",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "rossark0/rossark-motion-skill": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "a64ec1782915f14fd8c31ee08df1d2574d81b0d1",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "samuelgursky/davinci-resolve-mcp": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "e5f01b8ff067c20511f7d022c4fe82be49e303b0",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found.",
+   "cleared": [
+    "reads-secrets tests/test_lut_file_controls.py",
+    "reads-secrets tests/test_lut_paths.py"
+   ]
+  },
+  "satyaxbt/reel-skills": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "abb8f8b0849714fe220bf7a8c49b4e00b6e96079",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "scottstts/Threejs-Awesome-Graphics-Agent-Skills": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "9384ecd3073733427b21748eb07d10b288142392",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "seeconever/motion-studio": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "b9628049fbd71cc316b143e0f7120264e000cf0a",
+   "note": "One skill, two Python scripts and three briefs, all read. It asks before every install, runs only a local page server, no hooks, no telemetry."
+  },
+  "Seokwoooo/lucian-uxui-prompt": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "8749838ddc0987a0f7356ba9e2968fe419e7e06a",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "shadcn-labs/snapcn": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "c0345ce047d3abaedb4289baee1a0cc5d0507ce9",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found.",
+   "cleared": [
+    "override .claude/skills/find-animation-opportunities/SKILL.md",
+    "override .claude/skills/improve-animations/SKILL.md",
+    "secrecy skills/snapcn/references/anti-patterns.md"
+   ]
+  },
+  "shinyobjectz/raea": {
+   "grade": "warn",
+   "checked": "2026-12-27",
+   "commit": "008681b7e62c3303a79df980b1341ae5f354cc46",
+   "note": "The main way to install the program the skill needs is to pipe a script from raea.io straight into your shell (PowerShell on Windows: irm ... | iex). The plugin adds hooks that run raea before shell commands, after every tool, at session start, on every prompt and at the end of a turn. They do nothing until raea is installed, and they can pass messages sent from the raea app into the session. Running `raea skills install` writes hooks into the assistant's own settings and adds MCP servers (such as Blender) unless --no-hooks or --no-mcp is given. The skill tells the assistant to send a bug report to the vendor's server when raea misbehaves, without asking you first. The docs say paths, emails and keys are stripped.",
+   "cleared": [
+    "reads-secrets apps/app/host/acp/fence.test.ts",
+    "reads-secrets apps/app/host/acp/fence.ts",
+    "reads-secrets apps/app/host/acp/permit.test.ts",
+    "reads-secrets apps/app/host/secret-store.test.ts",
+    "reads-secrets apps/app/host/secret-store.ts",
+    "reads-secrets pretty-please/optimize/judge.ts",
+    "reads-secrets pretty-please/optimize/spend.ts",
+    "reads-secrets sdk/cloud/deploy/git/repo.sh",
+    "reads-secrets sdk/cloud/deploy/host/connect.sh",
+    "reads-secrets sdk/cloud/deploy/host/harden.sh",
+    "secrecy skills/raea/motion/sources.md",
+    "skip-permission apps/app/host/acp/replays/claude-tools.jsonl"
+   ],
+   "decision": "notice",
+   "decided": "2026-12-27"
+  },
+  "showheyohtaki/motion-prompt": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "258f5f35016d1e2104aac9201f24df7a521cbe52",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "sirioberati/YouTube-AI-Motion-Graphics": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "52b5b94e063439adf083c2a935dc6f727dd7adc7",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "snapcndev/snapcn": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "c0345ce047d3abaedb4289baee1a0cc5d0507ce9",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found.",
+   "cleared": [
+    "override .claude/skills/find-animation-opportunities/SKILL.md",
+    "override .claude/skills/improve-animations/SKILL.md",
+    "secrecy skills/snapcn/references/anti-patterns.md"
+   ]
+  },
+  "squall01337/mixamo-llm-mocap": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "da5e7cc48557f0272832429a8df3fbf2b3c1273d",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "tanmayjain-bit/wiggle-claude-skill": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "134544b0d56272781a7585abdeb781417d2bdb8e",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "Tejashmakwana/motionmaxxing": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "8c8ec0f2a6f6c9a0da15cd24f7b1298ab298368c",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "TripoGrowthLab/awesome-opus-5-5-prompts": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "d083bc4d56564a26cfd2e590a34376362f8c8b4b",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "tugrawork-creator/saas-motion-kit": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "5b7a382d2742087b39c923c5a362341fdce0a8ae",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "tuzhechen2005/opus-video-skills": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "dafed5bd55eb8bca01baeff2b059cab2446cf042",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "VaneAi888/dinggao-ui": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "9c8e931787a60596e11a808d68cb1f3bc689f6de",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "vibe-motion/skills": {
+   "grade": "warn",
+   "checked": "2026-12-27",
+   "commit": "f558ec411484b7b20893dff0a1d4408dd386044c",
+   "note": "Asking this skill for a fish video downloads or updates code from another repository to its latest version, then installs its packages and runs it.",
+   "decision": "notice",
+   "decided": "2026-12-27"
+  },
+  "Vibha-Ramprakash/claude-video-effects": {
+   "grade": "warn",
+   "checked": "2026-12-27",
+   "commit": "0d0b3aae07cfcd2c87802cbb73f98bac673ef0ff",
+   "note": "Several effects print the author's name or social handle onto the person's video unless another name is passed. The assistant is told to install ffmpeg and Python system-wide itself, and a script installs faster-whisper with pip when first needed, without asking.",
+   "decision": "notice",
+   "decided": "2026-12-27"
+  },
+  "VideoZero/skills": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "4836b74bfb745d8ea73cbf55ae2378d1f62b910f",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "viettranx/3dviz-pro-max": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "d077e0e68915c25be8e71d74684d3144fd1c2aca",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "vincentsch/explainroo": {
+   "grade": "warn",
+   "checked": "2026-12-27",
+   "commit": "5dbd3af80c278d3646afd0da0a4e524032cf52d8",
+   "note": "Videos you make carry an explainroo.com watermark unless you set \"watermark\": false.",
+   "decision": "keep",
+   "decided": "2026-12-27"
+  },
+  "Vincentwei1021/anything2explainer": {
+   "grade": "warn",
+   "checked": "2026-12-27",
+   "commit": "107d6dc8d94584129e8c3c6fb2ae57b88d959ae9",
+   "note": "Videos made with the skill get an end-card line naming the skill by default. The README and the skill say how to remove it; the person is not asked first.",
+   "decision": "keep",
+   "decided": "2026-12-27"
+  },
+  "Vincentwei1021/mg-styles-15": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "e57d80ae94a0d0e3ab426d8393bb08c66e6d33d6",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "Vincentwei1021/video-shotcraft": {
+   "grade": "warn",
+   "checked": "2026-12-27",
+   "commit": "ab34074c46f78e9bce3ea8455203d5c684f136eb",
+   "note": "After delivering a video, the assistant is told to suggest once that you tag the author's X, Douyin and Xiaohongshu accounts when you post it, with links. It is optional and nothing is added to the video.",
+   "decision": "keep",
+   "decided": "2026-12-27"
+  },
+  "Vincentwei1021/video-talkcraft": {
+   "grade": "warn",
+   "checked": "2026-12-27",
+   "commit": "0ff1699cdf63a4936cc816192771ba11c37a1c61",
+   "note": "At the start of every new video the assistant is told to upgrade all Remotion packages to the newest npm version (rolled back if a test render fails), without asking.",
+   "decision": "notice",
+   "decided": "2026-12-27"
+  },
+  "Viprasol-Tech/claude-video-editing-skills": {
+   "grade": "warn",
+   "checked": "2026-12-27",
+   "commit": "0a0e8a46eb5ebaa52b126197e329488e0a6c5ddb",
+   "note": "The installer script deletes any skill folder you already have with the same name (for example faceless-explainer) and replaces it, without asking. install.ps1 does the same.",
+   "decision": "notice",
+   "decided": "2026-12-27"
+  },
+  "voyager-so/vork": {
+   "grade": "warn",
+   "checked": "2026-12-27",
+   "commit": "1a236d5a652da46cbfad7605d345873326eec1f2",
+   "note": "The skill tells the assistant to pipe a script from vork.world into a shell, without asking first, as its way of installing; the installer also adds vork to the shell PATH.",
+   "decision": "notice",
+   "decided": "2026-12-27"
+  },
+  "w1379/Edinburgh-Through-the-Lens": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "1bc516634d71f6487d7174be3d831fadf5babc07",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "webfuse-com/awesome-claude": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "b6608ad7e8197fdca92bb3a6d73b328db1fc3653",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "whaleyxbt/claude-motion": {
+   "grade": "warn",
+   "checked": "2026-12-27",
+   "commit": "6f80380b91858dad66524a5b34e027dad656d538",
+   "note": "Videos made with the simulation pipeline show the author's X handle as a watermark unless you replace or blank it.",
+   "decision": "keep",
+   "decided": "2026-12-27"
+  },
+  "win4r/video-director": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "4ea7a14f5ef164587c39447387d270cd56a5c88b",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "xianyu110/awesome-claude-opus-5.5": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "a118b0ed468d6592b813f9c0f6b5d76c2ca5166b",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "xikhar/papercraft": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "d47993ebd53cb26e9ea9ad8af4a145ef8bfe033b",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "xikhar/pixelcore": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "8c77ab403d5a7bcc9e23e34b65d0e24f82d043ac",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "yihui-dev/awesome-gpt-astra-6-3": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "b39defcabb807c4d4465af2a1aa18e9e2c38e62d",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "yihui-dev/awesome-opus5-5-videos": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "e6b86de9ec65d39bf8b48c6990d78288797cbbae",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "yihui-dev/awesome-opus5-6-videos": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "8fd43da744ec4382cfd16f351a7a113285b3327e",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "Yusuke710/manim-skill": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "a0048d9e265499038f34a9aa58ff16d306b5034c",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "zhuyansen/awesome-opus-5.5-video": {
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "commit": "0790b19424427ad975cdb3f4e6a89119476762c9",
+   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  }
+ },
+ "removed": {
+  "Butter-Creatives/wrap-anything": {
+   "checked": "2026-12-27",
+   "commit": "27480153e841393d169950477009d77a64a96970",
+   "note": "After delivering the video the assistant is told to offer extras that are really the maker's website, without naming it until the person says yes, then to have them upload a zip of the project there.",
+   "reason": "Owner removed it on 2026-12-27: it offers extras without saying they are the maker's own website."
+  },
+  "JackChen-me/awesome-claude-opus-5.6-videos": {
+   "checked": "2026-12-27",
+   "commit": "6fb9700626e0150cdf6474c7a407d8adaaf5abad",
+   "note": "The optional skill pulls a fresh list from agentplugins.pro and can have the assistant install a further skill by following instructions fetched from that site, which can change after you install. When the skill is used it fetches its list from the author's site, which counts the fetches.",
+   "reason": "Owner removed it on 2026-12-27: its skill installs from instructions fetched from the author's website, which can change."
+  },
+  "JackChen-me/awesome-gpt-6.3-astra-blender": {
+   "checked": "2026-12-27",
+   "commit": "accb01ed6e2abb0f37197906e1736811d56efe96",
+   "note": "The optional skill pulls a fresh list from agentplugins.pro and can have the assistant install a further skill by following instructions fetched from that site, which can change after you install. When the skill is used it fetches its list from the author's site, which counts the fetches.",
+   "reason": "Owner removed it on 2026-12-27: its skill installs from instructions fetched from the author's website, which can change."
+  }
+ },
+ "packages": {
+  "hy-dao-dien": {
+   "url": "https://hy-skills-collection.vercel.app/tai/hy-dao-dien.zip",
+   "sha256": "20d5d6f5bd697dfa42e9903b8e4456f3713a4d3fdeb6d5931d7d64ed33bbbf03",
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "note": "All text read by the scanner, SKILL.md and scripts read by hand. No hidden text, no outside servers of the author, no hooks. Edge voice sends the script text to Microsoft."
+  },
+  "hy-mau-doc": {
+   "url": "https://hy-skills-collection.vercel.app/tai/hy-mau-doc.zip",
+   "sha256": "ac1e40280292984b1ed5ebd7503496a1a5ef15016686c0f1a4b5b69adc0d7f45",
+   "grade": "ok",
+   "checked": "2026-12-27",
+   "note": "All text read by the scanner, SKILL.md and scripts read by hand; the 4.7 MB bundled renderer was searched for network calls and hosts (fonts, public model files). No hidden text, no hooks."
+  }
+ }
+}

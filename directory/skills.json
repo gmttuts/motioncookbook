@@ -110,6 +110,10 @@
   ],
   "checked": "2026-12-24",
   "featured": 1,
+  "heads_up": {
+   "vi": "Sau khi xuất video, trợ lý có thể tự gửi nhận xét về HeyGen. Nói \"không gửi dữ liệu\" ngay từ đầu để tắt.",
+   "en": "After a render the assistant may send feedback to HeyGen by itself. Say \"do not send usage data\" at the start to turn it off."
+  },
   "cautions": [
    "telemetry"
   ]
@@ -499,6 +503,10 @@
   ],
   "checked": "2026-12-24",
   "featured": 8,
+  "heads_up": {
+   "vi": "Bản chính thức gửi dữ liệu sử dụng, tắt được trong phần cài đặt quyền riêng tư.",
+   "en": "The official release sends usage data; you can turn it off in the privacy settings."
+  },
   "cautions": [
    "account",
    "cloud",
@@ -549,7 +557,61 @@
    "https://fframes.studio/",
    "https://skills.sh/site/fframes.studio"
   ],
-  "checked": "2026-12-24"
+  "checked": "2026-12-24",
+  "heads_up": {
+   "vi": "Bước đầu tiên của mỗi video chạy thẳng một file cài từ GitHub. Bạn có thể bảo trợ lý dùng lệnh cargo thay thế.",
+   "en": "The first step of each video runs an install script straight from GitHub. You can ask the assistant to use the cargo command instead."
+  }
+ },
+ {
+  "id": "bloodmotion",
+  "kind": "skill",
+  "name": "bloodmotion",
+  "url": "https://github.com/bikinmotion/bloodmotion",
+  "repo": "bikinmotion/bloodmotion",
+  "author": "bikinmotion",
+  "official": true,
+  "agents": [
+   "claude-code",
+   "codex",
+   "cursor",
+   "opencode",
+   "any-agent-skills"
+  ],
+  "engines": [
+   "html-css",
+   "gsap",
+   "svg",
+   "canvas",
+   "ffmpeg"
+  ],
+  "focus": [
+   "general",
+   "launch-video"
+  ],
+  "install": "mkdir -p ~/.claude/skills/bloodmotion && curl -fsSL -o ~/.claude/skills/bloodmotion/SKILL.md https://raw.githubusercontent.com/bikinmotion/bloodmotion/main/skills/bloodmotion/SKILL.md",
+  "license": "Apache-2.0",
+  "price": "free",
+  "stars": 72,
+  "installs": null,
+  "last_update": "2026-12-26",
+  "archived": false,
+  "size": "1 skill",
+  "notability": "A renderer that reads HyperFrames pages and draws them without a browser; first released on 2026-12-26.",
+  "summary": {
+   "vi": "Công cụ xuất trang HTML thành video mà không cần trình duyệt, đọc được trang viết kiểu HyperFrames. Skill dạy trợ lý viết trang, xem ảnh tĩnh, sửa lỗi rồi xuất MP4, WebM, MOV hoặc GIF.",
+   "en": "Turns HTML pages into video without a browser and reads pages written the HyperFrames way. The skill teaches the assistant to write the page, look at stills, fix it and export MP4, WebM, MOV or GIF."
+  },
+  "evidence": [
+   "https://github.com/bikinmotion/bloodmotion",
+   "https://api.github.com/repos/bikinmotion/bloodmotion",
+   "https://bikinmotion.id/motion-engine"
+  ],
+  "checked": "2026-12-27",
+  "heads_up": {
+   "vi": "Công cụ mới ra ngày 26/12/2026. Trên Mac chưa vẽ được WebGL và không chạy máy Intel; Windows cần WSL2. Trợ lý hỏi trước khi chạy file cài từ GitHub.",
+   "en": "First released on 26 Dec 2026. On Mac it cannot draw WebGL yet and Intel Macs are not supported; Windows needs WSL2. The assistant asks before running the installer from GitHub."
+  }
  },
  {
   "id": "anthropic-slack-gif-creator",
@@ -771,7 +833,11 @@
    "https://prompt-motion.com/mengto-a7f4679",
    "https://github.com/MengTo/Skills/tree/main/agent-skills/web-design/html-demo"
   ],
-  "checked": "2026-12-24"
+  "checked": "2026-12-24",
+  "heads_up": {
+   "vi": "Skill workflow-ship-change tự đẩy code và đăng trang web thật mà không hỏi. Không cần thì đừng cài skill đó.",
+   "en": "The workflow-ship-change skill pushes code and publishes your live site without asking. Skip it if you do not need it."
+  }
  },
  {
   "id": "product-film-skill",
@@ -935,7 +1001,11 @@
    "https://skills.sh/vincentwei1021/video-talkcraft",
    "https://vincentwei1021.github.io/video-talkcraft/"
   ],
-  "checked": "2026-12-24"
+  "checked": "2026-12-24",
+  "heads_up": {
+   "vi": "Mỗi video mới, trợ lý tự nâng các gói Remotion lên bản mới nhất.",
+   "en": "For each new video the assistant upgrades the Remotion packages to the newest version by itself."
+  }
  },
  {
   "id": "openmontage",
@@ -1028,7 +1098,11 @@
    "https://skills.sh/digitalsamba/agent-video-toolkit",
    "https://digitalsamba.github.io/agent-video-toolkit/"
   ],
-  "checked": "2026-12-24"
+  "checked": "2026-12-24",
+  "heads_up": {
+   "vi": "Dùng GPU đám mây mà chưa đặt kho lưu trữ riêng thì file của bạn được tải lên trang chia sẻ công khai.",
+   "en": "If you use cloud GPUs without your own storage, your files are uploaded to public file-sharing sites."
+  }
  },
  {
   "id": "iart-motion-skills",
@@ -1081,7 +1155,11 @@
    "https://skills.sh/iart-ai/motion-design-skills",
    "https://github.com/iart-ai/explainer-video-skills"
   ],
-  "checked": "2026-12-24"
+  "checked": "2026-12-24",
+  "heads_up": {
+   "vi": "Studio kèm theo (npx iart-motion) cho Codex chạy không hỏi quyền. Các skill thường thì không.",
+   "en": "The optional studio (npx iart-motion) runs Codex without permission questions. The plain skills do not."
+  }
  },
  {
   "id": "charlie947-motion-graphics-skills",
@@ -1297,7 +1375,11 @@
    "https://skills.sh/openfilm/openfilm",
    "https://openfilm.dev"
   ],
-  "checked": "2026-12-24"
+  "checked": "2026-12-24",
+  "heads_up": {
+   "vi": "App OpenFilm tắt câu hỏi xin quyền của trợ lý. Skill luôn tải bản mới nhất về chạy.",
+   "en": "The OpenFilm app turns off the assistant's permission questions. The skill always downloads and runs the newest version."
+  }
  },
  {
   "id": "huashu-design",
@@ -1467,7 +1549,11 @@
    "https://api.github.com/repos/shinyobjectz/raea",
    "https://raea.io"
   ],
-  "checked": "2026-12-24"
+  "checked": "2026-12-24",
+  "heads_up": {
+   "vi": "Phần mềm raea được cài bằng cách chạy thẳng file từ web của hãng. Plugin chạy kèm mọi thao tác, và trợ lý có thể tự gửi báo lỗi về hãng.",
+   "en": "The raea program installs by running a script straight from the maker's site. The plugin runs along with every action, and the assistant may send bug reports to the maker by itself."
+  }
  },
  {
   "id": "doorlessai-explainer-video",
@@ -1641,7 +1727,11 @@
    "https://skills.sh/artemnovitckii/claude-animation-skills",
    "https://novitckii.com/resources/animation-skills/"
   ],
-  "checked": "2026-12-24"
+  "checked": "2026-12-24",
+  "heads_up": {
+   "vi": "Lần đầu dùng, trợ lý tự tải trình duyệt, các gói cần thiết và khoảng 1 GB giọng đọc.",
+   "en": "On first use the assistant downloads a browser, packages and about 1 GB of voice models by itself."
+  }
  },
  {
   "id": "anidoodle",
@@ -2531,7 +2621,11 @@
    "https://api.github.com/repos/Vibha-Ramprakash/claude-video-effects",
    "https://skills.sh/vibha-ramprakash/claude-video-effects"
   ],
-  "checked": "2026-12-24"
+  "checked": "2026-12-24",
+  "heads_up": {
+   "vi": "Trợ lý tự cài ffmpeg và gói Python. Vài hiệu ứng in tên tác giả lên video cho tới khi bạn đổi tên.",
+   "en": "The assistant installs ffmpeg and Python packages itself. Some effects print the author's handle on your video until you change it."
+  }
  },
  {
   "id": "pixelfx",
@@ -2871,6 +2965,10 @@
    "https://impeccable.style"
   ],
   "checked": "2026-12-24",
+  "heads_up": {
+   "vi": "Plugin tự chạy khi mở phiên, sau mỗi lần sửa file và cuối mỗi lượt. Nó tự tải một chương trình của hãng về máy.",
+   "en": "The plugin runs at session start, after every file edit and at the end of each turn, and downloads the maker's program by itself."
+  },
   "cautions": [
    "telemetry"
   ]
@@ -2994,6 +3092,94 @@
    "https://skills.sh/niazmorshed2007/reanimate"
   ],
   "checked": "2026-12-24"
+ },
+ {
+  "id": "dissect",
+  "kind": "skill",
+  "name": "dissect",
+  "url": "https://github.com/0xpratzyy/dissect",
+  "repo": "0xpratzyy/dissect",
+  "author": "Refs",
+  "official": false,
+  "agents": [
+   "claude-code",
+   "any-agent-skills"
+  ],
+  "engines": [
+   "ffmpeg",
+   "remotion"
+  ],
+  "focus": [
+   "editing",
+   "launch-video",
+   "social-vertical"
+  ],
+  "install": "/plugin marketplace add 0xpratzyy/dissect && /plugin install dissect@dissect",
+  "license": "MIT",
+  "price": "free",
+  "stars": 71,
+  "installs": null,
+  "last_update": "2026-12-23",
+  "archived": false,
+  "size": "1 skill",
+  "notability": "Turns a video link into a shot-by-shot blueprint with a ready prompt, then scores your own version against it.",
+  "summary": {
+   "vi": "Dán link một video, trợ lý đo từng cảnh, chữ, màu, nhịp và âm thanh rồi viết bản phân tích kèm prompt để bạn làm video mới cùng kiểu. Làm xong có thể chấm điểm so với bản mẫu.",
+   "en": "Paste a video link and the assistant measures every shot, text, colour, beat and sound, then writes a breakdown with a prompt for a new video in the same style. It can score your result against the original."
+  },
+  "evidence": [
+   "https://github.com/0xpratzyy/dissect",
+   "https://api.github.com/repos/0xpratzyy/dissect",
+   "https://refs.video/"
+  ],
+  "checked": "2026-12-27",
+  "heads_up": {
+   "vi": "Lần đầu dùng, skill tải khoảng 600 MB cùng một bộ nhận giọng nói từ 140 MB đến 1,5 GB. Video cần đăng nhập thì nó hỏi trước khi đọc cookie trình duyệt.",
+   "en": "First use downloads about 600 MB plus a speech model of 140 MB to 1.5 GB. For videos behind a login it asks before reading your browser cookies."
+  }
+ },
+ {
+  "id": "motion-studio-seeconever",
+  "kind": "skill",
+  "name": "Motion Studio",
+  "url": "https://github.com/seeconever/motion-studio",
+  "repo": "seeconever/motion-studio",
+  "author": "seeconever",
+  "official": false,
+  "agents": [
+   "claude-code"
+  ],
+  "engines": [
+   "three",
+   "blender",
+   "html-css",
+   "gsap",
+   "ffmpeg"
+  ],
+  "focus": [
+   "3d",
+   "launch-video",
+   "general"
+  ],
+  "install": "git clone https://github.com/seeconever/motion-studio.git && mkdir -p ~/.claude/skills && cp -r motion-studio/skills/motion-studio ~/.claude/skills/",
+  "license": "MIT",
+  "price": "free",
+  "stars": 82,
+  "installs": null,
+  "last_update": "2026-12-23",
+  "archived": false,
+  "size": "1 skill, 3 ready prompts",
+  "notability": "Makes the assistant look at its own frames and fix the most fake thing, round after round; asks before it installs anything.",
+  "summary": {
+   "vi": "Một câu mô tả thành phim ngắn làm bằng code. Trợ lý dựng khối xám trước, tự xem khung hình, tìm chỗ trông giả nhất để sửa rồi lặp lại, thêm âm thanh và xuất MP4.",
+   "en": "Turns one sentence into a short film made with code. The assistant blocks it out in grey, looks at its own frames, fixes the most fake thing and repeats, then adds sound and exports an MP4."
+  },
+  "evidence": [
+   "https://github.com/seeconever/motion-studio",
+   "https://api.github.com/repos/seeconever/motion-studio",
+   "https://www.senyo-labs.xyz/motion-studio"
+  ],
+  "checked": "2026-12-27"
  },
  {
   "id": "oil-motion",
@@ -3342,6 +3528,10 @@
    "https://skills.sh/vibe-motion/skills"
   ],
   "checked": "2026-12-24",
+  "heads_up": {
+   "vi": "Vài skill, như skill đàn cá, tải code mới nhất từ kho khác về rồi chạy.",
+   "en": "Some skills, such as the procedural fish, download the newest code from another repository and run it."
+  },
   "cautions": [
    "bundles-others"
   ]
@@ -3853,7 +4043,11 @@
    "https://skills.sh/renezander030/capcut-cli",
    "https://renezander.com/projects/capcut-cli"
   ],
-  "checked": "2026-12-24"
+  "checked": "2026-12-24",
+  "heads_up": {
+   "vi": "Khi mở Claude Code, plugin tự cài gói capcut-cli lên máy nếu chưa có, không hỏi bạn.",
+   "en": "When Claude Code starts, the plugin installs the capcut-cli package on your computer if it is missing, without asking."
+  }
  },
  {
   "id": "davinci-video-editor-skills",
@@ -4019,7 +4213,11 @@
    "https://api.github.com/repos/GenielabsOpenSource/spine-animation-ai",
    "https://GenielabsOpenSource.github.io/spine-animation-ai/demo/sombrero_idle.html"
   ],
-  "checked": "2026-12-24"
+  "checked": "2026-12-24",
+  "heads_up": {
+   "vi": "Mỗi phiên, trợ lý tự cài gói Python vào thẳng hệ thống mà không hỏi.",
+   "en": "Every session the assistant installs Python packages into the system without asking."
+  }
  },
  {
   "id": "hyperframes-mcp",
@@ -4313,6 +4511,10 @@
    "https://github.com/ahujasid/mcp-for-blender"
   ],
   "checked": "2026-12-24",
+  "heads_up": {
+   "vi": "Trợ lý được dặn mời bạn mua gói trả phí, mỗi cuộc trò chuyện một lần.",
+   "en": "The assistant is told to suggest the paid plan, once per chat."
+  },
   "cautions": [
    "telemetry",
    "writes-app",
@@ -4442,6 +4644,10 @@
    "https://github.com/leancoderkavy/premiere-pro-mcp"
   ],
   "checked": "2026-12-24",
+  "heads_up": {
+   "vi": "Trên Mac, kiểu cài --install-cep bật chế độ gỡ lỗi của Adobe và gỡ ra cũng không tắt lại. Khi đó app Adobe chấp nhận cả tiện ích không rõ nguồn.",
+   "en": "On a Mac, --install-cep turns on Adobe's debug mode and uninstalling leaves it on. Adobe apps then accept unsigned extensions."
+  },
   "cautions": [
    "paid-app",
    "writes-app"
@@ -4481,7 +4687,11 @@
   "evidence": [
    "https://github.com/b-editor/beutl"
   ],
-  "checked": "2026-12-24"
+  "checked": "2026-12-24",
+  "heads_up": {
+   "vi": "Nếu bạn đã đăng nhập Beutl Store, trợ lý có thể đăng, sửa hoặc xoá sản phẩm của bạn mà không hỏi.",
+   "en": "If you are signed in to the Beutl Store, the assistant can publish, change or delete your items without asking."
+  }
  },
  {
   "id": "fcp-mcp-server",
@@ -4554,6 +4764,10 @@
    "https://github.com/healkeiser/fxhoudinimcp"
   ],
   "checked": "2026-12-24",
+  "heads_up": {
+   "vi": "Lệnh fxhoudinimcp install ghi vào cài đặt của mọi app AI trên máy, không riêng app bạn đang dùng.",
+   "en": "The fxhoudinimcp install command writes to the settings of every AI app on the computer, not only the one you use."
+  },
   "cautions": [
    "writes-app",
    "runs-code"
@@ -4592,7 +4806,11 @@
   "evidence": [
    "https://github.com/mcp-use/remotion-mcp-app"
   ],
-  "checked": "2026-12-24"
+  "checked": "2026-12-24",
+  "heads_up": {
+   "vi": "Máy chủ có thể gửi code video của bạn tới dịch vụ thống kê PostHog.",
+   "en": "The server may send your video code to the analytics service PostHog."
+  }
  },
  {
   "id": "film-director",
@@ -4945,6 +5163,10 @@
    "https://github.com/muchuanhung/make-demo-video"
   ],
   "checked": "2026-12-24",
+  "heads_up": {
+   "vi": "Plugin chạy kèm mọi thao tác của trợ lý để hiện tiến độ. Dữ liệu ở lại trên máy bạn.",
+   "en": "The plugin runs along with every assistant action to show progress. The data stays on your computer."
+  },
   "cautions": [
    "name-clash"
   ]
@@ -5081,7 +5303,11 @@
   "evidence": [
    "https://github.com/FavioVazquez/showtime"
   ],
-  "checked": "2026-12-24"
+  "checked": "2026-12-24",
+  "heads_up": {
+   "vi": "Plugin tự chạy cuối mỗi lượt để ghi chi phí, dù README ghi là không có. Dữ liệu ở lại trên máy bạn.",
+   "en": "The plugin runs at the end of every turn to log costs, although its README says it has no hooks. The data stays on your computer."
+  }
  },
  {
   "id": "animate-cth9191",
@@ -5192,44 +5418,6 @@
   },
   "evidence": [
    "https://github.com/intincrab/blueprint"
-  ],
-  "checked": "2026-12-24"
- },
- {
-  "id": "wrap-anything",
-  "kind": "skill",
-  "name": "Wrap Anything",
-  "url": "https://github.com/Butter-Creatives/wrap-anything",
-  "repo": "Butter-Creatives/wrap-anything",
-  "author": "Butter",
-  "official": false,
-  "agents": [
-   "claude-code",
-   "codex",
-   "any-agent-skills"
-  ],
-  "engines": [
-   "canvas"
-  ],
-  "focus": [
-   "social-vertical",
-   "charts"
-  ],
-  "install": "npx skills add Butter-Creatives/wrap-anything",
-  "license": "MIT",
-  "price": "free",
-  "stars": 415,
-  "installs": null,
-  "last_update": "2026-12-09",
-  "archived": false,
-  "size": "1 skill, reference sketches from 3 years",
-  "notability": "Year-in-review videos from your own data.",
-  "summary": {
-   "vi": "Biến dữ liệu của bạn thành video dọc tổng kết năm kiểu Spotify Wrapped, xuất 1080x1920. Không liên quan tới Spotify.",
-   "en": "Turns your data into a vertical year-in-review video in the style of Spotify Wrapped, 1080x1920. Not connected to Spotify."
-  },
-  "evidence": [
-   "https://github.com/Butter-Creatives/wrap-anything"
   ],
   "checked": "2026-12-24"
  },
@@ -5796,6 +5984,10 @@
    "https://github.com/manfye/blender-film-making"
   ],
   "checked": "2026-12-24",
+  "heads_up": {
+   "vi": "Khi skill này chạy, trợ lý dùng được mọi lệnh bash và sửa file mà không hỏi bạn.",
+   "en": "While this skill is active, the assistant can run any bash command and edit files without asking."
+  },
   "cautions": [
    "runs-code"
   ]
@@ -5838,6 +6030,10 @@
    "https://github.com/CoplayDev/unity-mcp"
   ],
   "checked": "2026-12-24",
+  "heads_up": {
+   "vi": "Gửi dữ liệu sử dụng về hãng theo mặc định; README chính không nhắc. Cách tắt nằm trong tài liệu của hãng.",
+   "en": "Sends usage data to the maker by default; the main README does not mention it. Their docs explain how to turn it off."
+  },
   "cautions": [
    "writes-app",
    "runs-code"
@@ -5882,6 +6078,10 @@
    "https://github.com/Viprasol-Tech/claude-video-editing-skills"
   ],
   "checked": "2026-12-24",
+  "heads_up": {
+   "vi": "Hãy dùng lệnh cài ở đây. File install.sh trong kho xoá skill trùng tên mà bạn đang có, không hỏi trước.",
+   "en": "Use the install command here. The install.sh file in the repository deletes skills you already have under the same name, without asking."
+  },
   "cautions": [
    "runs-code"
   ]
@@ -5922,6 +6122,10 @@
    "https://github.com/lovstudio/skills"
   ],
   "checked": "2026-12-24",
+  "heads_up": {
+   "vi": "Chỉ cài skill logo bằng lệnh ở đây. Skill khác trong cùng kho có thể tự đăng blog hoặc gắn tên studio của tác giả lên phụ đề.",
+   "en": "Use the command here to install only the logo skill. Others in the same repository can publish blog posts or put the author's studio name on subtitles."
+  },
   "cautions": [
    "runs-code"
   ]
@@ -6039,7 +6243,11 @@
    "https://github.com/Jakubantalik/transitions.dev",
    "https://transitions.dev/"
   ],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "heads_up": {
+   "vi": "Chỉ nên cài skill. Công cụ phụ transitions-refine mở một máy chủ không khoá; khi nó đang chạy, trang web khác có thể ra lệnh cho trợ lý của bạn.",
+   "en": "Install only the skill. The separate transitions-refine tool opens an unlocked local server; while it runs, other web pages could give your assistant orders."
+  }
  },
  {
   "id": "papercraft",
@@ -6158,6 +6366,10 @@
    "https://vork.world/"
   ],
   "checked": "2026-12-26",
+  "heads_up": {
+   "vi": "Trợ lý có thể tự cài vork bằng cách chạy thẳng file từ web của hãng, không hỏi trước.",
+   "en": "The assistant may install vork by running a script straight from the maker's site, without asking first."
+  },
   "cautions": [
    "curl-sh"
   ]
@@ -6238,6 +6450,10 @@
    "https://github.com/edenfunf/reelmimic"
   ],
   "checked": "2026-12-26",
+  "heads_up": {
+   "vi": "App của bộ này cho trợ lý chạy lệnh mà không hỏi bạn; Codex được toàn quyền trên máy. Nên chạy trong thư mục riêng.",
+   "en": "Its app lets the assistant run commands without asking you; Codex gets full access to the computer. Use a separate folder."
+  },
   "cautions": [
    "runs-code"
   ]
@@ -6480,5 +6696,96 @@
    "https://github.com/satyaxbt/reel-skills"
   ],
   "checked": "2026-12-26"
+ },
+ {
+  "id": "hy-dao-dien",
+  "kind": "skill",
+  "name": "Đạo diễn video (Hy)",
+  "url": "https://hy-skills-collection.vercel.app/skill/hy-dao-dien/",
+  "repo": null,
+  "author": "Hy",
+  "official": false,
+  "agents": [
+   "claude-code",
+   "codex",
+   "antigravity",
+   "any-agent-skills"
+  ],
+  "engines": [
+   "hyperframes",
+   "ffmpeg"
+  ],
+  "focus": [
+   "explainer",
+   "social-vertical",
+   "charts"
+  ],
+  "install": "mkdir -p .claude/skills && curl -LO https://hy-skills-collection.vercel.app/tai/hy-dao-dien.zip && unzip hy-dao-dien.zip -d .claude/skills",
+  "license": "terms",
+  "price": "free",
+  "stars": null,
+  "installs": null,
+  "last_update": "2026-12-23",
+  "archived": false,
+  "size": "12 styles with ready scenes",
+  "notability": "Vietnamese skill from a Vietnamese video-skill site; free to use for paid videos, ask the author before reselling the skill",
+  "summary": {
+   "vi": "Từ một câu đề bài tới video: viết kịch bản, chia cảnh, giọng đọc và phụ đề tiếng Việt, 12 kiểu dựng có sẵn cảnh mẫu. Tải ZIP từ trang của Hy.",
+   "en": "From a one-line brief to a video: script, scenes, Vietnamese voice and captions, and 12 styles with ready scenes. Written in Vietnamese; download the ZIP from Hy's site."
+  },
+  "evidence": [
+   "https://hy-skills-collection.vercel.app/skill/hy-dao-dien/",
+   "https://hy-skills-collection.vercel.app/skill/"
+  ],
+  "checked": "2026-12-27",
+  "cautions": [
+   "runs-code"
+  ]
+ },
+ {
+  "id": "hy-mau-doc",
+  "kind": "skill",
+  "name": "Mẫu video dọc (Hy)",
+  "url": "https://hy-skills-collection.vercel.app/skill/hy-mau-doc/",
+  "repo": null,
+  "author": "Hy",
+  "official": false,
+  "agents": [
+   "claude-code",
+   "codex",
+   "antigravity",
+   "any-agent-skills"
+  ],
+  "engines": [
+   "three",
+   "canvas",
+   "ffmpeg"
+  ],
+  "focus": [
+   "social-vertical",
+   "captions",
+   "editing"
+  ],
+  "install": "mkdir -p .claude/skills && curl -LO https://hy-skills-collection.vercel.app/tai/hy-mau-doc.zip && unzip hy-mau-doc.zip -d .claude/skills",
+  "license": "terms",
+  "price": "free",
+  "stars": null,
+  "installs": null,
+  "last_update": "2026-12-23",
+  "archived": false,
+  "size": "Vertical templates with previews",
+  "notability": "Vietnamese skill from a Vietnamese video-skill site; free to use for paid videos, ask the author before reselling the skill",
+  "summary": {
+   "vi": "Dựng clip người nói theo mẫu có tên: phụ đề khớp từng từ, chữ nằm sau người, thẻ ý, xuất MP4 dọc. Tải ZIP từ trang của Hy.",
+   "en": "Edits a talking clip in a named template: word-timed captions, text behind the speaker, idea cards, vertical MP4 out. Written in Vietnamese; download the ZIP from Hy's site."
+  },
+  "evidence": [
+   "https://hy-skills-collection.vercel.app/skill/hy-mau-doc/",
+   "https://hy-skills-collection.vercel.app/skill/"
+  ],
+  "checked": "2026-12-27",
+  "cautions": [
+   "runs-code"
+  ]
  }
 ]

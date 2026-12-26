@@ -585,8 +585,8 @@ How to use it as an agent:
 - Motion skills, plugins and MCP servers for coding agents (${DIR.skills.length}): ${abs(dirUrl("en", "skills"))}, JSON ${abs("/api/skills.json")}
 - Motion prompt collections and galleries (${DIR.prompts.length}): ${abs(dirUrl("en", "prompts"))}, JSON ${abs("/api/prompts.json")}
 
-${DIR.skills.map((d) => `- [${d.name}](${d.url}) (skill; ${d.agents.join(", ")}; ${d.engines.join(", ")}; ${d.license})${d.install ? `: \`${d.install}\`` : ""}. ${d.summary.en}`).join("\n")}
-${DIR.prompts.map((d) => `- [${d.name}](${d.url}) (prompt collection; ${d.size || ""}; ${d.license}). ${d.summary.en}`).join("\n")}
+${DIR.skills.map((d) => `- [${d.name}](${d.url}) (skill; ${d.agents.join(", ")}; ${d.engines.join(", ")}; ${d.license})${d.install ? `: \`${d.install}\`` : ""}. ${d.summary.en}${d.heads_up ? ` Before installing: ${d.heads_up.en}` : ""}`).join("\n")}
+${DIR.prompts.map((d) => `- [${d.name}](${d.url}) (prompt collection; ${d.size || ""}; ${d.license}). ${d.summary.en}${d.heads_up ? ` Before installing: ${d.heads_up.en}` : ""}`).join("\n")}
 
 ## Entries
 

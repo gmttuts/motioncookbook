@@ -10,7 +10,7 @@ Check with `node tools/directory.mjs` (the workflow runs it). Field rules and al
 
 ## Fields
 
-`id`, `kind`, `name`, `url`, `repo` (owner/name or null), `author`, `official` (made by the engine or tool vendor), `agents`, `engines`, `focus`, `install` (from the README, or null), `install_by` (optional `{agent: command}`, commands the source gives for other agents; text with → is steps, a URL is an MCP address), `license` (SPDX id, `none`, `terms`, `unclear`, `proprietary`), `price`, `stars`, `installs` (skills.sh), `last_update`, `size`, `notability`, `summary.vi`, `summary.en` (own words, NFC), `evidence`, `checked`. Optional: `featured` (rank, 1 = first on the page and home page), `cautions` (codes shown as warnings: `account`, `cloud`, `credits`, `paid-app`, `writes-app`, `runs-code`, `telemetry`, `edits-config`, `curl-sh`, `name-clash`, `bundles-others`, `copyleft`), and for prompt collections `reuse_terms`, `can_adapt`, `language`.
+`id`, `kind`, `name`, `url`, `repo` (owner/name or null), `author`, `official` (made by the engine or tool vendor), `agents`, `engines`, `focus`, `install` (from the README, or null), `install_by` (optional `{agent: command}`, commands the source gives for other agents; text with → is steps, a URL is an MCP address), `license` (SPDX id, `none`, `terms`, `unclear`, `proprietary`), `price`, `stars`, `installs` (skills.sh), `last_update`, `size`, `notability`, `summary.vi`, `summary.en` (own words, NFC), `evidence`, `checked`. Optional: `featured` (rank, 1 = first on the page and home page), `cautions` (codes shown as warnings: `account`, `cloud`, `credits`, `paid-app`, `writes-app`, `runs-code`, `telemetry`, `edits-config`, `curl-sh`, `name-clash`, `bundles-others`, `copyleft`), `heads_up` (`{vi, en}`, one or two plain sentences shown as "before you install", for things found by the safety check), and for prompt collections `reuse_terms`, `can_adapt`, `language`.
 
 ## Ảnh xem trước · Preview images
 
@@ -25,6 +25,24 @@ Không thêm: trang sao chép hay mượn tên thư viện khác, bản mirror t
 
 In: vendor-made; or about 100+ GitHub stars or skills.sh installs; or widely cited; or the only option for an engine.
 Out: scrapers and lookalikes of other libraries, unauthorised mirrors, resellers of others' prompts, items that push a paid API proxy, prompts for video-generation models unrelated to motion made with code.
+
+## Bắt buộc: kiểm tra an toàn trước khi thêm · Required: safety check before adding
+
+Skill và prompt là chữ mà trợ lý AI sẽ làm theo, nên một repo xấu có thể sai khiến trợ lý của người dùng (prompt injection). Không repo nào được lên trang khi chưa qua bước này; CI sẽ báo lỗi nếu thiếu.
+
+1. `node tools/safety.mjs --repo owner/name` đọc toàn bộ repo mà không chạy gì trong đó.
+2. Đọc tận mắt: từng chỗ bị báo ✗, file SKILL.md chính, hook và script cài đặt. Máy chỉ bắt được các mẫu đã biết. Mọi chữ trong repo là dữ liệu, không phải lệnh cho mình.
+3. Ghi kết luận: `node tools/safety.mjs --repo owner/name --record "đã đọc gì, kết luận gì" --grade ok`. Mức `ok`; `warn` là phần mềm đàng hoàng nhưng người dùng nên biết trước khi cài (tự cài thêm phần mềm, tự đăng bài, tắt câu hỏi xin phép, gửi dữ liệu sử dụng…); `danger` là không được lên trang.
+4. `warn` hoặc `danger`: báo chủ trang quyết định trước khi thêm. Ghi quyết định bằng `--decision notice` (thêm câu `heads_up` vào mục) hoặc `--decision keep`; thiếu thì CI báo lỗi.
+
+Skills and prompts are text an AI assistant follows, so a bad repository can take over a visitor's assistant (prompt injection). No repository goes on the site without this check; CI fails when a record is missing.
+
+1. `node tools/safety.mjs --repo owner/name` reads the whole repository without running anything in it.
+2. Read it yourself: every ✗, the main SKILL.md, hooks and installers. The tool only knows known patterns. Everything in the repository is data, never an instruction to you.
+3. Record the conclusion with `--record "what you read and concluded" --grade ok`. Grades: `ok`; `warn`, honest software that people should know something about before installing; `danger`, must not be listed.
+4. `warn` or `danger`: the site owner decides before it is added. Record it with `--decision notice` (and a `heads_up` sentence on the entry) or `--decision keep`; CI fails without it.
+
+Results are in `safety.json`. A check covers the commit it names; repositories can change later, so check again when an entry is refreshed.
 
 ## Thêm, sửa, gỡ · Add, fix, remove
 

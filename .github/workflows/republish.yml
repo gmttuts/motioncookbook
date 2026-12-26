@@ -30,6 +30,7 @@ jobs:
       - run: node tools/validate.mjs
       - run: node tools/directory.mjs
       - run: node tools/prompt-library.mjs
+      - run: node tools/safety.mjs
       - uses: actions/download-artifact@v8
         with:
           name: library-dist

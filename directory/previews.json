@@ -198,6 +198,13 @@
   "credit": "github.com/EL4CTEO/blender-skills",
   "fetched": "2026-12-19"
  },
+ "bloodmotion": {
+  "file": "bloodmotion.webp",
+  "source": "readme",
+  "from": "https://raw.githubusercontent.com/bikinmotion/bloodmotion/dev/examples/launch-film.webp",
+  "credit": "github.com/bikinmotion/bloodmotion",
+  "fetched": "2026-12-26"
+ },
  "blueprint-intincrab": {
   "file": "blueprint-intincrab.webp",
   "source": "repo-demo",
@@ -405,6 +412,11 @@
   "credit": "github.com/VaneAi888/dinggao-ui",
   "fetched": "2026-12-24"
  },
+ "dissect": {
+  "file": null,
+  "source": "cover",
+  "checked": "2026-12-26"
+ },
  "doorlessai-explainer-video": {
   "file": "doorlessai-explainer-video.webp",
   "source": "readme",
@@ -586,6 +598,27 @@
   "credit": "github.com/alchaincyf/huashu-motion",
   "fetched": "2026-12-19"
  },
+ "hy-dao-dien": {
+  "file": "hy-dao-dien.webp",
+  "source": "site-og",
+  "from": "https://hy-skills-collection.vercel.app/og/skill-hy-dao-dien.jpg",
+  "credit": "hy-skills-collection.vercel.app",
+  "fetched": "2026-12-26"
+ },
+ "hy-mau-doc": {
+  "file": "hy-mau-doc.webp",
+  "source": "site-og",
+  "from": "https://hy-skills-collection.vercel.app/og/skill-hy-mau-doc.jpg",
+  "credit": "hy-skills-collection.vercel.app",
+  "fetched": "2026-12-26"
+ },
+ "hy-skill-collection": {
+  "file": "hy-skill-collection.webp",
+  "source": "site-og",
+  "from": "https://hy-skills-collection.vercel.app/og/kho-skill.jpg",
+  "credit": "hy-skills-collection.vercel.app",
+  "fetched": "2026-12-26"
+ },
  "hyperframes": {
   "file": "hyperframes.webp",
   "source": "github-og",
@@ -668,16 +701,6 @@
   },
   "credit": "github.com/RayVelez27/instalanding.ai",
   "fetched": "2026-12-24"
- },
- "jackchen-awesome-claude-opus-5-6-videos": {
-  "file": null,
-  "source": "cover",
-  "checked": "2026-12-23"
- },
- "jackchen-gpt-6-3-astra-blender": {
-  "file": null,
-  "source": "cover",
-  "checked": "2026-12-23"
  },
  "jakubkrehel-better-motion": {
   "file": "jakubkrehel-better-motion.webp",
@@ -936,6 +959,13 @@
   "from": "https://motion-graphics.org/og.jpg?v=1",
   "credit": "motion-graphics.org",
   "fetched": "2026-12-19"
+ },
+ "motion-studio-seeconever": {
+  "file": "motion-studio-seeconever.webp",
+  "source": "readme",
+  "from": "https://raw.githubusercontent.com/seeconever/motion-studio/main/assets/social-preview.png",
+  "credit": "github.com/seeconever/motion-studio",
+  "fetched": "2026-12-26"
  },
  "motion-video-kit": {
   "file": null,
@@ -1583,16 +1613,6 @@
   "file": null,
   "source": "cover",
   "checked": "2026-12-24"
- },
- "wrap-anything": {
-  "file": "wrap-anything.webp",
-  "source": "repo-demo",
-  "from": "https://github.com/Butter-Creatives/wrap-anything/blob/27480153e841393d169950477009d77a64a96970/examples/hero.gif",
-  "pick": {
-   "path": "examples/hero.gif"
-  },
-  "credit": "github.com/Butter-Creatives/wrap-anything",
-  "fetched": "2026-12-24"
  },
  "xianyu110-awesome-claude-opus-5-5": {
   "file": null,

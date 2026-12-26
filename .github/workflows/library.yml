@@ -30,6 +30,8 @@ jobs:
       - run: node tools/directory.mjs
       - run: node tools/prompt-library.mjs
       - run: node tools/film-skills.mjs --check
+      - run: node tools/safety.test.mjs
+      - run: node tools/safety.mjs # prompt injection and harmful instructions; every linked repository needs a safety record
 
   build:
     # Full loop: hyperframes check / tsc / fframes inspect -> render vi/en -> poster, contact sheet -> baseline SSIM -> clip probe -> mount probe -> site.

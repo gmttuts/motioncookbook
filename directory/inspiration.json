@@ -67,6 +67,28 @@
    }
   },
   {
+   "id": "2135100921264971953",
+   "by": "alexalbert__",
+   "name": "Alex Albert",
+   "date": "2026-12-21",
+   "model": "Opus 5.6",
+   "kind": "film",
+   "at": "reply",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2135100249622691840/img/-Zwm7FojHKHNn7dJ.jpg",
+   "title": {
+    "vi": "Bồ nông và chiếc xe đạp trên cầu gỗ",
+    "en": "A pelican and a bicycle on a pier"
+   },
+   "why": {
+    "vi": "Một câu đề bài mở, chạy ở hai model để so sánh. Opus 5.6 tự nghĩ ra cả câu chuyện và nhạc. Prompt ở phần trả lời.",
+    "en": "One open-ended line, run on two models side by side. Opus 5.6 came up with the story and music itself. Prompt is in the replies."
+   },
+   "prompt": {
+    "vi": "Làm phim ngắn 60 giây, 16:9, dựng 3D bằng Blender, về [con vật] lần đầu thử [việc khó]. Bạn tự viết cốt truyện: mong muốn, thất bại, thử lại, một kết thúc nhẹ nhàng. Không lời thoại, kể bằng cử chỉ. Bối cảnh ven biển lúc hoàng hôn, màu xám ấm, một điểm cam. Máy quay chậm, mỗi cảnh một ý. Nhạc tự viết, lớn dần ở lần thử cuối. Xuất MP4, xem lại vài khung rồi sửa chỗ gượng.",
+    "en": "Make a 60-second 16:9 short in Blender about [an animal] trying [something hard] for the first time. Write the story yourself: a wish, a failure, another try, a gentle ending. No dialogue; tell it through gesture. Seaside at dusk, warm greys with one orange accent. Slow camera, one idea per shot. Compose music that swells on the last try. Render MP4, review several frames and fix anything stiff."
+   }
+  },
+  {
    "id": "2135154052099145820",
    "by": "ogzrxf",
    "name": "ミュー",
@@ -87,6 +109,28 @@
    "prompt": {
     "vi": "Giải thích [hiện tượng tự nhiên] cho trẻ 10 tuổi trong video 40 giây, khung dọc 9:16. Vẽ phẳng kiểu in lưới chấm, xanh đêm, vàng kem, nâu cam, chữ đậm tròn. Mở bằng câu hỏi to, đưa ra một đoán sai phổ biến, làm thí nghiệm bằng hình, rồi chốt đáp án một câu. Hình chuyển chậm, mỗi lúc chỉ một thứ động. Tiếng chuông nhỏ khi lộ đáp án. Đừng dùng thuật ngữ khó. Xuất MP4, đọc thử chữ trên vài khung.",
     "en": "Explain [natural phenomenon] to a ten-year-old in a 40-second 9:16 video. Flat art with a halftone print texture, night blue, cream yellow and burnt orange, heavy rounded type. Ask the question large, show a common wrong guess, run a visual experiment, state the answer in one sentence. Move one thing at a time, slowly. A small chime at the reveal. Skip jargon. Render MP4 and read the text on several frames."
+   }
+  },
+  {
+   "id": "2135137966590984366",
+   "by": "Leo_Elory",
+   "name": "Leo",
+   "date": "2026-12-21",
+   "model": "Opus 5.6",
+   "kind": "web",
+   "at": "none",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2135137785073762304/img/qgbRIA9u_T3FBZfU.jpg",
+   "title": {
+    "vi": "Lướt sóng lớn trên trình duyệt",
+    "en": "Surfing a giant wave in the browser"
+   },
+   "why": {
+    "vi": "Không dùng công cụ làm game, chỉ code và toán, làm trong khoảng một giờ. Ánh nắng xuyên qua ngọn sóng tạo cảm giác thật.",
+    "en": "No game engine, only code and maths, made in about an hour. Sunlight passing through the crest sells the wave."
+   },
+   "prompt": {
+    "vi": "Làm game lướt sóng 3D chạy trên trình duyệt bằng JavaScript và WebGL, không dùng game engine. Một con sóng lớn cuộn liên tục, nắng xuyên qua ngọn sóng, bọt trắng và bụi nước bay theo gió. Phím mũi tên để nghiêng ván, đuổi kịp sóng thì ghi điểm. Máy quay bám thấp phía sau. Núi xanh phía xa, trời trong. Chạy mượt trên laptop thường, tự chụp lại vài khung để sửa mặt nước.",
+    "en": "Build a 3D surfing game that runs in the browser with JavaScript and WebGL, no game engine. One big wave keeps rolling, sunlight glows through the crest, white foam and spray blow with the wind. Arrow keys lean the board; staying in the pocket scores. Low camera close behind. Green mountains far away, clear sky. Keep it smooth on a normal laptop and capture frames to refine the water."
    }
   },
   {
@@ -157,6 +201,28 @@
    }
   },
   {
+   "id": "2135147978532737435",
+   "by": "anmoltukrel",
+   "name": "Anmol Tukrel",
+   "date": "2026-12-21",
+   "model": "Opus 5.6",
+   "kind": "web",
+   "at": "none",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2135131839073280000/img/sGPVVIlaWjJhkxY3.jpg",
+   "title": {
+    "vi": "Đạp xe quanh Manhattan 3D",
+    "en": "Biking around a Manhattan made of code"
+   },
+   "why": {
+    "vi": "Hơn 100 trợ lý Opus 5.6 chia nhau dựng cả khu phố, người xem đạp xe đi khám phá. Tác giả kể lại bài học ở phần trả lời.",
+    "en": "More than 100 Opus 5.6 agents split up a whole borough you can cycle through. The maker shares lessons in the replies."
+   },
+   "prompt": {
+    "vi": "Dựng [khu phố] thành thế giới 3D đi dạo được trên trình duyệt bằng Three.js, từ dữ liệu bản đồ mở có ghi nguồn. Chia việc thành từng ô phố nhỏ, mỗi ô làm xong thì kiểm tra riêng. Mở đầu nhìn từ trên cao như bản đồ giấy, rồi hạ xuống mặt đường và lên xe đạp. Nhà cửa đơn giản, màu nhạt, có cây và nước. Tải dần theo vị trí để vào trang thật nhanh.",
+    "en": "Turn [a neighbourhood] into a 3D world you can explore in the browser with Three.js, using open map data with credit. Split the work into small blocks and test each one. Open from above like a paper map, then drop to street level and onto a bicycle. Simple buildings, pale colours, trees and water. Load areas as the rider gets near so the page opens fast."
+   }
+  },
+  {
    "id": "2135146803674718503",
    "by": "owenships",
    "name": "Owen",
@@ -198,6 +264,28 @@
    "prompt": {
     "vi": "Hãy tự chọn một phép ví von bất ngờ để giới thiệu [tên sản phẩm] trong 25 giây, 16:9, giải quyết [vấn đề]. Đề xuất ba ý, chọn một rồi làm. Phong cách mô hình đồ chơi 3D, hồng phấn, xanh bạc hà, vàng bơ, chữ tròn. Nhịp: cảnh bừa bộn, sản phẩm xuất hiện, từng góc được dọn gọn, lời mời dùng thử. Máy quay lùi dần để lộ toàn cảnh. Không dùng ảnh chụp giao diện khô cứng. Xuất MP4, xem lại vài khung.",
     "en": "Pick a surprising metaphor to present [product name], which solves [problem], in 25 seconds, 16:9. Pitch three ideas, choose one, build it. Toy-model 3D look in blush pink, mint and butter yellow, rounded type. Show the mess, the product arriving, each corner tidying up, then an invitation to try. Camera slowly pulls back to reveal everything. No flat screenshots. Render MP4 and look over several frames first."
+   }
+  },
+  {
+   "id": "2135113217105895428",
+   "by": "atlastwts",
+   "name": "Atlas",
+   "date": "2026-12-21",
+   "model": "Opus 5.6",
+   "kind": "reel",
+   "at": "none",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2135112561691414528/img/U-SEFrHRVNKsVgBc.jpg",
+   "title": {
+    "vi": "Vòng kim loại óng ánh trên tấm vé tím",
+    "en": "Iridescent coil on a purple ticket"
+   },
+   "why": {
+    "vi": "Một vật thể 3D bóng bẩy đặt trên nền phẳng một màu, nên mắt nhìn thẳng vào chuyển động và chất liệu. Làm trong vài phút.",
+    "en": "One glossy 3D object on a flat single-colour ground, so the eye goes straight to motion and material. Made in minutes."
+   },
+   "prompt": {
+    "vi": "Làm video motion 12 giây, 16:9, giới thiệu tấm vé của [sự kiện]. Nền tím đậm phẳng, đường kẻ mảnh. Một dải kim loại óng ánh gồm nhiều vòng mỏng uốn lượn quanh tấm vé trắng, phản chiếu xanh lam và hồng. Chữ lớn, không chân, trượt vào từng dòng. Máy quay từ cận chất liệu lùi dần ra toàn cảnh. Nhịp nhanh rồi giữ yên 2 giây cuối. Xuất MP4, soi khung chữ có dễ đọc không.",
+    "en": "Make a 12-second 16:9 motion piece presenting a ticket for [an event]. Flat deep purple ground with thin lines. An iridescent metal ribbon of many thin rings winds around a white ticket, reflecting blue and pink. Large sans type slides in line by line. Start close on the material and pull back to the full view. Quick pace, then hold the last 2 seconds. Render MP4 and check the text is readable."
    }
   },
   {
@@ -286,6 +374,28 @@
    "prompt": {
     "vi": "Làm phim hoạt hình 3D tô mảng kiểu vẽ, 30 giây, 16:9: một [con vật] làm việc vặt, mặc kệ hỗn loạn phía sau. Trời xanh đậm, hồng đào, xanh chanh, viền đen mảnh. Chia việc thành nhân vật, phông nền, hiệu ứng rồi ghép. Nhịp: yên bình, rung nhẹ, nổ lớn, con vật chỉ phủi bụi và làm tiếp. Máy quay đổi giữa toàn cảnh và cận mặt. Nhạc đối lập: thảnh thơi. Không mượn nhân vật có sẵn. Xuất MP4, soát khung.",
     "en": "Make a 30-second 16:9 cel-shaded 3D cartoon: an original [animal] does a chore while chaos erupts behind. Bold blue sky, peach pink, lime, thin black outlines. Split the work into character, scenery and effects, then combine. Calm, a tremor, a huge blast, the animal brushes off dust and carries on. Alternate wide shots and face close-ups. Keep the music relaxed. No existing characters. Export MP4 and check frames."
+   }
+  },
+  {
+   "id": "2135157348918603994",
+   "by": "nayuengin",
+   "name": "なゆえんじん",
+   "date": "2026-12-21",
+   "model": "Opus 5.6",
+   "kind": "reel",
+   "at": "post",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2135157181825851392/img/CbgKPy38VpuLTjJM.jpg",
+   "title": {
+    "vi": "Lời chào neon trong căn phòng tối",
+    "en": "A neon hello in a dark room"
+   },
+   "why": {
+    "vi": "Chỉ yêu cầu một video khiến người xem bất ngờ, làm hoàn toàn bằng code, kể cả nhạc. Prompt nằm ngay trong bài.",
+    "en": "The brief just asks for a video that surprises, made only from code, music included. The prompt is in the post."
+   },
+   "prompt": {
+    "vi": "Làm video 90 giây, 16:9, thay lời chào của [tên], chỉ dùng code, không dùng ảnh hay nhạc tạo sẵn. Mở bằng chữ neon trắng bật sáng trong phòng tối, sàn ướt phản chiếu, một khối cam bên cạnh. Sau đó mỗi 10 giây đổi một thế giới: hạt, chất lỏng, thành phố, giấy, rồi quay về chữ đầu tiên. Nhạc tự viết, mọi cú chuyển đúng nhịp. Xuất MP4 và xem lại từng đoạn nối.",
+    "en": "Make a 90-second 16:9 hello from [name] using code only, no generated images or music. Open on white neon letters switching on in a dark room, wet floor reflecting them, an orange block beside. Then change worlds every 10 seconds: particles, liquid, a city, paper, and return to the first letters. Write the music and land every change on the beat. Render MP4 and review each join."
    }
   },
   {
@@ -418,6 +528,29 @@
    "prompt": {
     "vi": "Làm MV 30 giây, khung 16:9, cho bản nhạc tự sáng tác mô tả là [tâm trạng]. Vẽ phẳng 2D, nền đỏ rượu gần đen, mảng kem, nét đen mảnh. Bốn nhịp: mí mắt hé theo nốt đầu, trong con ngươi hiện một căn phòng nhỏ, căn phòng đầy dần đồ vật theo điệp khúc, mắt khép lại. Chuyển động bám sát phách, máy chỉ tiến vào. Tránh chớp nháy gắt. Xuất MP4 và kiểm tra vài khung hình.",
     "en": "Make a 30-second 16:9 music video for an original tune described as [mood]. Flat 2D, a near-black wine background, cream shapes and fine black lines. Four beats: eyelids part on the first note, a small room appears inside the pupil, the room fills with objects through the chorus, the eye closes. Movement follows the beat and the camera only moves inward. Avoid harsh flashing. Render to MP4 and check several frames before handing over."
+   }
+  },
+  {
+   "id": "2135450436022817118",
+   "by": "semichenkko",
+   "name": "Semichenko",
+   "date": "2026-12-22",
+   "model": "Opus 5.6",
+   "kind": "film",
+   "at": "reply",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2135450200491638784/img/moXB8w5P06lR2hGr.jpg",
+   "tall": true,
+   "title": {
+    "vi": "Người lữ hành giữa gió cát sa mạc",
+    "en": "A traveller crossing the desert wind"
+   },
+   "why": {
+    "vi": "Đặt bản từ prompt đầu cạnh bản cuối. Gọi tên rõ chất cát, ánh sáng, vải bay và máy quay thì hình khác hẳn. Prompt ở phần trả lời.",
+    "en": "The first and final prompt side by side. Naming the sand, light, cloth and camera changes everything. Prompt is in the replies."
+   },
+   "prompt": {
+    "vi": "Dựng cảnh 3D 12 giây, 16:9, bằng Blender: một lữ khách đi ngược gió qua đồi cát lớn, nhìn từ phía sau. Cát có vân nhỏ và dấu chân lún, áo choàng cũ bay theo mô phỏng vải, bụi cát là là mặt đất. Nắng xiên qua lớp bụi, tàn tích mờ phía xa. Máy quay đi theo hơi trễ một nhịp. Tránh mặt cát nhẵn và bước chân trượt. Xuất vài ảnh thử, sửa chỗ giả nhất rồi mới xuất phim.",
+    "en": "Build a 12-second 16:9 scene in Blender: a traveller walks against the wind over great dunes, seen from behind. Rippled sand with sinking footprints, a worn cape moved by cloth simulation, dust skimming the ground. Low sun through haze, faint ruins far off. The camera follows slightly late. Avoid smooth sand and sliding feet. Render test stills, fix the most fake thing, then render the film."
    }
   },
   {
@@ -862,6 +995,51 @@
    "prompt": {
     "vi": "Làm quảng cáo vuông 1:1 dài 12 giây cho [món ăn của bạn], vẽ kiểu sáp màu trên giấy, nét rung nhẹ như vẽ tay. Màu cam, kem, nâu ấm, khung tròn viền đen. Nhịp: cận món ăn được mở ra, nhân vật nếm, má ửng hồng và ba vạch vui bật lên, tên món viết tay hiện dưới. Hơi ấm bay chậm. Âm nhai giòn khẽ và đàn gỗ. Tránh bóng đổ 3D. Xuất MP4, kiểm tra vài khung.",
     "en": "Make a 12-second square 1:1 ad for [your snack] in crayon on paper, with gently boiling hand-drawn lines. Orange, cream and warm brown inside a round frame with a black surround. Beats: close on the food being opened, a character tastes it, cheeks blush and three little sparks pop, the name is handwritten below. Slow steam, soft bite sound and marimba. No 3D shading. Render to MP4 and check frames."
+   }
+  },
+  {
+   "id": "2135405034997506299",
+   "by": "laurgrowth",
+   "name": "Laur",
+   "date": "2026-12-22",
+   "model": "Opus 5.6",
+   "kind": "web",
+   "at": "none",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2135404983936057344/img/CEgLYc4ihY7IQ_Ym.jpg",
+   "title": {
+    "vi": "Xe đỏ lao trên đường đèo ban đêm",
+    "en": "A red car racing a night mountain road"
+   },
+   "why": {
+    "vi": "Một game đua chơi được ngay trên web, làm trong 20 phút. Mặt đường ướt phản chiếu đèn khiến cảnh đêm có chiều sâu.",
+    "en": "A racing game you can play on the web, made in 20 minutes. Lamps reflected on wet asphalt give the night its depth."
+   },
+   "prompt": {
+    "vi": "Làm game đua xe đêm 3D chạy trên trình duyệt bằng Three.js. Xe đỏ không có tên hãng, đường đèo ướt sau mưa, đèn đường vàng, vách đá bên trái. Phím mũi tên để lái, sáu cổng thời gian, đồng hồ lớn giữa màn hình, tốc độ ở góc phải. Vệt đèn hậu kéo dài khi tăng tốc. Máy quay rung nhẹ ở tốc độ cao. Kiểm tra chạy mượt và chữ luôn đọc được.",
+    "en": "Build a 3D night racing game in the browser with Three.js. A red car with no brand, a mountain road wet after rain, amber street lamps, a rock wall on the left. Arrow keys steer, six time gates, a large timer at the top centre and speed in the lower right. Tail lights streak under acceleration. The camera shakes slightly at speed. Check that it runs smoothly and the text stays readable."
+   }
+  },
+  {
+   "id": "2134325367271829713",
+   "by": "athensxbt",
+   "name": "Athens",
+   "date": "2026-12-19",
+   "model": "GPT-6.3 Astra",
+   "kind": "web",
+   "at": "post",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2134324578029600768/img/V6V1ZbgbHKHRjLw5.jpg",
+   "tall": true,
+   "title": {
+    "vi": "Đồng hồ cơ bung rời từng linh kiện",
+    "en": "A mechanical watch bursting into parts"
+   },
+   "why": {
+    "vi": "Cùng một câu đề bài cho hai model: trên là GPT-6.3 Astra, dưới là Opus 5.6. Đòi đủ từng bánh răng, con ốc nên dễ thấy khác biệt.",
+    "en": "The same line for two models: GPT-6.3 Astra on top, Opus 5.6 below. Asking for every gear and screw makes the difference easy to see."
+   },
+   "prompt": {
+    "vi": "Dựng [món đồ cơ khí] bằng Three.js, đủ từng bánh răng, ốc vít và lò xo, không dùng tên hay logo hãng thật. Nền trắng, bóng đổ mềm, kim loại và một màu nhấn. Mở đầu các linh kiện bay rời, xoay chậm, rồi ráp lại theo đúng thứ tự từ trong ra ngoài và bắt đầu chạy. Kéo chuột để xoay, có nút tách và ráp. Kiểm tra không linh kiện nào xuyên qua nhau.",
+    "en": "Build [a mechanical object] in Three.js with every gear, screw and spring, using no real brand name or logo. White background, soft shadows, metal plus one accent colour. Open with the parts floating apart and turning slowly, then assemble them from the inside out until it runs. Drag to rotate, with buttons to take apart and rebuild. Check that no parts pass through each other."
    }
   },
   {
@@ -1731,6 +1909,28 @@
    "prompt": {
     "vi": "Làm cảnh 3D 20 giây 16:9 ngồi trên [phương tiện công cộng ở thành phố của bạn] lúc trời mưa tối. Trong xe xanh xám, ngoài phố đèn vàng và hồng. Máy đặt ngang tầm mắt, rung nhẹ theo đường. Nhịp: nước chảy trên kính, phố trôi qua, xe vào bến, cửa mở, tiếng ồn ùa vào, xe đi tiếp. Hành khách chỉ cử động nhỏ, không rõ mặt. Âm mưa và bánh xe. Tránh cảnh ngoài lặp lại. Xuất MP4, xem khung.",
     "en": "Create a 20-second 16:9 3D ride on [public transport in your city] on a rainy evening. Grey-green interior, amber and pink street lights outside. Eye-level camera with gentle sway. Beats: rain streaks, shops sliding by, pulling into a stop, doors open and noise rushes in, moving on. Passengers make small gestures, faces unreadable. Rain and wheel sounds. Never repeat the street loop visibly. Render to MP4 and check frames."
+   }
+  },
+  {
+   "id": "2135210108762341820",
+   "by": "nayuengin",
+   "name": "なゆえんじん",
+   "date": "2026-12-22",
+   "model": "Opus 5.6",
+   "kind": "film",
+   "at": "post",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2135209354592915456/img/UPA2v1riZEFS69gZ.jpg",
+   "title": {
+    "vi": "Ngọn hải đăng gửi sáng tới ngôi nhà",
+    "en": "A lighthouse shining to a lone house"
+   },
+   "why": {
+    "vi": "Chỉ xin một tác phẩm có câu chuyện, làm bằng Blender. Cốt truyện, dựng hình và chuyển động đều do model tự lo.",
+    "en": "The brief only asks for a piece with a story, made in Blender. The model handled plot, modelling and animation alone."
+   },
+   "prompt": {
+    "vi": "Làm phim hoạt hình 45 giây, 16:9, bằng Blender, kể về hai nơi ở xa nhau trò chuyện bằng ánh sáng: [nơi A] và [nơi B]. Đêm xanh đậm, trăng khuyết, đèn vàng ấm soi trên mặt nước. Bốn đoạn: chào, chờ, mất tín hiệu, sáng lại. Ít chữ, đặt thấp, hiện chậm. Máy quay gần như đứng yên. Tiếng sóng và đàn piano thưa. Giữ đủ sáng để thấy rõ hình. Xuất MP4 và soi khung tối nhất.",
+    "en": "Make a 45-second 16:9 animation in Blender about two distant places talking through light: [place A] and [place B]. Deep blue night, crescent moon, warm lamps reflected on water. Four parts: greeting, waiting, lost signal, light again. Few words, set low, fading in slowly. Nearly still camera. Waves and sparse piano. Keep it bright enough to read. Render MP4 and check the darkest frame."
    }
   },
   {

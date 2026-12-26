@@ -1,0 +1,127 @@
+{
+ "source": {
+  "id": "motion-studio",
+  "name": "Motion Studio",
+  "url": "https://github.com/seeconever/motion-studio",
+  "author": "seeconever",
+  "license": "MIT",
+  "license_url": "https://github.com/seeconever/motion-studio/blob/b9628049fbd71cc316b143e0f7120264e000cf0a/LICENSE",
+  "license_evidence": "LICENSE at the repository root: MIT, © 2026 seeconever.",
+  "attribution": "From seeconever/motion-studio, MIT, © 2026 seeconever. Vietnamese translation by Motion Cookbook",
+  "snapshot": {
+   "date": "2026-12-27",
+   "commit": "b9628049fbd71cc316b143e0f7120264e000cf0a"
+  },
+  "notes": "The three briefs in examples/, verbatim. The other 15 prompts are on the author's own page behind a post on X and are not copied. Clips credited in the repository belong to their makers. Vietnamese translation by Motion Cookbook.",
+  "rank": 7
+ },
+ "items": [
+  {
+   "id": "motion-studio-rings",
+   "title": {
+    "en": "Through the rings of a gas planet",
+    "vi": "Xuyên qua vành đai hành tinh"
+   },
+   "summary": {
+    "en": "Ten seconds that make you feel small: rings that look solid from afar turn into tumbling ice boulders.",
+    "vi": "Mười giây khiến người xem thấy mình nhỏ bé: vành đai nhìn xa như một đĩa liền, lại gần hoá ra hàng nghìn tảng băng."
+   },
+   "prompt": {
+    "orig": "Make me feel small in 10 seconds.\n\nWe drift just above the rings of a pale gas planet and then sink through them. From far away they look like a solid disc. Up close they turn into thousands of dirty ice boulders, each one rolling slowly, and suddenly we are between them.\n\nthree.js only, code only, 1920x1080, 60 fps. One sun, far left, hard and white. The planet throws its shadow across the rings and the rings throw thin lines back on the planet. Black stays black: very few stars, no coloured nebula, no lens flare.\n\nScale is the whole trick. Three sizes of ice, the nearest one bigger than the frame and slightly out of focus. The camera never speeds up, only the rocks tell you how fast you are.\n\nEverything must depend on t alone, so any second can be redrawn. Render six stills, tell me what gives away that it is a computer picture, fix the worst thing, repeat three times. Low rumble, no music. Save rings.mp4.",
+    "lang": "en",
+    "vi": "Hãy khiến tôi thấy mình nhỏ bé trong 10 giây.\n\nTa trôi ngay phía trên vành đai của một hành tinh khí màu nhạt rồi chìm xuyên qua. Nhìn từ xa, vành đai giống một chiếc đĩa liền khối. Lại gần, nó hoá thành hàng nghìn tảng băng bẩn, tảng nào cũng lăn chậm, và bất chợt ta đang ở giữa chúng.\n\nChỉ dùng three.js, chỉ dùng code, 1920x1080, 60 fps. Một mặt trời, xa bên trái, gắt và trắng. Hành tinh đổ bóng ngang vành đai, còn vành đai hắt những vệt bóng mảnh trở lại hành tinh. Màu đen vẫn là đen: rất ít sao, không tinh vân màu, không loé ống kính.\n\nTỉ lệ là toàn bộ bí quyết. Ba cỡ băng, tảng gần nhất lớn hơn cả khung hình và hơi mất nét. Máy quay không bao giờ tăng tốc, chỉ những tảng đá cho biết ta đang đi nhanh cỡ nào.\n\nMọi thứ chỉ phụ thuộc vào t, để giây nào cũng vẽ lại được. Xuất sáu ảnh tĩnh, nói cho tôi biết điều gì làm lộ đây là hình máy tính, sửa chỗ tệ nhất, lặp lại ba lần. Tiếng ù trầm, không nhạc. Lưu thành rings.mp4."
+   },
+   "source_url": "https://github.com/seeconever/motion-studio/blob/b9628049fbd71cc316b143e0f7120264e000cf0a/examples/01-through-the-rings.md",
+   "license": "MIT",
+   "license_evidence": "LICENSE at the repository root: MIT, © 2026 seeconever.",
+   "engines": [
+    "three"
+   ],
+   "focus": [
+    "3d"
+   ],
+   "tags": [
+    "space",
+    "camera"
+   ],
+   "meta": {
+    "stack": "Three.js",
+    "aspect": "16:9",
+    "duration_s": 10
+   }
+  },
+  {
+   "id": "motion-studio-night-market",
+   "title": {
+    "en": "Night market opener on the beat",
+    "vi": "Mở màn chợ đêm theo nhịp"
+   },
+   "summary": {
+    "en": "Nine seconds for an invented night market: a plate slams in, dishes spin out and a receipt prints, all on a 120 BPM grid.",
+    "vi": "Chín giây cho một khu chợ đêm hư cấu: đĩa đập vào khung, món ăn xoay ra, hoá đơn in xuống, tất cả đúng nhịp 120 BPM."
+   },
+   "prompt": {
+    "orig": "9 seconds of motion design for an invented night market called \"Late Plates\". 1080x1350, 60 fps, HTML and SVG, one GSAP timeline, paused and moved by time only.\n\nPalette: ink, rice white, chilli red, one hit of lime. Type: one wide heavy face from a free licence.\n\nMusic grid is 120 BPM, so one beat is 30 frames. Put every landing on it:\nbeat 0: plate slams in, already full size, frame 0 is a poster\nbeats 2 to 5: four dishes spin out of it like cards\nbeat 6: receipt prints down, text types with it\nbeats 8 to 11: everything folds into a map of stalls\nbeat 12: name, date, hold still for 2 seconds\n\nFast in, small overshoot, calm settle. Neighbours start 2 to 3 frames apart. Nothing fades in when it could arrive. No two moves in a row with the same direction.\n\nShow me 8 frames in a row around beat 2, then tune the spacing. Claps, plate hits, printer. lateplates.mp4",
+    "lang": "en",
+    "vi": "9 giây motion design cho một khu chợ đêm hư cấu tên là \"Late Plates\". 1080x1350, 60 fps, HTML và SVG, một timeline GSAP duy nhất, ở trạng thái dừng và chỉ di chuyển theo thời gian.\n\nBảng màu: mực đen, trắng gạo, đỏ ớt, một điểm nhấn xanh chanh. Chữ: một kiểu chữ rộng, đậm, có giấy phép miễn phí.\n\nLưới nhạc là 120 BPM, vậy một nhịp là 30 khung hình. Đặt mọi cú đáp đúng vào đó:\nnhịp 0: chiếc đĩa đập vào, đã đủ kích thước, khung 0 là một tấm poster\nnhịp 2 đến 5: bốn món ăn xoay ra khỏi đĩa như những lá bài\nnhịp 6: hoá đơn in xuống, chữ gõ theo cùng\nnhịp 8 đến 11: mọi thứ gấp lại thành bản đồ các quầy hàng\nnhịp 12: tên, ngày, giữ yên 2 giây\n\nVào nhanh, vọt quá một chút, dừng êm. Các phần tử cạnh nhau bắt đầu cách nhau 2 đến 3 khung hình. Không thứ gì hiện mờ dần nếu nó có thể lao tới. Không có hai chuyển động liền nhau cùng hướng.\n\nCho tôi xem 8 khung liên tiếp quanh nhịp 2, rồi chỉnh khoảng cách. Tiếng vỗ tay, tiếng đĩa va, tiếng máy in. lateplates.mp4"
+   },
+   "source_url": "https://github.com/seeconever/motion-studio/blob/b9628049fbd71cc316b143e0f7120264e000cf0a/examples/02-night-market-opener.md",
+   "license": "MIT",
+   "license_evidence": "LICENSE at the repository root: MIT, © 2026 seeconever.",
+   "engines": [
+    "gsap",
+    "svg",
+    "html-css"
+   ],
+   "focus": [
+    "kinetic-type",
+    "launch-video",
+    "social-vertical"
+   ],
+   "tags": [
+    "food",
+    "beat"
+   ],
+   "meta": {
+    "stack": "HTML, SVG, GSAP",
+    "aspect": "4:5",
+    "duration_s": 9
+   }
+  },
+  {
+   "id": "motion-studio-music-box",
+   "title": {
+    "en": "A paper strip music box",
+    "vi": "Hộp nhạc chạy bằng dải giấy"
+   },
+   "summary": {
+    "en": "The tune comes first: every punched hole is one note, and every note draws a petal until the flower is complete.",
+    "vi": "Nhạc có trước, hình theo sau: mỗi lỗ đục là một nốt, mỗi nốt vẽ một cánh hoa cho tới khi bông hoa trọn vẹn."
+   },
+   "prompt": {
+    "orig": "Start with the ear. Compose a 16 second music box tune in 3/4 with Tone.js: a melody people can hum after one listen, a second voice that answers it, one wrong note near the end that gets corrected. Render it offline to a WAV and give me the note list as JSON.\n\nNow let that JSON build the picture. A strip of cream paper with punched holes runs through a small brass music box. Each hole is one note: position is pitch, distance is time. When a hole reaches the comb, that tooth lifts and snaps, a grain of dust jumps, and a thin line of ink draws one petal on the paper behind it. By the last note the petals are a full flower.\n\nIf I change a note in the JSON, sound and picture must both change.\n\nCheck: distance between note time and tooth snap, maximum one frame. Paper never slips. Macro lens, warm desk lamp, paper fibres visible. 1080x1350, 60 fps, three.js for the picture. musicbox.mp4",
+    "lang": "en",
+    "vi": "Bắt đầu từ đôi tai. Soạn một giai điệu hộp nhạc dài 16 giây, nhịp 3/4, bằng Tone.js: giai điệu nghe một lần là ngân nga được, một bè thứ hai đáp lại, một nốt sai gần cuối rồi được sửa đúng. Xuất ngoại tuyến ra WAV và đưa tôi danh sách nốt dạng JSON.\n\nGiờ để JSON đó dựng nên hình ảnh. Một dải giấy màu kem đục lỗ chạy qua chiếc hộp nhạc nhỏ bằng đồng thau. Mỗi lỗ là một nốt: vị trí là cao độ, khoảng cách là thời gian. Khi một lỗ chạm tới lược, chiếc răng đó nhấc lên rồi bật xuống, một hạt bụi nảy lên, và một nét mực mảnh vẽ một cánh hoa trên tờ giấy phía sau. Tới nốt cuối, các cánh hoa thành một bông trọn vẹn.\n\nNếu tôi đổi một nốt trong JSON, cả âm thanh lẫn hình ảnh đều phải đổi theo.\n\nKiểm tra: khoảng lệch giữa thời điểm nốt và lúc răng bật, tối đa một khung hình. Giấy không bao giờ trượt. Ống kính macro, đèn bàn ấm, thấy rõ thớ giấy. 1080x1350, 60 fps, three.js cho phần hình. musicbox.mp4"
+   },
+   "source_url": "https://github.com/seeconever/motion-studio/blob/b9628049fbd71cc316b143e0f7120264e000cf0a/examples/03-paper-strip-music-box.md",
+   "license": "MIT",
+   "license_evidence": "LICENSE at the repository root: MIT, © 2026 seeconever.",
+   "engines": [
+    "three"
+   ],
+   "focus": [
+    "3d",
+    "social-vertical"
+   ],
+   "tags": [
+    "music",
+    "macro"
+   ],
+   "meta": {
+    "stack": "Tone.js, Three.js",
+    "aspect": "4:5",
+    "duration_s": 16
+   }
+  }
+ ]
+}

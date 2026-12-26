@@ -256,6 +256,7 @@ a.link:hover{text-decoration:underline}
 .foot-site h4{font-size:13px;font-weight:600;margin-bottom:10px}
 .foot-site ul{list-style:none;margin:0;padding:0;display:grid;gap:7px;font-size:13.5px;color:var(--ink-2)}
 .foot-site ul a:hover{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+.foot-site .cup-b{margin-top:14px}
 .foot-site .about{font-size:13.5px;color:var(--ink-2);max-width:380px}
 .foot-site .base{grid-column:1/-1;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;padding-top:18px;border-top:1px solid var(--line);font-size:12.5px;color:var(--ink-3)}
 
@@ -275,7 +276,7 @@ a.link:hover{text-decoration:underline}
 
 /* ---------- responsive ---------- */
 @media (max-width:1180px){.searchbtn{width:220px}.nav a{padding:7px 8px}}
-@media (max-width:1020px){.nav,.top .tools .gh{display:none}.menubtn{display:inline-grid}.searchbtn{width:auto;flex:1;max-width:420px}.top .spacer{display:none}}
+@media (max-width:1020px){.nav,.top .tools .gh,.top .tools .cup{display:none}.menubtn{display:inline-grid}.searchbtn{width:auto;flex:1;max-width:420px}.top .spacer{display:none}}
 @media (max-width:900px){.pgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.foot-site .wrap{grid-template-columns:1fr 1fr}.cmdk .body{grid-template-columns:1fr}.cmdk .pv{display:none}}
 @media (max-width:640px){
   :root{--gut:16px}
@@ -333,7 +334,7 @@ a.link:hover{text-decoration:underline}
 .searchbtn kbd{flex:none}
 .tools{flex:none}
 @media (max-width:1180px){
-  .nav,.top .tools .gh{display:none}
+  .nav,.top .tools .gh,.top .tools .cup{display:none}
   .menubtn{display:inline-grid}
   .searchbtn{flex:1 1 auto;max-width:480px;width:auto}
 }
@@ -601,6 +602,7 @@ code.c{font:500 .88em var(--mono);padding:1px 5px;border-radius:4px;background:v
   <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5Z"/></symbol>
   <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></symbol>
   <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-cup" viewBox="0 0 24 24"><path d="M4 9h13v7a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4zM17 10.5h1.2a2.8 2.8 0 0 1 0 5.6H17M8 2.8c-.9 1.2.9 2 0 3.2M12.5 2.8c-.9 1.2.9 2 0 3.2"/></symbol>
   <symbol id="i-ext" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></symbol>
   <symbol id="i-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
   <symbol id="i-left" viewBox="0 0 24 24"><path d="M19 12H5M11 18l-6-6 6-6"/></symbol>
@@ -645,6 +647,7 @@ code.c{font:500 .88em var(--mono);padding:1px 5px;border-radius:4px;background:v
       <button class="iconbtn theme-t" type="button" data-theme-toggle aria-label="Đổi giao diện sáng/tối" data-i18n-attr="aria-label:theme.toggle">
         <svg class="ic i-sun"><use href="#i-sun"/></svg><svg class="ic i-moon"><use href="#i-moon"/></svg>
       </button>
+      <a class="iconbtn cup" href="https://buymeacoffee.com/gmttuts" target="_blank" rel="noopener" title="Mời tác giả ly cà phê" aria-label="Mời tác giả ly cà phê (Buy Me a Coffee)" data-i18n-attr="title:sup.cta;aria-label:sup.label"><svg class="ic"><use href="#i-cup"/></svg></a>
       <a class="iconbtn gh" href="https://github.com/gmttuts/motioncookbook" rel="noopener" aria-label="GitHub: gmttuts/motioncookbook"><svg class="ic"><use href="#i-gh"/></svg></a>
       <button class="iconbtn menubtn" type="button" data-open-menu aria-label="Mở menu" data-i18n-attr="aria-label:menu.open" aria-expanded="false"><svg class="ic"><use href="#i-menu"/></svg></button>
     </div>
@@ -662,6 +665,7 @@ code.c{font:500 .88em var(--mono);padding:1px 5px;border-radius:4px;background:v
       <a data-nav="inspiration" href="inspiration.html" data-keep-lang><span data-i18n="nav.inspiration">Cảm hứng</span><svg class="ic"><use href="#i-chevr"/></svg></a>
       <a data-nav="agents" href="agents.html" data-keep-lang><span data-i18n="nav.agents">Cách dùng</span><svg class="ic"><use href="#i-chevr"/></svg></a>
       <a data-nav="collections" href="collections.html" data-keep-lang><span data-i18n="nav.collections">Nơi tìm thêm</span><svg class="ic"><use href="#i-chevr"/></svg></a>
+      <a href="https://buymeacoffee.com/gmttuts" target="_blank" rel="noopener"><span data-i18n="sup.cta">Mời tác giả ly cà phê</span><svg class="ic"><use href="#i-cup"/></svg></a>
       <a href="https://github.com/gmttuts/motioncookbook" rel="noopener"><span>GitHub</span><svg class="ic"><use href="#i-ext"/></svg></a>
     </nav>
     <div style="display:flex;align-items:center;justify-content:space-between;min-height:56px">
@@ -724,6 +728,11 @@ code.c{font:500 .88em var(--mono);padding:1px 5px;border-radius:4px;background:v
           <div class="lcards" id="lcards"></div>
           <p class="sub" style="margin-top:14px" data-i18n="ab.marks">Logo của các công cụ và model thuộc về chủ sở hữu của chúng, chỉ dùng để cho biết mẫu hay skill đi với công cụ nào.</p>
         </section>
+        <section class="dsec" id="support" aria-labelledby="h-support">
+          <h2 id="h-support"><span data-i18n="ab.s.support">Ủng hộ Motion Cookbook</span></h2>
+          <p class="sub" data-i18n="ab.supportP">Trang này miễn phí, không cần tài khoản. Nếu thấy có ích, bạn có thể mời người làm trang một ly cà phê. Khoản này dành cho Motion Cookbook, không chuyển tới tác giả của từng prompt hay skill; muốn ủng hộ họ, hãy mở link nguồn ở mỗi mục.</p>
+          <a class="btn primary" href="https://buymeacoffee.com/gmttuts" target="_blank" rel="noopener" style="margin-top:14px"><svg class="ic"><use href="#i-cup"/></svg><span data-i18n="sup.cta">Mời tác giả ly cà phê</span></a>
+        </section>
         <section class="dsec" id="takedown" aria-labelledby="h-takedown">
           <h2 id="h-takedown"><span data-i18n="ab.s.takedown">Gỡ nội dung và đề xuất</span></h2>
           <p class="sub" data-i18n="ab.takedownP">Cả hai gửi qua mục Issues trên GitHub (cần có tài khoản GitHub), để mọi thay đổi đều công khai.</p>
@@ -747,6 +756,7 @@ code.c{font:500 .88em var(--mono);padding:1px 5px;border-radius:4px;background:v
     <div>
       <a class="brand" href="index.html" data-keep-lang><i aria-hidden="true"></i><b>Motion Cookbook</b></a>
       <p class="about" style="margin-top:10px" data-i18n="foot.about">Thư mục skill, bộ sưu tập và thư viện prompt motion, cùng các công thức video có demo tiếng Việt và tiếng Anh. Mỗi mục ghi rõ nguồn và giấy phép.</p>
+      <a class="btn cup-b" href="https://buymeacoffee.com/gmttuts" target="_blank" rel="noopener"><svg class="ic"><use href="#i-cup"/></svg><span data-i18n="sup.cta">Mời tác giả ly cà phê</span></a>
     </div>
     <div>
       <h4 data-i18n="foot.browse">Duyệt</h4>
@@ -832,7 +842,7 @@ const S = {
     "k.move": "chọn", "k.open": "mở", "k.copy": "chép prompt / lệnh cài", "k.scope": "đổi phạm vi", "k.btns": "tới các nút",
     "foot.about": "Thư mục skill, bộ sưu tập và thư viện prompt motion, cùng các công thức video có demo tiếng Việt và tiếng Anh. Mỗi mục ghi rõ nguồn và giấy phép.",
     "foot.browse": "Duyệt", "foot.agents": "Cho agent", "foot.plugin": "Plugin và MCP", "foot.project": "Dự án", "foot.method": "Giới thiệu và phương pháp", "foot.sources": "Nguồn và giấy phép",
-    "foot.takedown": "Yêu cầu gỡ nội dung", "foot.suggest": "Đề xuất prompt hoặc skill", "foot.links": "Các mục bên ngoài chỉ là liên kết; mô tả do Motion Cookbook viết, nội dung thuộc về tác giả.",
+    "sup.cta": "Mời tác giả ly cà phê", "sup.label": "Mời tác giả ly cà phê (Buy Me a Coffee)", "foot.takedown": "Yêu cầu gỡ nội dung", "foot.suggest": "Đề xuất prompt hoặc skill", "foot.links": "Các mục bên ngoài chỉ là liên kết; mô tả do Motion Cookbook viết, nội dung thuộc về tác giả.",
     build: (d) => `Bản dựng ${d} · dữ liệu kiểm tra ngày ${d}`,
     scopeAll: "Tất cả", scopePrompt: "Prompt", scopeSkill: "Skill", scopeCol: "Bộ sưu tập", scopeRecipe: "Công thức",
     grpPrompt: "Prompt", grpSkill: "Skill", grpCol: "Bộ sưu tập", grpRecipe: "Công thức",
@@ -855,7 +865,7 @@ const S = {
     "k.move": "select", "k.open": "open", "k.copy": "copy prompt / install", "k.scope": "change scope", "k.btns": "to the buttons",
     "foot.about": "A directory of motion skills, collections and a prompt library, plus video recipes with Vietnamese and English demos. Every item names its source and licence.",
     "foot.browse": "Browse", "foot.agents": "For agents", "foot.plugin": "Plugin and MCP", "foot.project": "Project", "foot.method": "About and method", "foot.sources": "Sources and licences",
-    "foot.takedown": "Takedown request", "foot.suggest": "Suggest a prompt or skill", "foot.links": "External items are links only; descriptions are ours, content belongs to its authors.",
+    "sup.cta": "Buy me a coffee", "sup.label": "Support Motion Cookbook on Buy Me a Coffee", "foot.takedown": "Takedown request", "foot.suggest": "Suggest a prompt or skill", "foot.links": "External items are links only; descriptions are ours, content belongs to its authors.",
     build: (d) => `Built ${d} · data checked ${d}`,
     scopeAll: "All", scopePrompt: "Prompts", scopeSkill: "Skills", scopeCol: "Collections", scopeRecipe: "Recipes",
     grpPrompt: "Prompts", grpSkill: "Skills", grpCol: "Collections", grpRecipe: "Recipes",
@@ -896,7 +906,7 @@ const L = {
   },
   madeShort: { vi: { rendered: "render từ mã MIT của tác giả", "author-film": "phim của tác giả", "recorded-demo": "demo do tác giả ghi", "author-gif": "cắt từ GIF của tác giả" }, en: { rendered: "rendered from author's MIT code", "author-film": "author's film", "recorded-demo": "author's recorded demo", "author-gif": "cut from author's GIF" } },
   langName: { vi: { en: "tiếng Anh", pt: "tiếng Bồ Đào Nha", zh: "tiếng Trung", vi: "tiếng Việt", ja: "tiếng Nhật" }, en: { en: "English", pt: "Portuguese", zh: "Chinese", vi: "Vietnamese", ja: "Japanese" } },
-  srcShort: { "ai-css-animations": "AI CSS Animations", "motion-prompt": "Motion Prompt", "mg-styles-15": "mg-styles-15", "lucian-uxui-prompt": "Lucian UX/UI", "youtube-ai-motion-graphics": "TEIN AI", athemeroy: "athemeroy", "ai-motion-library": "AI Motion Library", "snow-globe": "Snow Globe", "cab-9-chase": "Cab 9 Chase", "millzach-agent-demos": "Agent demos", "film-director": "film-director", "lumreels": "LumReels", "hyperframes-templates": "HyperFrames", "chatgpt-launch-video": "chatgpt-launch-video", "video-gen": "Video-Gen", "astra-ghost-corridor": "Ghost corridor", "unbuilt-empires": "Unbuilt Empires", "edinburgh-lens": "Edinburgh Through the Lens", "kowloon-1989": "Kowloon 1989", "openengineering": "OpenEngineering", "astra-studies": "Astra Studies", "cpp-3d-styles": "C++ 3D Styles", "animation-styles": "Animation Styles", "launch-video-skills": "Launch Video Skills", "astra-animation-styles": "Astra Animation Styles", "dinggao-ui": "Dinggao UI", instalanding: "InstaLanding", claymation: "Claymation", "opus-motion-library": "Opus Motion Library", kokonutui: "Kokonut UI", "html-ppt-skill": "HTML PPT", "code-animation-skill": "Code Animation", "saas-motion-kit": "SaaS Motion Kit", "blender-film-making": "Blender Film Making", "explainer-video": "Explainer Video", "bb-video": "BB-Video", "reel-skills": "Reel Skills" },
+  srcShort: { "ai-css-animations": "AI CSS Animations", "motion-prompt": "Motion Prompt", "mg-styles-15": "mg-styles-15", "lucian-uxui-prompt": "Lucian UX/UI", "youtube-ai-motion-graphics": "TEIN AI", athemeroy: "athemeroy", "ai-motion-library": "AI Motion Library", "snow-globe": "Snow Globe", "cab-9-chase": "Cab 9 Chase", "millzach-agent-demos": "Agent demos", "film-director": "film-director", "lumreels": "LumReels", "hyperframes-templates": "HyperFrames", "chatgpt-launch-video": "chatgpt-launch-video", "video-gen": "Video-Gen", "astra-ghost-corridor": "Ghost corridor", "unbuilt-empires": "Unbuilt Empires", "edinburgh-lens": "Edinburgh Through the Lens", "kowloon-1989": "Kowloon 1989", "openengineering": "OpenEngineering", "astra-studies": "Astra Studies", "cpp-3d-styles": "C++ 3D Styles", "animation-styles": "Animation Styles", "launch-video-skills": "Launch Video Skills", "astra-animation-styles": "Astra Animation Styles", "dinggao-ui": "Dinggao UI", instalanding: "InstaLanding", claymation: "Claymation", "opus-motion-library": "Opus Motion Library", kokonutui: "Kokonut UI", "html-ppt-skill": "HTML PPT", "code-animation-skill": "Code Animation", "saas-motion-kit": "SaaS Motion Kit", "blender-film-making": "Blender Film Making", "explainer-video": "Explainer Video", "bb-video": "BB-Video", "reel-skills": "Reel Skills", "video-shotcraft": "Video Shotcraft" },
   lic: { "CC0-1.0": "CC0 1.0", "CC-BY-4.0": "CC BY 4.0" },
 };
 let lang = params().get("lang") === "en" ? "en" : "vi";
@@ -1329,8 +1339,9 @@ Object.assign(MC.S.vi, {
   "ab.s.recipes": "Công thức video được kiểm tra thế nào", "ab.s.sources": "Nguồn và giấy phép",
   "ab.sourcesP": "Có hai loại nguồn. Nguồn đã nhập: nội dung nằm trên trang này, kèm giấy phép gốc. Nguồn chỉ liên kết: chúng tôi viết mô tả riêng và dẫn bạn sang trang của tác giả.",
   "ab.s.license": "Giấy phép của Motion Cookbook", "ab.marks": "Logo của các công cụ và model thuộc về chủ sở hữu của chúng, chỉ dùng để cho biết mẫu hay skill đi với công cụ nào.", "ab.licenseP": "Theo README và file LICENSE trong repo gmttuts/motioncookbook.",
+  "ab.s.support": "Ủng hộ Motion Cookbook", "ab.supportP": "Trang này miễn phí, không cần tài khoản. Nếu thấy có ích, bạn có thể mời người làm trang một ly cà phê. Khoản này dành cho Motion Cookbook, không chuyển tới tác giả của từng prompt hay skill; muốn ủng hộ họ, hãy mở link nguồn ở mỗi mục.",
   "ab.s.takedown": "Gỡ nội dung và đề xuất", "ab.takedownP": "Cả hai gửi qua mục Issues trên GitHub (cần có tài khoản GitHub), để mọi thay đổi đều công khai.",
-  "ab.toc.mission": "Để làm gì", "ab.toc.method": "Cách thu thập prompt", "ab.toc.previews": "Video xem trước", "ab.toc.recipes": "Công thức", "ab.toc.sources": "Nguồn và giấy phép", "ab.toc.license": "Giấy phép của trang", "ab.toc.takedown": "Gỡ và đề xuất",
+  "ab.toc.mission": "Để làm gì", "ab.toc.method": "Cách thu thập prompt", "ab.toc.previews": "Video xem trước", "ab.toc.recipes": "Công thức", "ab.toc.sources": "Nguồn và giấy phép", "ab.toc.license": "Giấy phép của trang", "ab.toc.support": "Ủng hộ", "ab.toc.takedown": "Gỡ và đề xuất",
   "ab.k.prompts": (n) => `prompt từ ${n} nguồn mở`, "ab.k.video": "prompt có video xem trước", "ab.k.vi": "prompt dịch đủ tiếng Việt", "ab.k.skills": "skill, plugin, MCP", "ab.k.cols": "nơi tìm thêm", "ab.k.recipes": "công thức tự làm",
   "ab.p1": "Miễn phí, không cần tài khoản", "ab.p1p": "Mọi trang, prompt, công thức và API đều mở. Không có gói trả phí, không quảng cáo, không thu thập dữ liệu người dùng.",
   "ab.p2": "Tiếng Việt trước", "ab.p2p": "Tiếng Việt là ngôn ngữ mặc định. Công thức có video mẫu tiếng Việt và tiếng Anh xuất từ cùng một file; bản dịch prompt dùng cùng giấy phép với bản gốc.",
@@ -1396,8 +1407,9 @@ Object.assign(MC.S.en, {
   "ab.s.recipes": "How the video recipes are checked", "ab.s.sources": "Sources and licences",
   "ab.sourcesP": "There are two kinds of source. Imported: the content is on this site with its original licence. Link only: we write our own description and send you to the author's site.",
   "ab.s.license": "Motion Cookbook's licence", "ab.marks": "Logos of tools and models belong to their owners. They only show which tool a template or skill works with.", "ab.licenseP": "As stated in the README and the LICENSE file in the gmttuts/motioncookbook repo.",
+  "ab.s.support": "Support Motion Cookbook", "ab.supportP": "This site is free and needs no account. If it helps you, you can buy its maker a coffee. The money goes to Motion Cookbook, not to the authors of individual prompts or skills; to support them, open the source link on each item.",
   "ab.s.takedown": "Takedown and suggestions", "ab.takedownP": "Both go through GitHub Issues (you need a GitHub account), so every change is public.",
-  "ab.toc.mission": "What it is for", "ab.toc.method": "How prompts are gathered", "ab.toc.previews": "Preview videos", "ab.toc.recipes": "Recipes", "ab.toc.sources": "Sources and licences", "ab.toc.license": "Site licence", "ab.toc.takedown": "Takedown and suggestions",
+  "ab.toc.mission": "What it is for", "ab.toc.method": "How prompts are gathered", "ab.toc.previews": "Preview videos", "ab.toc.recipes": "Recipes", "ab.toc.sources": "Sources and licences", "ab.toc.license": "Site licence", "ab.toc.support": "Support", "ab.toc.takedown": "Takedown and suggestions",
   "ab.k.prompts": (n) => `prompts from ${n} open sources`, "ab.k.video": "prompts with a preview video", "ab.k.vi": "prompts fully in Vietnamese", "ab.k.skills": "skills, plugins, MCP", "ab.k.cols": "other sources listed", "ab.k.recipes": "recipes we made",
   "ab.p1": "Free, no account", "ab.p1p": "Every page, prompt, recipe and API is open. No paid tier, no ads, no user tracking.",
   "ab.p2": "Vietnamese first", "ab.p2p": "Vietnamese is the default language. Recipes have Vietnamese and English example videos exported from one file; translated prompts carry the original's licence.",
@@ -1590,7 +1602,7 @@ function renderTakedown() {
 }
 
 /* ---------- TOC + scrollspy + heading anchors ---------- */
-const SECS = [["mission", "ab.toc.mission"], ["method", "ab.toc.method"], ["previews", "ab.toc.previews"], ["recipes", "ab.toc.recipes"], ["sources", "ab.toc.sources"], ["license", "ab.toc.license"], ["takedown", "ab.toc.takedown"]];
+const SECS = [["mission", "ab.toc.mission"], ["method", "ab.toc.method"], ["previews", "ab.toc.previews"], ["recipes", "ab.toc.recipes"], ["sources", "ab.toc.sources"], ["license", "ab.toc.license"], ["support", "ab.toc.support"], ["takedown", "ab.toc.takedown"]];
 function renderToc() {
   $("#toc").innerHTML = SECS.map(([id, k]) => `<li><a href="#${id}" data-sec="${id}">${esc(t(k))}</a></li>`).join("");
   $("#mtoc").innerHTML = SECS.map(([id, k]) => `<a href="#${id}" data-sec="${id}">${esc(t(k))}</a>`).join("");
