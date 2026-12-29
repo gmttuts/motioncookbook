@@ -125,20 +125,21 @@ const SHARED_JS = ["shared.js", "keep.js", "saved.js", "films.js"].map((f) => re
 const KIT_PAGES = new Set(["prompt", "recipe", "agents", "saved", "principles"]);
 const KIT_JS = ["forms.js", "kit.js", "spec.js"].map((f) => readFileSync(new URL(`../web/${f}`, import.meta.url), "utf8")).join("\n");
 const KIT_CSS = readFileSync(new URL("../web/kit.css", import.meta.url), "utf8");
-// The home page hero (web/hero.js, web/hero.css): a looped film and its still, wide and upright, one set per language.
+// The home page hero (web/hero3d.js, web/hero.js, web/hero.css): a live WebGL scene, and its still per language, wide and upright.
 const HERO = new URL("../web/hero/", import.meta.url);
-const HERO_JS = readFileSync(new URL("../web/hero.js", import.meta.url), "utf8");
+const HERO_JS = ["hero3d.js", "hero.js"].map((f) => readFileSync(new URL(`../web/${f}`, import.meta.url), "utf8")).join("\n");
 const HERO_CSS = readFileSync(new URL("../web/hero.css", import.meta.url), "utf8");
 const HERO_LINES = { vi: [["Trọn bộ", "công thức", "motion"], ["không giấu", "một dòng"]], en: [["Full motion", "recipes"], ["not a line", "hidden"]] };
+export const HERO_WORDS = { vi: ["Mẫu", "Skill", "Cảm hứng", "Cách dùng", ["Chọn mẫu", "Chép prompt", "Dán vào AI"]], en: ["Templates", "Skills", "Inspiration", "How to use", ["Pick one", "Copy it", "Paste to AI"]] }; // what the four doors say
 const HERO_TALL = "(max-width:640px) and (max-aspect-ratio:1/1),(max-aspect-ratio:3/4)"; // the same query as in web/hero.css
-export const HERO_FILES = ["wide", "tall"].flatMap((k) => ["vi", "en"].flatMap((l) => ["webp", "mp4"].map((x) => `${k}-${l}.${x}`)));
+export const HERO_FILES = ["wide-vi.webp", "wide-en.webp", "tall-vi.webp", "tall-en.webp", "faces.webp", "whale.mp4"];
 const HERO_V = Object.fromEntries(HERO_FILES.map((f) => [f, createHash("sha1").update(readFileSync(new URL(f, HERO))).digest("hex").slice(0, 8)]));
 function heroHTML(body, lang, href) {
-  const url = (k, x) => { const f = `${k}-${lang}.${x}`; return `${href(`/assets/hero/${f}`)}?v=${HERO_V[f]}`; };
   const [a, b] = HERO_LINES[lang];
   const line = (c, n) => (s, i) => `<span${c} style="--i:${i + n}"><i>${esc(s)}</i></span>`;
   const lines = a.map(line("", 0)).join(" ") + " <br>" + b.map(line(' class="b"', a.length)).join(" ");
-  const film = `<picture><source media="${HERO_TALL}" srcset="${url("tall", "webp")}"><img src="${url("wide", "webp")}" alt="" fetchpriority="high" decoding="async"></picture><video muted loop playsinline preload="none" disablepictureinpicture tabindex="-1" data-media="${HERO_TALL}" data-wide="${url("wide", "mp4")}" data-tall="${url("tall", "mp4")}"></video>`;
+  const at = (f) => `${href(`/assets/hero/${f}`)}?v=${HERO_V[f]}`;
+  const film = `<div class="hx-film" aria-hidden="true" data-media="${HERO_TALL}" data-words="${esc(JSON.stringify(HERO_WORDS[lang]))}" data-faces="${at("faces.webp")}" data-film="${at("whale.mp4")}"><picture><source media="${HERO_TALL}" srcset="${at(`tall-${lang}.webp`)}"><img src="${at(`wide-${lang}.webp`)}" alt="" fetchpriority="high" decoding="async"></picture><canvas></canvas></div>`;
   const out = body.replace("<!--hero-film-->", film).replace("<!--hero-title-->", lines);
   if (!out.includes(film) || !out.includes(lines)) throw new Error("web.mjs: the hero did not go into index.html");
   return out;

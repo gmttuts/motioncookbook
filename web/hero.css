@@ -19,12 +19,13 @@
 @property --btn-ink{syntax:"<color>";inherits:true;initial-value:#888}
 @property --btn-ink-fg{syntax:"<color>";inherits:true;initial-value:#888}
 @media (prefers-reduced-motion:no-preference){:root{transition:--bg .7s cubic-bezier(.4,0,.2,1),--bg-sub .7s cubic-bezier(.4,0,.2,1),--bg-hover .7s cubic-bezier(.4,0,.2,1),--surface .7s cubic-bezier(.4,0,.2,1),--sunken .7s cubic-bezier(.4,0,.2,1),--line .7s cubic-bezier(.4,0,.2,1),--line-2 .7s cubic-bezier(.4,0,.2,1),--ink .7s cubic-bezier(.4,0,.2,1),--ink-2 .7s cubic-bezier(.4,0,.2,1),--ink-3 .7s cubic-bezier(.4,0,.2,1),--accent .7s cubic-bezier(.4,0,.2,1),--accent-soft .7s cubic-bezier(.4,0,.2,1),--accent-line .7s cubic-bezier(.4,0,.2,1),--sel .7s cubic-bezier(.4,0,.2,1),--ok .7s cubic-bezier(.4,0,.2,1),--ok-soft .7s cubic-bezier(.4,0,.2,1),--ok-line .7s cubic-bezier(.4,0,.2,1),--btn-ink .7s cubic-bezier(.4,0,.2,1),--btn-ink-fg .7s cubic-bezier(.4,0,.2,1)}}
-/* The film's own colours in both themes: the title always sits on its dark, still side. */
+/* The scene's own colours in both themes: the title always sits on its dark, still side. */
 .hx{position:relative;height:calc(100svh - var(--head));min-height:560px;overflow:hidden;background:#54170a;color:#fff8ee;isolation:isolate}
-.hx-film,.hx-film img,.hx-film video{position:absolute;inset:0;width:100%;height:100%}
-.hx-film img,.hx-film video{object-fit:cover;object-position:78% 32%}
-.hx-film video{opacity:0;transition:opacity .5s ease}
-.hx.in .hx-film video{opacity:1}
+.hx-film,.hx-film img,.hx-film canvas{position:absolute;inset:0;width:100%;height:100%}
+.hx-film img{object-fit:cover;object-position:78% 32%}
+.hx-film canvas{opacity:0;transition:opacity .5s ease}
+.hx.in .hx-film canvas{opacity:1}
+.hx-v{position:absolute;left:0;top:0;width:2px;height:2px;opacity:0;pointer-events:none}
 .hx-mid{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;align-items:flex-start;gap:clamp(22px,3.6vh,34px);padding:clamp(40px,10.5vh,120px) 0 0 max(24px,calc((100vw - 1256px)/2));pointer-events:none}
 .hx-mid a{pointer-events:auto}
 .hx-h{margin:0;font-weight:800;letter-spacing:-.05em;line-height:1.03;font-size:clamp(38px,min(4.6vw,9vh),100px)}
@@ -42,17 +43,17 @@
 .hx-pp .i-playf,.hx-pp[data-paused] .i-pause{display:none}.hx-pp[data-paused] .i-playf{display:block}
 @media (prefers-reduced-motion:no-preference){.hx-h i{animation:hx-up .75s cubic-bezier(.16,1,.3,1) both;animation-delay:calc(var(--i)*70ms)}}
 @keyframes hx-up{from{transform:translateY(105%)}}
-/* nearly square windows: the wide film under the title */
+/* nearly square windows: the wide scene under the title */
 @media (max-aspect-ratio:1/1){
   .hx-h{font-size:clamp(38px,min(11.6vw,6.7vh),96px)}
   .hx-film{top:auto;height:62%;-webkit-mask:linear-gradient(transparent,#000 15%);mask:linear-gradient(transparent,#000 15%)}
-  .hx-film img,.hx-film video{object-position:76% 50%}
+  .hx-film img{object-position:78% 32%}
 }
-/* phones and upright tablets: their own upright film, title on top, the four doors below */
+/* phones and upright tablets: their own upright scene, title on top, the four doors below */
 @media (max-width:640px) and (max-aspect-ratio:1/1),(max-aspect-ratio:3/4){
   .hx-film{top:0;height:100%;-webkit-mask:none;mask:none}
   .hx-film::after{content:"";position:absolute;inset:0;background:linear-gradient(rgb(46 10 3/.5) 0,rgb(46 10 3/.4) 26%,transparent 50%)}
-  .hx-film img,.hx-film video{object-position:50% 100%}
+  .hx-film img{object-position:50% 100%}
   .hx-mid{padding:28px 0 0 20px;gap:22px}
   .hx-cta{height:50px;font-size:16px}
   .hx-pp{bottom:auto;top:14px;right:14px}
