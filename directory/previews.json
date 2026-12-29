@@ -424,6 +424,16 @@
   "credit": "github.com/doorlessai/explainer-video",
   "fetched": "2026-12-19"
  },
+ "edinburgh-through-the-lens": {
+  "file": "edinburgh-through-the-lens.webp",
+  "source": "repo-demo",
+  "from": "https://raw.githubusercontent.com/w1379/Edinburgh-Through-the-Lens/1bc516634d71f6487d7174be3d831fadf5babc07/docs/gallery/01-waverley-bridge.webp",
+  "pick": {
+   "path": "docs/gallery/01-waverley-bridge.webp"
+  },
+  "credit": "github.com/w1379/Edinburgh-Through-the-Lens",
+  "fetched": "2026-12-29"
+ },
  "emilkowalski-skills": {
   "file": null,
   "source": "cover",
@@ -456,6 +466,12 @@
   "from": "https://repository-images.githubusercontent.com/1137106225/baa054a1-527f-4f09-99e3-71ae4ac91449",
   "credit": "github.com/DareDev256/fcp-mcp-server",
   "fetched": "2026-12-19"
+ },
+ "fengyiqicoder-awesome-gpt-6-3-astra": {
+  "file": null,
+  "source": "cover",
+  "skip": "the README images are frames of other people's work",
+  "checked": "2026-12-29"
  },
  "fengyiqicoder-awesome-opus-5-6": {
   "file": null,
@@ -511,6 +527,16 @@
   "credit": "github.com/flowith-ai",
   "fetched": "2026-12-19"
  },
+ "framefields": {
+  "file": "framefields.webp",
+  "source": "repo-demo",
+  "from": "https://raw.githubusercontent.com/gatewai-dev/framefields/0965313860df48e2c20a7eac8f6b40f8024750be/assets/showcase/hawking-radiation.jpg",
+  "pick": {
+   "path": "assets/showcase/hawking-radiation.jpg"
+  },
+  "credit": "github.com/gatewai-dev/framefields",
+  "fetched": "2026-12-28"
+ },
  "fxhoudinimcp": {
   "file": "fxhoudinimcp.webp",
   "source": "github-og",
@@ -542,10 +568,32 @@
   "credit": "github.com/givemotion/givemotion",
   "fetched": "2026-12-24"
  },
+ "glsl-studies": {
+  "file": "glsl-studies.webp",
+  "source": "repo-demo",
+  "from": "https://raw.githubusercontent.com/gokayfem/glsl-studies/fbd8580b87b6b29578f3a4a0f9249128a7de64c9/review/studies-101-150/gallery.jpg",
+  "pick": {
+   "path": "review/studies-101-150/gallery.jpg",
+   "crop": [
+    0,
+    0,
+    1,
+    0.29
+   ]
+  },
+  "credit": "github.com/gokayfem/glsl-studies",
+  "fetched": "2026-12-29"
+ },
  "godgod126-86-styles-in-motion": {
   "file": null,
   "source": "cover",
   "checked": "2026-12-19"
+ },
+ "gpt-code-video-skills": {
+  "file": null,
+  "source": "cover",
+  "skip": "the README images show a rebuild of someone else's film",
+  "checked": "2026-12-29"
  },
  "gsap-skills": {
   "file": "gsap-skills.webp",
@@ -990,6 +1038,16 @@
   "from": "https://repository-images.githubusercontent.com/1363431253/94b86d40-c426-4664-985f-c2cc440b8978",
   "credit": "github.com/blixvip/MotionClone",
   "fetched": "2026-12-24"
+ },
+ "motioncool": {
+  "file": "motioncool.webp",
+  "source": "repo-demo",
+  "from": "https://raw.githubusercontent.com/Jackywxsz/motioncool/30290dabc3dbec6cfaa2bc2b060d4533bfb633f3/assets/readme/paper-blue-sketch.webp",
+  "pick": {
+   "path": "assets/readme/paper-blue-sketch.webp"
+  },
+  "credit": "github.com/Jackywxsz/motioncool",
+  "fetched": "2026-12-29"
  },
  "motionmaxxing": {
   "file": "motionmaxxing.webp",
@@ -1468,6 +1526,16 @@
   "source": "cover",
   "skip": "the demo frames show a real person"
  },
+ "sweety-statechart-video": {
+  "file": "sweety-statechart-video.webp",
+  "source": "repo-demo",
+  "from": "https://raw.githubusercontent.com/threerocks/sweety-statechart-video/56ad6c2deda32d9835970cbc03ad7910a5cbb2eb/docs/images/cover-5x2.jpg",
+  "pick": {
+   "path": "docs/images/cover-5x2.jpg"
+  },
+  "credit": "github.com/threerocks/sweety-statechart-video",
+  "fetched": "2026-12-29"
+ },
  "text-to-lottie": {
   "file": "text-to-lottie.webp",
   "source": "repo-demo",
@@ -1515,6 +1583,13 @@
   "from": "https://repository-images.githubusercontent.com/1383909534/f9a8b432-3ed9-4b6c-837e-f908ec001daa",
   "credit": "github.com/TripoGrowthLab/awesome-opus-5-5-prompts",
   "fetched": "2026-12-19"
+ },
+ "ui-moments": {
+  "file": "ui-moments.webp",
+  "source": "github-og",
+  "from": "https://repository-images.githubusercontent.com/1472959361/1cedfd69-84f7-4b58-88d1-1f1003b242be",
+  "credit": "github.com/guanmo-ai/ui-moments",
+  "fetched": "2026-12-28"
  },
  "unparalleled-motion-design": {
   "file": "unparalleled-motion-design.webp",

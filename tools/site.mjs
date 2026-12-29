@@ -390,7 +390,7 @@ function inspiration() {
   const L = JSON.parse(readFileSync(join(ROOT, "directory", "inspiration.json"), "utf8")).items, seen = new Set(), two = (v) => typeof v?.vi === "string" && v.vi.trim() && typeof v?.en === "string" && v.en.trim();
   for (const x of L) {
     const bad = !/^\d{15,20}$/.test(x.id) ? "id" : seen.has(x.id) ? "id is there twice" : !/^\w{1,15}$/.test(x.by) ? "by" : !x.name ? "name" : !/^\d{4}-\d\d-\d\d$/.test(x.date) ? "date" : !["launch", "explain", "film", "reel", "web", "style", "guide"].includes(x.kind) ? "kind" : !["post", "reply", "none", "guide"].includes(x.at) ? "at"
-      : !/^(Opus|Fable|Sonnet|Haiku|GPT|Gemini|Grok)\b/.test(x.model || "") ? "model" : x.img && !/^https:\/\/pbs\.twimg\.com\/[\w/.-]+$/.test(x.img) ? "img" : !two(x.title) ? "title" : !two(x.why) ? "why" : x.prompt ? (two(x.prompt) ? "" : "prompt") : x.kind === "guide" ? "" : "prompt";
+      : !/^(Opus|Fable|Sonnet|Haiku|GPT|Gemini|Grok|Kimi|MiniMax|Qwen|GLM|DeepSeek|HY4|Step)\b/.test(x.model || "") ? "model" : x.img && !/^https:\/\/pbs\.twimg\.com\/[\w/.-]+$/.test(x.img) ? "img" : !two(x.title) ? "title" : !two(x.why) ? "why" : x.prompt ? (two(x.prompt) ? "" : "prompt") : x.kind === "guide" ? "" : "prompt";
     if (bad) throw new Error(`directory/inspiration.json, ${x.id}: ${bad}`);
     seen.add(x.id);
   }

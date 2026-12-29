@@ -2982,5 +2982,182 @@
    "https://hy-skills-collection.vercel.app/phong-cach/"
   ],
   "checked": "2026-12-27"
+ },
+ {
+  "id": "ui-moments",
+  "kind": "template-pack",
+  "name": "UI Moments",
+  "url": "https://guanmo-ai.github.io/ui-moments/",
+  "repo": "guanmo-ai/ui-moments",
+  "author": "Guanmo",
+  "official": false,
+  "agents": [
+   "claude",
+   "codex",
+   "cursor"
+  ],
+  "engines": [
+   "html-css",
+   "canvas"
+  ],
+  "focus": [
+   "ui-animation"
+  ],
+  "size": "325 live examples",
+  "license": "MIT",
+  "reuse_terms": "MIT for the project's own work; the Fluent UI and Astryx examples keep their own licences",
+  "can_adapt": true,
+  "price": "free",
+  "stars": 810,
+  "last_update": "2026-12-11",
+  "language": [
+   "en",
+   "zh"
+  ],
+  "notability": "Every example can be tried on the page and has a copyable prompt.",
+  "summary": {
+   "vi": "325 mẫu giao diện có chuyển động, bấm và kéo thử ngay trên trang: công tắc, nút, thanh trượt, hiệu ứng chờ. Mỗi mẫu có nút chép prompt.",
+   "en": "325 moving interface examples you can tap and drag on the page: switches, buttons, sliders, loaders. Each one has a prompt to copy."
+  },
+  "evidence": [
+   "https://github.com/guanmo-ai/ui-moments",
+   "https://guanmo-ai.github.io/ui-moments/"
+  ],
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "glsl-studies",
+  "kind": "prompt-repo",
+  "name": "GLSL Studies",
+  "url": "https://github.com/gokayfem/glsl-studies",
+  "repo": "gokayfem/glsl-studies",
+  "author": "gokayfem",
+  "official": false,
+  "agents": [
+   "codex",
+   "claude",
+   "any"
+  ],
+  "engines": [
+   "other",
+   "canvas"
+  ],
+  "focus": [
+   "3d",
+   "ui-animation"
+  ],
+  "size": "1,000 animated shaders in 44 collections",
+  "license": "MIT",
+  "reuse_terms": "MIT; see credit.md for sources",
+  "can_adapt": true,
+  "price": "free",
+  "stars": 2395,
+  "last_update": "2026-12-14",
+  "language": [
+   "en"
+  ],
+  "notability": "Written with GPT-6.3 Astra; includes a fill-in brief for shader work.",
+  "models": [
+   "GPT-6.3 Astra"
+  ],
+  "summary": {
+   "vi": "1.000 hiệu ứng shader chạy trong trình duyệt: lông, vải, nước, băng, khoáng vật, gốm. Có bài hướng dẫn kèm mẫu yêu cầu điền sẵn để nhờ trợ lý sửa hoặc làm mới.",
+   "en": "1,000 shader effects that run in the browser: fur, cloth, water, ice, minerals, ceramics. Comes with a guide and a fill-in brief for asking an assistant to change or add one."
+  },
+  "evidence": [
+   "https://github.com/gokayfem/glsl-studies",
+   "https://github.com/gokayfem/glsl-studies/blob/main/prompt.md"
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "edinburgh-through-the-lens",
+  "kind": "showcase",
+  "name": "Edinburgh Through the Lens",
+  "url": "https://w1379.com/works/edinburgh/",
+  "repo": "w1379/Edinburgh-Through-the-Lens",
+  "author": "w1379",
+  "official": false,
+  "agents": [
+   "codex"
+  ],
+  "engines": [
+   "blender"
+  ],
+  "focus": [
+   "3d",
+   "showreel"
+  ],
+  "size": "One 44-second film, 14 shots, full Blender source",
+  "license": "MIT",
+  "reuse_terms": "MIT for the code; some files have their own licences in LICENSES/",
+  "can_adapt": true,
+  "price": "free",
+  "stars": 334,
+  "last_update": "2026-12-15",
+  "language": [
+   "zh",
+   "en"
+  ],
+  "notability": "The author publishes the original prompt and a making-of.",
+  "models": [
+   "GPT-6.3 Astra"
+  ],
+  "summary": {
+   "vi": "Phim 44 giây dựng lại phố cổ Edinburgh sau mưa bằng Blender, làm với GPT-6.3 Astra. Có prompt gốc, nhật ký làm phim và toàn bộ dự án để mở ra xem.",
+   "en": "A 44-second film of Edinburgh's Old Town after rain, rebuilt in Blender with GPT-6.3 Astra. The original prompt, a making-of and the whole project are public."
+  },
+  "evidence": [
+   "https://github.com/w1379/Edinburgh-Through-the-Lens",
+   "https://github.com/w1379/Edinburgh-Through-the-Lens/blob/main/docs/prompt.md"
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "fengyiqicoder-awesome-gpt-6-3-astra",
+  "kind": "awesome-list",
+  "name": "Awesome GPT-6.3 Astra: works you can open",
+  "url": "https://github.com/fengyiqicoder/awesome-gpt-6.3-astra",
+  "repo": "fengyiqicoder/awesome-gpt-6.3-astra",
+  "author": "fengyiqicoder",
+  "official": false,
+  "agents": [
+   "codex",
+   "chatgpt"
+  ],
+  "engines": [
+   "three",
+   "canvas",
+   "blender",
+   "mixed"
+  ],
+  "focus": [
+   "3d",
+   "general",
+   "showreel"
+  ],
+  "size": "473 live works and 233 video demos; 26 films with source code",
+  "license": "CC0-1.0",
+  "reuse_terms": "All works belong to their creators; the list itself is CC0",
+  "can_adapt": false,
+  "price": "free",
+  "stars": 114,
+  "last_update": "2026-12-19",
+  "language": [
+   "en",
+   "zh"
+  ],
+  "notability": "Every work opens in the browser or has source code; links are checked.",
+  "models": [
+   "GPT-6.3 Astra"
+  ],
+  "summary": {
+   "vi": "473 tác phẩm GPT-6.3 Astra mở ra dùng được ngay: trò chơi, thế giới 3D, trang web, cùng 26 phim có mã nguồn hoặc trang xem.",
+   "en": "473 GPT-6.3 Astra works you can open right away: games, 3D worlds, web pages, plus 26 films with source code or a page to watch."
+  },
+  "evidence": [
+   "https://github.com/fengyiqicoder/awesome-gpt-6.3-astra"
+  ],
+  "checked": "2026-12-29"
  }
 ]

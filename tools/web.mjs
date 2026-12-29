@@ -102,6 +102,8 @@ const SETLANG = `function setLang(l) {
   if (l === lang) return;
   const rest = location.pathname.slice(SITE.length).replace(/^\\/en(\\/|$)/, "/");
   const sp = new URLSearchParams(location.search); sp.delete("lang");
+  // Remember the choice; where storage is blocked, carry it in the address so the time zone rule does not undo it.
+  try { localStorage.setItem("mc-lang", l); } catch { if (l === "vi") sp.set("lang", "vi"); }
   const qs = sp.toString(); window.MC_KEEP?.save();
   location.href = SITE + (l === "en" && rest !== "/404.html" ? "/en" + rest : rest) + (qs ? "?" + qs : "") + location.hash;
 }`;
@@ -123,15 +125,24 @@ const SHARED_JS = ["shared.js", "keep.js", "saved.js", "films.js"].map((f) => re
 const KIT_PAGES = new Set(["prompt", "recipe", "agents", "saved", "principles"]);
 const KIT_JS = ["forms.js", "kit.js", "spec.js"].map((f) => readFileSync(new URL(`../web/${f}`, import.meta.url), "utf8")).join("\n");
 const KIT_CSS = readFileSync(new URL("../web/kit.css", import.meta.url), "utf8");
-// The home page hero: films packed by tools/hero.mjs, copied to assets/hero/ by tools/site.mjs.
+// The home page hero (web/hero.js, web/hero.css): a looped film and its still, wide and upright, one set per language.
 const HERO = new URL("../web/hero/", import.meta.url);
 const HERO_JS = readFileSync(new URL("../web/hero.js", import.meta.url), "utf8");
 const HERO_CSS = readFileSync(new URL("../web/hero.css", import.meta.url), "utf8");
-export const HERO_FILES = ["wide.webp", "wide.mp4", "small.webp", "small.mp4"];
-const heroData = (href) => Object.fromEntries(["wide", "small"].map((k) => {
-  const url = (x) => { const f = `${k}.${x}`; return `${href(`/assets/hero/${f}`)}?v=${createHash("sha1").update(readFileSync(new URL(f, HERO))).digest("hex").slice(0, 8)}`; };
-  return [k, { ...JSON.parse(readFileSync(new URL(`${k}.json`, HERO), "utf8")), sheet: url("webp"), video: url("mp4") }];
-}));
+const HERO_LINES = { vi: [["Trọn bộ", "công thức", "motion"], ["không giấu", "một dòng"]], en: [["Full motion", "recipes"], ["not a line", "hidden"]] };
+const HERO_TALL = "(max-width:640px) and (max-aspect-ratio:1/1),(max-aspect-ratio:3/4)"; // the same query as in web/hero.css
+export const HERO_FILES = ["wide", "tall"].flatMap((k) => ["vi", "en"].flatMap((l) => ["webp", "mp4"].map((x) => `${k}-${l}.${x}`)));
+const HERO_V = Object.fromEntries(HERO_FILES.map((f) => [f, createHash("sha1").update(readFileSync(new URL(f, HERO))).digest("hex").slice(0, 8)]));
+function heroHTML(body, lang, href) {
+  const url = (k, x) => { const f = `${k}-${lang}.${x}`; return `${href(`/assets/hero/${f}`)}?v=${HERO_V[f]}`; };
+  const [a, b] = HERO_LINES[lang];
+  const line = (c, n) => (s, i) => `<span${c} style="--i:${i + n}"><i>${esc(s)}</i></span>`;
+  const lines = a.map(line("", 0)).join(" ") + " <br>" + b.map(line(' class="b"', a.length)).join(" ");
+  const film = `<picture><source media="${HERO_TALL}" srcset="${url("tall", "webp")}"><img src="${url("wide", "webp")}" alt="" fetchpriority="high" decoding="async"></picture><video muted loop playsinline preload="none" disablepictureinpicture tabindex="-1" data-media="${HERO_TALL}" data-wide="${url("wide", "mp4")}" data-tall="${url("tall", "mp4")}"></video>`;
+  const out = body.replace("<!--hero-film-->", film).replace("<!--hero-title-->", lines);
+  if (!out.includes(film) || !out.includes(lines)) throw new Error("web.mjs: the hero did not go into index.html");
+  return out;
+}
 const COVER_CSS = readFileSync(new URL("../web/cover.css", import.meta.url), "utf8") + "\n" + readFileSync(new URL("../web/shared.css", import.meta.url), "utf8");
 
 function patchJs(js, name, ctx) {
@@ -188,7 +199,7 @@ function patchJs(js, name, ctx) {
   // Small square thumbnails (skills list, home rows, palette rows): the cover's motif instead of initials.
   must('probeThumb(el.dataset.thumb).then((ok) => { if (ok) el.innerHTML = `<img src="${skillThumb(el.dataset.thumb)}" alt="" loading="lazy">`; }); });',
     'probeThumb(el.dataset.thumb).then((ok) => { if (ok) el.innerHTML = `<img src="${skillThumb(el.dataset.thumb)}" alt="" loading="lazy">`; else if (window.MC_COVER) MC_COVER.mini(el); }); });', "mini cover");
-  const out = `window.MC_ENGINE = ${json(ctx.coverEngines || {})};\nwindow.MC_MARKS = ${json(ctx.coverMarks || {})};\n` + SHARED_JS + "\n" + COVER_JS + "\n" + (KIT_PAGES.has(name) ? KIT_JS + "\n" : "") + js + (name === "index" ? `\n;window.MC_HERO = ${json(heroData(ctx.href))};\n${HERO_JS}` : "") + LINKFIX;
+  const out = `window.MC_ENGINE = ${json(ctx.coverEngines || {})};\nwindow.MC_MARKS = ${json(ctx.coverMarks || {})};\n` + SHARED_JS + "\n" + COVER_JS + "\n" + (KIT_PAGES.has(name) ? KIT_JS + "\n" : "") + js + (name === "index" ? "\n;" + HERO_JS : "") + LINKFIX;
   try { new vm.Script(out, { filename: `${name}.js` }); } catch (e) { throw new Error(`web.mjs: ${name}.js does not parse: ${e.message}`); }
   return out;
 }
@@ -279,14 +290,19 @@ export function buildWeb(ctx) {
     const alt = Object.fromEntries(LANGS.map((l) => [l, routeOf(name, l, id)]));
     let body = localise(t.body, { ...t.dict.vi, ...(lang === "en" ? t.dict.en : {}) });
     body = rewriteLinks(body, lang, href, defaults);
+    if (name === "index") body = heroHTML(body, lang, href);
     if (pre) for (const [elId, inner] of Object.entries(pre)) body = replaceInner(body, elId, inner);
     const theme = `(()=>{let t;try{t=localStorage.getItem("mc-theme")}catch(e){}if(!t)t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t})()`;
-    // One 404 page serves both languages: the address says which one was asked for.
-    const lang404 = name === "404" ? `<script>if(location.pathname.startsWith(${json(href("/en/"))}))document.documentElement.lang="en"</script>\n` : "";
+    // Default language: Vietnamese in the GMT+7 time zone (Hanoi), English elsewhere. A choice made with the VI/EN
+    // switch wins, addresses under /en/ always stay English, and crawlers get the page they asked for.
+    const pick = `let q=new URLSearchParams(location.search).get("lang"),c;try{c=localStorage.getItem("mc-lang")}catch(e){}const en=(q||c||(new Date().getTimezoneOffset()===-420?"vi":"en"))==="en"&&!/bot|crawl|spider|slurp|facebookexternalhit|embedly|preview|lighthouse/i.test(navigator.userAgent.replace(/cubot/gi,""))`; // Cubot is a phone brand
+    // One 404 page serves both languages: the address says which one was asked for, else the same rule decides.
+    const langPick = name === "404" ? `<script>(()=>{${pick};if(en||location.pathname.startsWith(${json(href("/en/"))}))document.documentElement.lang="en"})()</script>\n`
+      : lang === "vi" ? `<script>(()=>{${pick};if(en){const d=document.documentElement;d.style.visibility="hidden";setTimeout(()=>d.style.visibility="",2500);const s=new URLSearchParams(location.search);s.delete("lang");const t=s.toString();location.replace(${json(href(alt.en))}+(t?"?"+t:"")+location.hash)}})()</script>\n` : "";
     return `<!doctype html>
 <html lang="${lang}">
 <head>
-${lang404}<meta charset="utf-8">
+${langPick}<meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
 <title>${esc(title)}</title>

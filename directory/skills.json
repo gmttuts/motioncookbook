@@ -2663,7 +2663,11 @@
    "https://skills.sh/patch-gg/pixelfx",
    "https://patch-gg.github.io/pixelfx/"
   ],
-  "checked": "2026-12-24"
+  "checked": "2026-12-24",
+  "heads_up": {
+   "vi": "Khi game của bạn chạy được, trợ lý sẽ mời bạn một lần đăng game lên Patch, nền tảng của tác giả. Đăng là công khai; trợ lý chỉ cài thêm công cụ và đăng khi bạn đồng ý.",
+   "en": "Once your game runs, the assistant will suggest once that you publish it on Patch, the author's own platform. Publishing is public; it installs the tool and publishes only if you agree."
+  }
  },
  {
   "id": "claude-animation-base",
@@ -6787,5 +6791,208 @@
   "cautions": [
    "runs-code"
   ]
+ },
+ {
+  "id": "framefields",
+  "kind": "skill-pack",
+  "name": "Framefields",
+  "url": "https://github.com/gatewai-dev/framefields",
+  "repo": "gatewai-dev/framefields",
+  "author": "gatewai-dev",
+  "official": true,
+  "agents": [
+   "claude-code",
+   "codex",
+   "cursor",
+   "copilot",
+   "any-agent-skills"
+  ],
+  "engines": [
+   "other"
+  ],
+  "focus": [
+   "launch-video",
+   "explainer",
+   "3d",
+   "kinetic-type",
+   "captions",
+   "ui-demo"
+  ],
+  "install": "npx skills add gatewai-dev/framefields",
+  "license": "Apache-2.0",
+  "price": "freemium",
+  "stars": 536,
+  "installs": null,
+  "last_update": "2026-12-12",
+  "archived": false,
+  "size": "7 skills",
+  "notability": "A video engine that draws straight on the graphics card, with 2D, 3D and effects in one package; first released in October 2026.",
+  "summary": {
+   "vi": "Bộ skill chính thức của Framefields, công cụ làm video bằng TypeScript, vẽ thẳng trên card đồ hoạ, không cần trình duyệt. Có chữ động, 3D, hiệu ứng hình, phụ đề, tách người khỏi nền và linh kiện dựng sẵn.",
+   "en": "The official skills for Framefields, a TypeScript video tool that draws straight on the graphics card with no browser. Covers moving type, 3D, image effects, captions, cutting people out of the background and ready-made parts."
+  },
+  "evidence": [
+   "https://github.com/gatewai-dev/framefields",
+   "https://api.github.com/repos/gatewai-dev/framefields",
+   "https://framefields.dev/docs"
+  ],
+  "checked": "2026-12-28",
+  "cautions": [
+   "runs-code"
+  ],
+  "heads_up": {
+   "vi": "Bản 3.0.3 cắt mất dấu trên của chữ hoa như Ế, Ẩ; nhờ trợ lý thêm viền trong suốt cho chữ. Xuất trên máy bạn miễn phí; máy chủ của họ và ảnh, video, giọng đọc AI thì tốn tiền.",
+   "en": "Version 3.0.3 cuts the top marks off capitals such as Ế and Ẩ; a transparent text stroke avoids it. Local rendering is free; their servers and AI images, video or voice cost money."
+  }
+ },
+ {
+  "id": "gpt-code-video-skills",
+  "kind": "skill",
+  "name": "Video Code Studio (GPT-code-video-skills)",
+  "url": "https://github.com/zhenbai123/GPT-code-video-skills",
+  "repo": "zhenbai123/GPT-code-video-skills",
+  "author": "zhenbai123",
+  "official": false,
+  "agents": [
+   "claude-code",
+   "codex",
+   "chatgpt",
+   "gemini-cli",
+   "cursor",
+   "any-agent-skills"
+  ],
+  "engines": [
+   "canvas",
+   "remotion",
+   "hyperframes",
+   "three",
+   "ffmpeg"
+  ],
+  "focus": [
+   "editing",
+   "launch-video",
+   "explainer"
+  ],
+  "install": "git clone https://github.com/zhenbai123/GPT-code-video-skills.git ~/.claude/skills/video-code-studio",
+  "install_by": {
+   "codex": "git clone https://github.com/zhenbai123/GPT-code-video-skills.git ~/.codex/skills/video-code-studio"
+  },
+  "license": "MIT",
+  "price": "free",
+  "stars": 1825,
+  "installs": null,
+  "last_update": "2026-12-28",
+  "archived": false,
+  "size": "1 skill, 7 guides",
+  "notability": "Its guide is written for GPT, Claude, Gemini, Muse, Qwen, MiniMax and Kimi alike.",
+  "summary": {
+   "vi": "Mổ xẻ một video mẫu thành từng cảnh, nhịp và prompt, xuất báo cáo xem được trên trình duyệt, rồi dựng lại bằng code. Tác giả ghi là dùng được với GPT, Claude, Gemini, Qwen, MiniMax và Kimi. Hãy dùng video bạn có quyền.",
+   "en": "Breaks a reference video into shots, beats and prompts, writes a report you open in the browser, then rebuilds it in code. The author lists GPT, Claude, Gemini, Qwen, MiniMax and Kimi. Use videos you have the rights to."
+  },
+  "evidence": [
+   "https://github.com/zhenbai123/GPT-code-video-skills",
+   "https://api.github.com/repos/zhenbai123/GPT-code-video-skills"
+  ],
+  "checked": "2026-12-29",
+  "cautions": [
+   "runs-code"
+  ]
+ },
+ {
+  "id": "motioncool",
+  "kind": "skill",
+  "name": "MotionCool",
+  "url": "https://github.com/Jackywxsz/motioncool",
+  "repo": "Jackywxsz/motioncool",
+  "author": "Jacky (Jackywxsz)",
+  "official": false,
+  "agents": [
+   "claude-code",
+   "codex",
+   "cursor",
+   "antigravity",
+   "any-agent-skills"
+  ],
+  "engines": [
+   "html-css",
+   "canvas",
+   "ffmpeg"
+  ],
+  "focus": [
+   "explainer"
+  ],
+  "install": "npx skills add Jackywxsz/motioncool",
+  "license": "MIT",
+  "price": "freemium",
+  "stars": 260,
+  "installs": null,
+  "last_update": "2026-12-27",
+  "archived": false,
+  "size": "1 skill, 3 free styles",
+  "notability": "Shows key frames for approval before the full render; the author says it also works with DeepSeek.",
+  "summary": {
+   "vi": "Biến lời dẫn có sẵn thành video giải thích 16:9 theo ba phong cách: vẽ tay trên giấy, màn hình máy tính pop, game pixel. Cho xem khung hình chính trước khi xuất.",
+   "en": "Turns a finished script into a 16:9 explainer in one of three styles: hand-drawn paper, pop desktop, pixel game. Shows key frames before the full render."
+  },
+  "evidence": [
+   "https://github.com/Jackywxsz/motioncool",
+   "https://api.github.com/repos/Jackywxsz/motioncool",
+   "https://motioncool.dev"
+  ],
+  "checked": "2026-12-29",
+  "cautions": [
+   "runs-code"
+  ],
+  "heads_up": {
+   "vi": "Bản miễn phí có 3 phong cách và chỉ khung ngang 16:9. Mười phong cách còn lại và khung dọc nằm trong bản Pro trả tiền.",
+   "en": "The free version has 3 styles and landscape 16:9 only. The other ten styles and vertical video are in the paid Pro version."
+  }
+ },
+ {
+  "id": "sweety-statechart-video",
+  "kind": "skill",
+  "name": "Sweety Statechart Video",
+  "url": "https://github.com/threerocks/sweety-statechart-video",
+  "repo": "threerocks/sweety-statechart-video",
+  "author": "threerocks",
+  "official": false,
+  "agents": [
+   "claude-code",
+   "codex",
+   "any-agent-skills"
+  ],
+  "engines": [
+   "canvas",
+   "ffmpeg"
+  ],
+  "focus": [
+   "explainer",
+   "social-vertical"
+  ],
+  "install": "npx skills add threerocks/sweety-statechart-video",
+  "license": "MIT",
+  "price": "free",
+  "stars": 73,
+  "installs": null,
+  "last_update": "2026-11-04",
+  "archived": false,
+  "size": "1 skill, 9 themes",
+  "notability": "Also adapted by its author for Grok and Muse.",
+  "summary": {
+   "vi": "Vẽ một quy trình hay hệ thống thành phim sơ đồ kiểu sáp màu dài 2–3 phút, mặc định khung 3:4, kèm một tấm áp phích cho mỗi chương. Tác giả có chỉnh để chạy với Grok và Muse.",
+   "en": "Draws a process or system as a 2–3 minute crayon-style diagram film, 3:4 by default, with a poster per chapter. Its author also tuned it for Grok and Muse."
+  },
+  "evidence": [
+   "https://github.com/threerocks/sweety-statechart-video",
+   "https://api.github.com/repos/threerocks/sweety-statechart-video"
+  ],
+  "checked": "2026-12-29",
+  "cautions": [
+   "runs-code"
+  ],
+  "heads_up": {
+   "vi": "Giọng đọc có sẵn chỉ chạy trên máy Mac chip Apple; máy khác làm được bản không lời.",
+   "en": "The built-in voices need a Mac with an Apple chip; other machines can make a silent version."
+  }
  }
 ]

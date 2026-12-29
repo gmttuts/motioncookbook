@@ -491,6 +491,12 @@
    "commit": "10ca725efa17697e31fd48394df0921b18509d97",
    "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
   },
+  "fengyiqicoder/awesome-gpt-6.3-astra": {
+   "grade": "ok",
+   "checked": "2026-12-29",
+   "commit": "0e2b891698b895c13767415f3656078b88f7fe27",
+   "note": "Scanned, except one oversized data file (data/works.json). A list of links with nothing to install. Nothing harmful found."
+  },
   "fengyiqicoder/awesome-opus-5.6": {
    "grade": "ok",
    "checked": "2026-12-27",
@@ -526,6 +532,15 @@
    "commit": "1e39ece87493fc7b0c2a60609d86b2441f632ff4",
    "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
   },
+  "gatewai-dev/framefields": {
+   "grade": "ok",
+   "checked": "2026-12-28",
+   "commit": "0965313860df48e2c20a7eac8f6b40f8024750be",
+   "note": "Three flags are one false alarm: a pattern that detects right-to-left letters. Main and cloud skills, network calls and install settings read; the rest scanned. No hooks, no usage tracking; reports bugs only after asking. Cloud rendering and AI media are optional, paid and need a key. Installed from npm and run locally on 2026-12-28 with only one install script allowed.",
+   "cleared": [
+    "hidden-bidi packages/webgpu-renderers/src/slug/text-shaping.ts"
+   ]
+  },
   "GenielabsOpenSource/spine-animation-ai": {
    "grade": "warn",
    "checked": "2026-12-27",
@@ -550,6 +565,12 @@
    "checked": "2026-12-27",
    "commit": "39973924026a054bf868e19e32b6633b51c0a398",
    "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "gokayfem/glsl-studies": {
+   "grade": "ok",
+   "checked": "2026-12-29",
+   "commit": "fbd8580b87b6b29578f3a4a0f9249128a7de64c9",
+   "note": "Scanned; instructions read or searched. Nothing harmful found."
   },
   "gokayfem/shader-skills": {
    "grade": "ok",
@@ -583,6 +604,12 @@
    "cleared": [
     "reads-secrets tests/privacy.test.mjs"
    ]
+  },
+  "guanmo-ai/ui-moments": {
+   "grade": "ok",
+   "checked": "2026-12-28",
+   "commit": "a82d4693aa965034e676f0abf3bd4fcbdac8243c",
+   "note": "Read by hand: package scripts, build tools, embed code and workflows. No install hooks, no outside requests, no agent instructions. Nothing harmful found."
   },
   "gulnoorCheema/OpenEngineering": {
    "grade": "ok",
@@ -720,6 +747,12 @@
    "checked": "2026-12-27",
    "commit": "c4304486caf98a9d88b7e6e5764b87858a506903",
    "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "Jackywxsz/motioncool": {
+   "grade": "ok",
+   "checked": "2026-12-29",
+   "commit": "30290dabc3dbec6cfaa2bc2b060d4533bfb633f3",
+   "note": "Scanned in full and scripts searched. They run ffmpeg, Chrome and HyperFrames locally with usage reporting switched off; the only network call looks up openly licensed pictures on Wikimedia Commons. Nothing harmful found."
   },
   "Jakubantalik/transitions.dev": {
    "grade": "warn",
@@ -1212,10 +1245,12 @@
    "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
   },
   "patch-gg/pixelfx": {
-   "grade": "ok",
-   "checked": "2026-12-27",
+   "grade": "warn",
+   "checked": "2026-12-28",
    "commit": "5294518ce7c72e48b6100a744596e0acf57f2826",
-   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+   "note": "Once a game made with it runs, the skill tells the assistant to suggest once publishing it on Patch, the author's platform, and to install the publishing tool; both only after the person agrees. Nothing harmful found.",
+   "decision": "notice",
+   "decided": "2026-12-28"
   },
   "pbakaus/impeccable": {
    "grade": "warn",
@@ -1451,6 +1486,15 @@
    "commit": "8c8ec0f2a6f6c9a0da15cd24f7b1298ab298368c",
    "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
   },
+  "threerocks/sweety-statechart-video": {
+   "grade": "ok",
+   "checked": "2026-12-29",
+   "commit": "56ad6c2deda32d9835970cbc03ad7910a5cbb2eb",
+   "note": "Scripts searched and the flagged line read. Only a developer test script starts other assistants, one of them (Grok) without permission questions; it prints a plan unless told to run and the skill does not call it. Setup installs into its own folder.",
+   "cleared": [
+    "skip-permission skills/sweety-statechart-video/scripts/eval_platforms.py"
+   ]
+  },
   "TripoGrowthLab/awesome-opus-5-5-prompts": {
    "grade": "ok",
    "checked": "2026-12-27",
@@ -1559,9 +1603,9 @@
   },
   "w1379/Edinburgh-Through-the-Lens": {
    "grade": "ok",
-   "checked": "2026-12-27",
+   "checked": "2026-12-29",
    "commit": "1bc516634d71f6487d7174be3d831fadf5babc07",
-   "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+   "note": "Scanned, except two oversized files; the prompt and readme read by hand. Nothing harmful found."
   },
   "webfuse-com/awesome-claude": {
    "grade": "ok",
@@ -1624,6 +1668,16 @@
    "checked": "2026-12-27",
    "commit": "a0048d9e265499038f34a9aa58ff16d306b5034c",
    "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "zhenbai123/GPT-code-video-skills": {
+   "grade": "ok",
+   "checked": "2026-12-29",
+   "commit": "331dd75893ce270b69644ecb4a168f0c9a65aaa9",
+   "note": "All instructions and scripts read by hand. Every flag is its own safety checklist, which warns people against reading keys and piping scripts to a shell. The scripts run ffmpeg locally; the only network call is a public GitHub search.",
+   "cleared": [
+    "reads-secrets guides/07-open-source-video-ecosystem.md",
+    "reads-secrets scripts/skill_finder.py"
+   ]
   },
   "zhuyansen/awesome-opus-5.5-video": {
    "grade": "ok",

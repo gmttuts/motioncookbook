@@ -11321,6 +11321,491 @@
    }
   },
   {
+   "id": "2131776178218561556",
+   "by": "matteodotsui",
+   "name": "Matteo",
+   "date": "2026-12-12",
+   "model": "GPT-6.3 Astra",
+   "kind": "web",
+   "at": "none",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2131776092750913537/img/KqrX59CMlfsy_rso.jpg",
+   "title": {
+    "vi": "Nút sáng tối như thấu kính",
+    "en": "A light and dark switch like a lens"
+   },
+   "why": {
+    "vi": "Cả trang đổi sáng tối theo đúng chuyển động của cái nút, nên một thao tác nhỏ trở thành khoảnh khắc đáng nhớ.",
+    "en": "The whole page changes light along with the knob, which turns a tiny action into a moment people remember."
+   },
+   "prompt": {
+    "vi": "Làm một trang web chỉ có một nút gạt chế độ sáng tối đặt giữa màn hình. Nút bằng [thủy tinh mờ], bên trong bẻ cong nhẹ nền phía sau. Khi kéo, nguồn sáng của cả trang chạy theo nút: bóng đổ xoay, nền ngả từ [kem] sang [xanh đêm], biểu tượng mặt trời tan thành trăng. Buông giữa chừng thì nút nảy về bên gần nhất. Dùng được bằng bàn phím, tôn trọng cài đặt giảm chuyển động. Quay thử ba lần gạt để tôi xem.",
+    "en": "Make a web page with a single light and dark switch in the middle. The knob is [frosted glass] and gently bends the background behind it. As I drag, the page's light source follows: shadows rotate, the background moves from [cream] to [night blue], the sun icon melts into a moon. Let go halfway and it springs to the nearer side. Support the keyboard and reduced motion. Record three flips for me to review."
+   }
+  },
+  {
+   "id": "2131487814206493130",
+   "by": "rohit3a",
+   "name": "rohit",
+   "date": "2026-12-11",
+   "model": "GPT-6.3 Astra",
+   "kind": "reel",
+   "at": "none",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2131487703510523904/img/PaRDKIz5_lOjjfhF.jpg",
+   "title": {
+    "vi": "Astra tự dựng phim khoe mình",
+    "en": "Astra cuts its own hype edit"
+   },
+   "why": {
+    "vi": "Tác giả để model tự kể về nó, nên phim có nhân vật và đối thủ rõ ràng thay vì chỉ liệt kê tính năng.",
+    "en": "The author let the model tell its own story, so the film has a hero and rivals instead of a feature list."
+   },
+   "prompt": {
+    "vi": "Dựng video tự giới thiệu 20 giây, khung vuông, cho [tên dự án] theo kiểu áp phích kim loại đen trắng. Kể như một ván cờ: quân của tôi tiến từng ô, mỗi ô là một điểm mạnh [A], [B], [C], ô cuối biến thành logo. Chữ chrome, ánh sáng quét ngang, cắt cảnh đúng phách. Nhạc trống dồn tự tạo. Không nhắc tên hay logo của bên khác. Xuất MP4 và soi khung ở mỗi lần cắt.",
+    "en": "Create a 20-second square self-introduction for [project name] in a black and white metal poster style. Tell it as a chess game: my piece advances one square at a time, each square is a strength [A], [B], [C], and the last square becomes the logo. Chrome type, sweeping light, cuts on the beat. Make an original driving drum track. Do not show other companies' names or logos. Export MP4 and inspect the frame at every cut."
+   }
+  },
+  {
+   "id": "2131546810984603878",
+   "by": "baran__robin",
+   "name": "Baran Robin",
+   "date": "2026-12-12",
+   "model": "GPT-6.3 Astra",
+   "kind": "launch",
+   "at": "post",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2131544282443988992/img/xtZHfYhs--CMTDQw.jpg",
+   "title": {
+    "vi": "Chữ cái mỗi con một kiểu",
+    "en": "Every letter in its own style"
+   },
+   "why": {
+    "vi": "Prompt chỉ có một câu. Phần hay nằm ở chỗ model lấy chính tên thương hiệu làm nhân vật, mỗi chữ mang một tính cách.",
+    "en": "The prompt is one sentence. What works is that the brand name itself becomes the cast, with a personality per letter."
+   },
+   "prompt": {
+    "vi": "Làm video ra mắt 15 giây, khung ngang 16:9, cho [tên thương hiệu]. Nền đen. Mỗi chữ cái vào bằng một chất liệu riêng: len, giấy cắt, đèn neon, đất nặn, nét bút dạ. Các chữ xô đẩy nhau rồi xếp ngay ngắn, sau đó đồng loạt đổi sang phông chữ chính thức. Dòng cuối: [câu giới thiệu]. Mỗi chữ có một tiếng động khi chạm đất. Không dùng quá năm màu. Render MP4 và kiểm chính tả của tên ở khung cuối.",
+    "en": "Make a 15-second 16:9 launch video for [brand name] on black. Each letter arrives in its own material: yarn, cut paper, neon, clay, marker. The letters shove each other, line up, then all switch to the official typeface at once. Last line: [tagline]. Give every letter a sound as it lands. Five colors at most. Render to MP4 and check the spelling of the name in the final frame."
+   }
+  },
+  {
+   "id": "2131490904997515461",
+   "by": "notjazii",
+   "name": "J A Z I I",
+   "date": "2026-12-11",
+   "model": "GPT-6.3 Astra",
+   "kind": "reel",
+   "at": "none",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2131489280434585601/img/-drQeAE_QWcFWnqt.jpg",
+   "title": {
+    "vi": "Con mắt vẽ nét kiểu in lụa",
+    "en": "A screen-print style eye"
+   },
+   "why": {
+    "vi": "Chỉ ba màu cam, kem, đen và hình khối phẳng. Bảng màu hẹp giúp các cảnh khác nhau vẫn như cùng một phim.",
+    "en": "Only orange, cream and black on flat shapes. The narrow palette makes very different shots feel like one film."
+   },
+   "prompt": {
+    "vi": "Làm video motion 15 giây, khung ngang 16:9, chỉ bằng code, dùng đúng ba màu: [cam đất], kem, đen. Bắt đầu từ một [con mắt] vẽ nét; đồng tử mở ra thành mặt trời, tia nắng thành kim đồng hồ, đồng hồ lăn thành bánh xe, bánh xe khép lại thành con mắt. Mỗi lần biến hình dài đúng hai phách. Thêm hạt mịn như giấy in lụa. Không chữ. Xuất MP4, kiểm khung đầu và cuối khớp nhau để lặp được.",
+    "en": "Build a 15-second 16:9 motion piece in code using exactly three colors: [burnt orange], cream and black. Start on a line-drawn [eye]; the pupil opens into a sun, the rays become clock hands, the clock rolls into a wheel, the wheel closes back into the eye. Each change lasts exactly two beats. Add fine screen-print grain. No text. Export MP4 and check that first and last frames match so it loops."
+   }
+  },
+  {
+   "id": "2132239322615030190",
+   "by": "Henrik_wes",
+   "name": "Henrik",
+   "date": "2026-12-13",
+   "model": "GPT-6.3 Astra",
+   "kind": "launch",
+   "at": "none",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2132235755753734144/img/33lgmBFnEA0fRo1d.jpg",
+   "title": {
+    "vi": "Quảng cáo với quả cầu chấm",
+    "en": "An ad built around a dotted globe"
+   },
+   "why": {
+    "vi": "Bản đồ làm từ chấm tròn vừa nhẹ vừa dễ hiểu, hợp để nói sản phẩm có mặt ở nhiều nơi.",
+    "en": "A map made of dots is light and instantly readable, a good way to say a product works in many places."
+   },
+   "prompt": {
+    "vi": "Dựng quảng cáo 20 giây, khung ngang 16:9, cho [dịch vụ] phục vụ khách ở nhiều nước. Quả địa cầu ghép từ chấm tròn trắng trên nền chuyển [tím sang xanh]. Máy bay sát bề mặt, mỗi lần dừng ở một thành phố thì chấm nở thành một thẻ nhỏ ghi [một việc khách làm]. Cuối phim quả cầu thu lại thành dấu chấm trong logo. Ba câu chữ, mỗi câu dưới sáu từ. Nhạc nhẹ. Chỉ dùng số liệu tôi đưa. Xuất MP4.",
+    "en": "Make a 20-second 16:9 ad for [service] with customers in many countries. The globe is built from white dots over a [violet to blue] gradient. The camera skims the surface; at each city the dots bloom into a small card showing [one thing a customer does]. At the end the globe shrinks into the dot of the logo. Three lines of copy, under six words each. Light music. Use only figures I give you. Export MP4."
+   }
+  },
+  {
+   "id": "2131618364045074517",
+   "by": "makeryinc",
+   "name": "makery, inc.",
+   "date": "2026-12-12",
+   "model": "GPT-6.3 Astra",
+   "kind": "style",
+   "at": "none",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2131616140535468032/img/Mo5mucLZZXvHE2uR.jpg",
+   "title": {
+    "vi": "Tranh tĩnh thành cảnh lặp",
+    "en": "A still picture turned into a loop"
+   },
+   "why": {
+    "vi": "Tác giả tách tranh thành nhiều lớp rồi cho tóc đung đưa, mắt chớp, vai thở. Động rất ít nhưng tranh như sống dậy.",
+    "en": "The author split the picture into layers, then added swaying hair, blinks and breathing. Very little moves, yet it feels alive."
+   },
+   "prompt": {
+    "vi": "Từ bức tranh tôi tự vẽ [tệp ảnh], làm cảnh lặp 12 giây, 60 khung hình mỗi giây. Tách các lớp: nền, thân, tóc, mắt, phụ kiện; vẽ bù phần bị che. Thân thở chậm, tóc trễ nửa nhịp so với đầu, mắt chớp hai lần không đều, [rèm cửa] lay nhẹ. Biên độ nhỏ, không để lộ mép cắt. Khung cuối nối liền khung đầu. Xuất MP4 và một ảnh phóng to vùng tóc, mắt để tôi kiểm.",
+    "en": "From my own drawing [image file], make a 12-second loop at 60 fps. Separate background, body, hair, eyes and accessories, and paint in what was hidden. The body breathes slowly, hair trails the head by half a beat, two uneven blinks, the [curtain] stirs. Keep movements small and never reveal a cut edge. The last frame must meet the first. Export MP4 plus a close-up of the hair and eyes for me to check."
+   }
+  },
+  {
+   "id": "2131517376009298160",
+   "by": "rvm0n_",
+   "name": "Ramon 🎹",
+   "date": "2026-12-11",
+   "model": "GPT-6.3 Astra",
+   "kind": "film",
+   "at": "post",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2131516321649094656/img/3IMlamMMhHy7C295.jpg",
+   "title": {
+    "vi": "Phim từ đồ có sẵn trong máy",
+    "en": "A film from what was on the computer"
+   },
+   "why": {
+    "vi": "Tác giả bảo model xem máy có gì rồi tự làm. Cách này hợp khi bạn chưa có ý tưởng, nhưng nên giới hạn thư mục được xem.",
+    "en": "The author told it to look around the machine and choose. Handy when you have no idea yet, but limit which folder it may read."
+   },
+   "prompt": {
+    "vi": "Chỉ xem trong thư mục [đường dẫn], không mở nơi khác. Liệt kê ảnh, âm thanh, mô hình 3D và phần mềm dựng hình dùng được, rồi đề xuất ba ý tưởng phim 20 giây, mỗi ý một câu. Chờ tôi chọn. Sau đó dựng khung ngang 16:9: một đồ vật làm nhân vật chính, ba cảnh, kết bất ngờ. Nhạc tự tạo. Không dùng tệp có tên người hay giấy tờ. Xuất MP4 và ghi lại tệp nào đã dùng.",
+    "en": "Look only inside [folder path], nowhere else. List the pictures, sounds, 3D models and rendering tools you can use, then pitch three 20-second film ideas, one sentence each. Wait for my choice. Then build it in 16:9: one object as the lead, three shots, a surprise ending. Make original music. Skip files with people's names or documents. Export MP4 and note which files you used."
+   }
+  },
+  {
+   "id": "2131706881626526128",
+   "by": "Dr_Singularity",
+   "name": "Dr Singularity",
+   "date": "2026-12-12",
+   "model": "GPT-6.3 Astra",
+   "kind": "explain",
+   "at": "none",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2131694874525044736/img/eJWJCFG5IIdKELEi.jpg",
+   "title": {
+    "vi": "Vật lý của động cơ bẻ cong",
+    "en": "The physics of a warp drive"
+   },
+   "why": {
+    "vi": "Chủ đề khó được kể từ một hình quen thuộc là Trái Đất, rồi mới bẻ cong không gian quanh nó.",
+    "en": "A hard topic starts from something familiar, the Earth, before bending the space around it."
+   },
+   "prompt": {
+    "vi": "Làm video giải thích 60 giây, khung ngang 16:9, về [hiện tượng vật lý] cho người chưa học chuyên ngành. Mở bằng cảnh quen thuộc, nêu một câu hỏi. Dùng một tấm lưới 3D bị kéo giãn để cho thấy điều đang xảy ra, mỗi bước chỉ thêm một yếu tố. Ghi rõ phần nào là lý thuyết, phần nào đã đo được. Phụ đề ngắn, giọng đọc chậm. Nền tối, một màu nhấn. Kèm danh sách nguồn. Xuất MP4 và soát mọi con số.",
+    "en": "Create a 60-second 16:9 explainer about [a physics idea] for people with no training. Open on something familiar and ask one question. Use a stretching 3D grid to show what happens, adding one element per step. Mark clearly what is theory and what has been measured. Short captions, slow narration. Dark background, one accent color. Include a source list. Export MP4 and double-check every number."
+   }
+  },
+  {
+   "id": "2131527826792989036",
+   "by": "takeondo_k",
+   "name": "takeondo",
+   "date": "2026-12-11",
+   "model": "GPT-6.3 Astra",
+   "kind": "explain",
+   "at": "none",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2131527578431410177/img/yG1JAhls7QhfRbK1.jpg",
+   "title": {
+    "vi": "Lưỡi đặt ở đâu khi nói L và R",
+    "en": "Where the tongue goes for L and R"
+   },
+   "why": {
+    "vi": "Cắt ngang khoang miệng cho thấy thứ người học không bao giờ nhìn được. Đó là lúc hoạt hình hơn hẳn lời giảng.",
+    "en": "A cutaway of the mouth shows what learners can never see. That is where animation beats a spoken lesson."
+   },
+   "prompt": {
+    "vi": "Làm video 40 giây, khung ngang 16:9, dạy phát âm hai âm dễ lẫn [âm 1] và [âm 2] của [ngôn ngữ]. Mặt cắt nghiêng của đầu, chỉ lưỡi, răng và luồng hơi có màu. Đặt hai âm cạnh nhau, chiếu chậm, dừng ở điểm khác nhau và vẽ mũi tên. Mỗi âm kèm một từ ví dụ. Kết bằng lượt luyện có khoảng lặng để người xem đọc theo. Kiểm vị trí lưỡi với tài liệu ngữ âm và ghi nguồn. Xuất MP4.",
+    "en": "Make a 40-second 16:9 video teaching two easily confused sounds, [sound 1] and [sound 2] in [language]. Show a side cutaway of the head with only tongue, teeth and airflow in color. Put both sounds side by side in slow motion, freeze where they differ and draw an arrow. One example word each. End with a practice round that leaves silence to repeat. Check tongue positions against a phonetics source and cite it. Export MP4."
+   }
+  },
+  {
+   "id": "2132318090809709028",
+   "by": "nikogrupen",
+   "name": "Niko",
+   "date": "2026-12-14",
+   "model": "GPT-6.3 Astra",
+   "kind": "explain",
+   "at": "none",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2132316086037282816/img/gCpTBsISXtAB5x5j.jpg",
+   "title": {
+    "vi": "Việc pháp lý thành hình khối",
+    "en": "Legal work drawn as geometry"
+   },
+   "why": {
+    "vi": "Dữ liệu khô thành một dải lụa mảnh đang xoay. Đẹp, nhưng nhớ giải thích mỗi đường nét là gì để người xem hiểu.",
+    "en": "Dry data becomes a slowly turning ribbon of thin lines. Beautiful, but tell viewers what each line stands for."
+   },
+   "prompt": {
+    "vi": "Biến bộ dữ liệu [tệp CSV] thành phim 30 giây, khung ngang 16:9. Mỗi dòng dữ liệu là một sợi mảnh màu [ngà] trên nền gần đen; các sợi uốn thành một dải khép kín, chỗ dày là nơi nhiều việc nhất. Trước tiên cho xem một sợi và nói nó là gì, sau đó mới hiện tất cả. Máy xoay chậm, dừng ở ba điểm đáng chú ý kèm nhãn. Chữ có chân, nhỏ. Kiểm số sợi khớp số dòng. Xuất MP4.",
+    "en": "Turn [CSV file] into a 30-second 16:9 film. Every row is one thin [ivory] thread on near-black; the threads bend into a closed ribbon that is thickest where most work sits. First show a single thread and say what it is, then reveal them all. Orbit slowly and stop at three points of interest with labels. Small serif type. Check that the thread count equals the row count. Export MP4."
+   }
+  },
+  {
+   "id": "2131645116062515416",
+   "by": "Kezzardrix",
+   "name": "神田　竜",
+   "date": "2026-12-12",
+   "model": "GPT-6.3 Astra",
+   "kind": "film",
+   "at": "none",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2131644773224398848/img/wpQ_h80LwGIDOGEW.jpg",
+   "title": {
+    "vi": "Người đàn ông u sầu nhảy múa",
+    "en": "A gloomy man dances alone"
+   },
+   "why": {
+    "vi": "Một nhân vật, vài bóng đèn đung đưa, nét phấn trên nền đen. Dựng bằng C++ và GLSL nên có thể chạm vào khi đang chạy.",
+    "en": "One figure, a few swinging bulbs, chalk lines on black. Built in C++ and GLSL, so it can be played with live."
+   },
+   "prompt": {
+    "vi": "Dựng phim 25 giây, khung ngang 16:9: một [bà cụ bán hoa] nhảy một mình dưới mưa. Nét phấn trắng rung nhẹ trên nền đen, nhân vật ghép từ hàng nghìn nét ngắn. Điệu nhảy ngượng ngùng lúc đầu, bung ra ở phách mạnh, rồi khựng lại nhìn vào máy quay. Hai chiếc đèn lắc lệch nhịp làm bóng đổi hướng. Nhạc piano cũ kỹ tự soạn. Bàn chân không trượt trên sàn. Xuất MP4, kiểm mọi lần chạm đất.",
+    "en": "Make a 25-second 16:9 film: an [old flower seller] dances alone in the rain. Trembling white chalk lines on black, the figure built from thousands of short strokes. Shy at first, she lets go on the strong beat, then freezes and looks at the camera. Two lamps swing out of step and shift the shadows. Compose a worn-out piano tune. Feet must not slide. Export MP4 and check every step that lands."
+   }
+  },
+  {
+   "id": "2131552933556977959",
+   "by": "studiomasakaki",
+   "name": "賢木イオ🍀AIイラスト",
+   "date": "2026-12-12",
+   "model": "GPT-6.3 Astra",
+   "kind": "film",
+   "at": "none",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2131552503330463744/img/HFbVRItfwD_1pWF_.jpg",
+   "title": {
+    "vi": "Mở đầu cho truyện tranh tự vẽ",
+    "en": "An opening for an original manga"
+   },
+   "why": {
+    "vi": "Bắt đầu từ đôi giày đang chạy thay vì khuôn mặt, nên người xem tò mò về nhân vật trước khi gặp.",
+    "en": "It opens on running shoes rather than a face, so viewers wonder about the character before meeting them."
+   },
+   "prompt": {
+    "vi": "Làm đoạn mở đầu 30 giây, khung ngang 16:9, cho câu chuyện tôi tự viết: [tóm tắt hai câu]. Vẽ theo lối phim hoạt hình tô phẳng, ánh nắng chiều. Nhịp: đồ vật của nhân vật chính, bước chân chạy, ba người bạn lướt qua, bầu trời, tên truyện hiện ở đỉnh nhạc. Cánh hoa và tóc bay cùng một hướng gió. Bài hát không lời tự soạn. Nhân vật phải do tôi tả: [mô tả]. Không giống nhân vật có sẵn. Xuất MP4.",
+    "en": "Create a 30-second 16:9 opening for my own story: [two-sentence summary]. Flat-shaded animation look in late afternoon light. Beats: an object the lead owns, running feet, three friends passing by, open sky, the title landing on the musical peak. Petals and hair share one wind direction. Compose an instrumental song. Characters follow my description only: [describe]. Do not resemble existing characters. Export MP4."
+   }
+  },
+  {
+   "id": "2131479019971555620",
+   "by": "gabrielchua",
+   "name": "Gabriel Chua",
+   "date": "2026-12-11",
+   "model": "GPT-6.3 Astra",
+   "kind": "film",
+   "at": "none",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2131478192741580800/img/Mwg6cgDStkYfLM1f.jpg",
+   "title": {
+    "vi": "Con mèo và ly nước",
+    "en": "The cat and the glass of water"
+   },
+   "why": {
+    "vi": "Ai cũng biết con mèo sắp làm gì, nên cả phim là chờ đợi. Một hành động nhỏ đủ làm bài thử cho lông, nước và nét mặt.",
+    "en": "Everyone knows what the cat is about to do, so the film is pure waiting. One small act tests fur, water and expression."
+   },
+   "prompt": {
+    "vi": "Dựng cảnh 3D 12 giây, khung ngang 16:9: một [chú vẹt] đậu cạnh [chồng bát] trên bàn bếp. Nó nhìn bát, nhìn máy quay, nhìn lại bát, rồi khẽ đẩy bằng mỏ. Giữ một nhịp im lặng trước khi bát rơi; không quay cảnh vỡ, chỉ nghe tiếng và thấy nó nghiêng đầu. Lông có nhiều lớp, mắt có đốm sáng. Ánh sáng cửa sổ dịu. Xuất MP4, soi riêng mắt, mỏ và chỗ chạm bát.",
+    "en": "Build a 12-second 16:9 3D scene: a [parrot] perches by a [stack of bowls] on a kitchen table. It looks at the bowls, at the camera, back at the bowls, then nudges them with its beak. Hold one silent beat before they fall; do not show the crash, just the sound and its tilted head. Layered feathers, a glint in the eye. Soft window light. Export MP4 and inspect eyes, beak and the point of contact."
+   }
+  },
+  {
+   "id": "2132155118778757339",
+   "by": "gokayfem",
+   "name": "gokaygokay",
+   "date": "2026-12-13",
+   "model": "GPT-6.3 Astra",
+   "kind": "style",
+   "at": "none",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2132154176574529536/img/zsgzMb7_hNhPB1SW.jpg",
+   "title": {
+    "vi": "1.000 shader trong 24 giờ",
+    "en": "1,000 shaders in 24 hours"
+   },
+   "why": {
+    "vi": "Tác giả công bố cả nghìn hiệu ứng để trợ lý có mẫu mà học. Bạn cũng nên gom một thư viện nhỏ cho riêng mình.",
+    "en": "The author released a thousand effects as a visual vocabulary for assistants. A small library of your own works the same way."
+   },
+   "prompt": {
+    "vi": "Tạo bộ 12 hiệu ứng shader chạy trên trình duyệt theo một chủ đề: [vật liệu trong bếp], ví dụ men sứ, mật ong, hơi nước, vỏ cam. Mỗi hiệu ứng một tệp, lặp 6 giây, có ba thanh chỉnh: tốc độ, độ thô, ánh sáng. Làm trang lưới để xem cả bộ, chỉ chạy ô đang nhìn thấy. Đặt tên rõ, ghi cách dùng lại. Đo tốc độ trên máy tôi và ghi ô nào nặng.",
+    "en": "Create 12 browser shader effects around one theme: [kitchen materials], such as glaze, honey, steam and orange peel. One file each, a 6-second loop, three controls: speed, roughness, light. Add a grid page for the whole set that only runs the tiles on screen. Name them clearly and note how to reuse them. Measure speed on my machine and mark the heavy ones."
+   }
+  },
+  {
+   "id": "2131793126889271687",
+   "by": "LexnLin",
+   "name": "Leon Lin",
+   "date": "2026-12-12",
+   "model": "GPT-6.3 Astra",
+   "kind": "film",
+   "at": "none",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2131786152868786176/img/H1zzyY2N2zHB-9xV.jpg",
+   "title": {
+    "vi": "Bay trên rừng tuyết",
+    "en": "Flying over a snowy forest"
+   },
+   "why": {
+    "vi": "Bóng cây dài và những khoảng trống giữa rừng làm cảnh dựng bằng máy tính trông như quay từ trên cao.",
+    "en": "Long tree shadows and gaps between the trees make a computer-built scene look like aerial footage."
+   },
+   "prompt": {
+    "vi": "Dựng cảnh bay 20 giây, khung ngang 16:9, trên [ruộng bậc thang mùa nước đổ] lúc sáng sớm. Địa hình tạo bằng code, mật độ cây giảm theo độ dốc, vài mái nhà cho thấy tỉ lệ. Máy bay chậm một đường cong, không đổi hướng gấp. Nắng thấp cho bóng dài, sương đọng dưới thung lũng, mặt nước phản chiếu trời. Không người, không chữ. Render thử một khung ở độ nét cao cho tôi duyệt trước khi chạy cả phim.",
+    "en": "Build a 20-second 16:9 flight over [terraced fields filled with water] at dawn. Generate the terrain in code, thin the trees on steep slopes, add a few roofs for scale. The camera follows one slow curve with no sharp turns. Low sun, long shadows, mist in the valley, sky reflected in the water. No people, no text. Render one high-quality frame for my approval before the full film."
+   }
+  },
+  {
+   "id": "2132180309798183023",
+   "by": "Jimosax",
+   "name": "James Dimachkie",
+   "date": "2026-12-13",
+   "model": "GPT-6.3 Astra",
+   "kind": "film",
+   "at": "none",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2132179645202345984/img/P5L839HZWjBZXhxb.jpg",
+   "title": {
+    "vi": "Bến tàu năm 1848 sống lại",
+    "en": "A riverfront of 1848 comes back"
+   },
+   "why": {
+    "vi": "Cả thế giới 3D bắt đầu từ một bức ảnh cổ. Nguồn thật giúp chi tiết đáng tin và cho phim một lý do để tồn tại.",
+    "en": "An entire 3D world grew from one antique photograph. A real source makes details believable and gives the film a reason to exist."
+   },
+   "prompt": {
+    "vi": "Từ bức ảnh cũ [tệp ảnh, tôi có quyền dùng] chụp [địa điểm, năm], dựng lại nơi đó thành cảnh 3D và phim 30 giây, khung ngang 16:9. Lập bảng: chi tiết nào thấy trong ảnh, chi tiết nào suy đoán. Mở phim đúng góc của ảnh gốc, giữ hai giây, rồi máy bước vào trong. Thêm tiếng nước, tiếng gỗ, tiếng người xa. Màu dịu như ảnh cũ rồi ấm dần. Kết bằng ảnh gốc đặt cạnh cảnh dựng. Xuất MP4.",
+    "en": "From the old photo [image file I may use] of [place, year], rebuild the location in 3D and make a 30-second 16:9 film. Keep a table of what is visible in the photo and what is a guess. Open on the exact angle of the photo, hold two seconds, then step inside. Add water, wood and distant voices. Start faded like the print, then warm up. End with the photo beside the rebuilt scene. Export MP4."
+   }
+  },
+  {
+   "id": "2133134972399784318",
+   "by": "w1379_",
+   "name": "Evan Brooks",
+   "date": "2026-12-16",
+   "model": "GPT-6.3 Astra",
+   "kind": "film",
+   "at": "post",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2133132442022420480/img/_XHrjB8CXGKf4slD.jpg",
+   "title": {
+    "vi": "Phố cổ Edinburgh sau cơn mưa",
+    "en": "Edinburgh's Old Town after rain"
+   },
+   "why": {
+    "vi": "Tác giả dựng cả khu phố chứ không chỉ một góc máy, nên 14 cảnh dùng chung một thế giới. Bài đăng có link tới prompt gốc.",
+    "en": "The author built a whole district, not one camera angle, so 14 shots share one world. The post links to the original prompt."
+   },
+   "prompt": {
+    "vi": "Trong Blender, dựng lại [một góc phố bạn yêu thích] đủ rộng để đi bộ 50 mét. Bước một: thu thập bản đồ và ảnh tham khảo, ghi chiều cao nhà, độ dốc đường. Bước hai: khối thô, cho tôi duyệt tỉ lệ. Bước ba: vật liệu cũ kỹ, mặt đường ướt, trời nhiều mây. Bước bốn: sáu góc máy dài ngắn khác nhau, ghép thành phim 30 giây có nhạc. Sau mỗi bước so với ảnh thật và ghi ba điểm còn sai.",
+    "en": "In Blender, rebuild [a street corner you love] large enough to walk 50 meters. Step one: gather maps and reference photos, note building heights and slope. Step two: rough blocks, let me approve the scale. Step three: weathered materials, wet road, overcast sky. Step four: six camera angles of varied length cut into a 30-second film with music. After each step compare with real photos and list three things still wrong."
+   }
+  },
+  {
+   "id": "2132154342085939576",
+   "by": "alexgetmancom",
+   "name": "alex getman",
+   "date": "2026-12-13",
+   "model": "GPT-6.3 Astra",
+   "kind": "film",
+   "at": "none",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2132148971149623296/img/xBjOEpQb1wpwOLCQ.jpg",
+   "title": {
+    "vi": "Phim viết bằng hợp ngữ",
+    "en": "A film written in assembly"
+   },
+   "why": {
+    "vi": "Cả hình lẫn nhạc nằm trong một chương trình hơn 100 KB. Giới hạn dung lượng buộc mọi thứ phải sinh ra từ công thức.",
+    "en": "Picture and music fit in one program of about 116 KB. The size limit forces everything to come from formulas."
+   },
+   "prompt": {
+    "vi": "Viết một chương trình nhỏ hơn [64 KB] tự sinh phim 30 giây có nhạc, không kèm ảnh hay âm thanh nào. Chủ đề: [hạt mưa rơi xuống thành phố]. Chọn ngôn ngữ phù hợp với máy tôi và nói lý do. Dùng lại một hình cơ bản cho nhiều cảnh: giọt nước, ô cửa sổ, vòng sóng. Nhạc bốn nốt lặp và biến đổi. In dung lượng sau mỗi lần dựng. Xuất thêm bản MP4 để chia sẻ.",
+    "en": "Write a program under [64 KB] that generates a 30-second film with music and ships no pictures or sounds. Theme: [raindrops falling on a city]. Choose a language that suits my machine and say why. Reuse one basic shape across shots: drops, windows, ripples. A four-note tune that repeats and changes. Print the size after each build. Also export an MP4 for sharing."
+   },
+   "tall": true
+  },
+  {
+   "id": "2131786930329124901",
+   "by": "ishuagra02",
+   "name": "Ishu Agrawal",
+   "date": "2026-12-12",
+   "model": "GPT-6.3 Astra",
+   "kind": "film",
+   "at": "none",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2131786755552514048/img/fctx39kS46CwosJm.jpg",
+   "title": {
+    "vi": "Trận đấu kiếm theo nhạc",
+    "en": "A sword fight set to music"
+   },
+   "why": {
+    "vi": "Từng đòn đánh rơi đúng phách nhạc. Lập bản nhạc trước rồi mới dàn trận là cách để cảnh hành động có nhịp.",
+    "en": "Each strike lands on the beat. Writing the music first and staging the fight to it gives action its rhythm."
+   },
+   "prompt": {
+    "vi": "Dựng cảnh đấu 30 giây, khung ngang 16:9, giữa hai nhân vật tôi nghĩ ra: [người thợ rèn] và [cơn bão mang hình người]. Soạn nhạc trước, đánh dấu phách mạnh. Mỗi đòn đánh, đỡ, bật lùi rơi vào một phách; trước đòn lớn có một nhịp lặng. Bối cảnh đền nước dưới nguyệt thực. Giữ hai người cùng hướng màn hình để không rối. Không máu. Xuất bản nháp khối đơn giản cho tôi duyệt, sau đó mới làm chi tiết.",
+    "en": "Stage a 30-second 16:9 duel between two characters I made up: a [blacksmith] and a [storm in human shape]. Write the music first and mark the strong beats. Every strike, block and leap back lands on one; leave a silent beat before the biggest hit. Setting: a water temple under an eclipse. Keep each fighter on the same side of the screen. No blood. Send a simple block version for approval before adding detail."
+   }
+  },
+  {
+   "id": "2132984297955152148",
+   "by": "pradeepXkapoor",
+   "name": "Pradeep Kapoor",
+   "date": "2026-12-15",
+   "model": "GPT-6.3 Astra",
+   "kind": "film",
+   "at": "none",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2132969392002727936/img/1lghbS2vtGriS13P.jpg",
+   "title": {
+    "vi": "Chú thỏ thêu giữa vườn hoa",
+    "en": "An embroidered rabbit in a garden"
+   },
+   "why": {
+    "vi": "Tác giả yêu cầu model tìm hiểu trước để tránh kiểu hình ai cũng làm. Kết quả là chất liệu thêu rất riêng.",
+    "en": "The author asked for research first, to avoid the look everyone else gets. The result is a distinct embroidered style."
+   },
+   "prompt": {
+    "vi": "Trước khi dựng, liệt kê năm kiểu hình đang bị dùng quá nhiều trong video làm bằng AI và cam kết tránh. Sau đó làm phim 25 giây, khung ngang 16:9, theo chất liệu [thổ cẩm]: một sợi chỉ chạy qua mọi cảnh và thêu nên từng thứ nó đi qua, hạt giống, cây, chim, rồi khép lại thành tấm vải. Chuyển cảnh chỉ bằng sợi chỉ, không mờ chồng. Màu lấy từ [ảnh vải của tôi]. Xuất MP4 và ảnh chụp mọi lần chuyển cảnh.",
+    "en": "Before building, list five looks that are overused in AI-made videos and commit to avoiding them. Then make a 25-second 16:9 film in a [woven brocade] material: one thread runs through every shot and stitches what it passes, a seed, a tree, a bird, then closes into a finished cloth. Only the thread makes transitions, no crossfades. Take colors from [my fabric photo]. Export MP4 plus a still of each transition."
+   }
+  },
+  {
+   "id": "2131622534596718738",
+   "by": "gengdaJ",
+   "name": "逸尘",
+   "date": "2026-12-12",
+   "model": "GPT-6.3 Astra",
+   "kind": "film",
+   "at": "none",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2131613878924857344/img/_KaUNTLcDbRF8VGC.jpg",
+   "title": {
+    "vi": "Phim ngắn: biển ở nhà bên",
+    "en": "Short film: the sea next door"
+   },
+   "why": {
+    "vi": "Có kịch bản trước rồi mới dựng hình, nên hai giờ làm việc ra một câu chuyện chứ không phải chuỗi cảnh đẹp.",
+    "en": "The script came before the pictures, so two hours of work gave a story rather than a string of pretty shots."
+   },
+   "prompt": {
+    "vi": "Viết kịch bản phim ngắn 60 giây về [một cánh cửa mở ra nơi không ngờ]: một nhân vật, một mong muốn, một lựa chọn ở giây 40. Đưa tôi duyệt trước. Sau đó lập bảng tám cảnh ghi cỡ cảnh, ánh sáng, âm thanh. Dựng 3D bằng code, khung màn rộng, tông xanh đêm và đèn vàng. Không lời thoại, chỉ tiếng môi trường và nhạc tự soạn. Xem lại cả phim ở tốc độ thường, ghi chỗ nào khó hiểu và sửa một lượt.",
+    "en": "Write a 60-second short about [a door that opens somewhere unexpected]: one character, one wish, one choice at second 40. Let me approve it first. Then table eight shots with framing, light and sound. Build them in 3D code, widescreen, night blue with yellow lamps. No dialogue, only ambience and original music. Watch the whole film at normal speed, note where it is unclear and fix it in one pass."
+   }
+  },
+  {
+   "id": "2131840435026821544",
+   "by": "gokayfem",
+   "name": "gokaygokay",
+   "date": "2026-12-12",
+   "model": "GPT-6.3 Astra",
+   "kind": "explain",
+   "at": "none",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2131839052340973568/img/hjiN1mD5HbCb8k-W.jpg",
+   "title": {
+    "vi": "Dịch ngược mật mã sự sống",
+    "en": "Reverse-engineering life"
+   },
+   "why": {
+    "vi": "Một câu hỏi lớn được trả lời bằng những thứ nhỏ như gợn nước và chiếc lá, tất cả đều vẽ bằng code.",
+    "en": "A huge question answered through small things like ripples and leaves, all of it drawn in code."
+   },
+   "prompt": {
+    "vi": "Làm phim 45 giây, khung ngang 16:9, trả lời câu hỏi [vì sao lá có hình như vậy]. Đi từ gần đến xa: một tế bào, một đường gân, một chiếc lá, cả tán cây. Ở mỗi bậc cho thấy quy tắc đơn giản đang chạy, kèm một câu dưới tám từ. Hình sinh hoàn toàn bằng code. Chữ trắng đậm, nhạc thưa. Phân biệt điều đã được chứng minh và điều minh họa. Xuất MP4, ghi nguồn khoa học.",
+    "en": "Make a 45-second 16:9 film answering [why leaves are shaped the way they are]. Travel from near to far: a cell, a vein, a leaf, a whole canopy. At each scale show the simple rule at work with one line under eight words. Generate every picture in code. Bold white type, sparse music. Separate what is proven from what is illustration. Export MP4 and cite scientific sources."
+   }
+  },
+  {
    "id": "2103400046922543147",
    "by": "hoyoyoda",
    "name": "호요요🌱",
@@ -14316,6 +14801,1354 @@
    "prompt": {
     "vi": "Làm hiệu ứng tải trang 4 giây, lặp liền mạch, cho chữ [TÊN NGẮN], xuất dạng Lottie nhẹ. Khoảng 150 chấm tròn năm màu kẹo trên nền trong suốt. Chấm bay rải rác, hút về tạo chữ, thở nhẹ một nhịp, rồi tan theo vòng xoáy về vị trí đầu. Chấm đến lần lượt từ trái sang phải, giảm tốc mềm. Không dùng bóng đổ hay hiệu ứng mà Lottie không hỗ trợ. Kèm một bản MP4 xem thử, kiểm tra vài khung xem chữ có đọc được.",
     "en": "Create a seamless 4-second loading animation spelling [SHORT NAME], exported as lightweight Lottie. About 150 round dots in five candy colours on transparency. The dots float scattered, gather into the letters, breathe once, then swirl back to where they began. They arrive left to right with soft slowing. Avoid shadows or effects Lottie cannot support. Also give me an MP4 preview and check several frames to confirm the word reads."
+   }
+  },
+  {
+   "id": "2133977558504862017",
+   "by": "devteamdrew",
+   "name": "DreW",
+   "date": "2026-12-18",
+   "model": "Gemini 4 Helium",
+   "kind": "film",
+   "at": "none",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2133977388430073858/img/PuWTls4zjowqOg2U.jpg",
+   "title": {
+    "vi": "Xe bóng bay giữa phố",
+    "en": "The balloon cart"
+   },
+   "why": {
+    "vi": "Tranh vẽ kiểu sách thiếu nhi với màu nắng và vải sọc. Cả hình lẫn tiếng do code tạo ra trong 25 phút.",
+    "en": "A children's-book look with sunlit walls and striped awnings. Picture and sound both came from code in 25 minutes."
+   },
+   "prompt": {
+    "vi": "Vẽ phim ngắn 30 giây bằng code, khung ngang 16:9, phong cách tranh màu nước sách thiếu nhi: một [xe kem] nhỏ đi qua khu phố, mỗi lần dừng lại làm một ngôi nhà đổi màu. Giấy có vân, nét viền không đều. Ba cảnh, một nhân vật không lời, kết khi cả phố rực rỡ. Âm thanh tự tạo: chuông, bánh xe, tiếng trẻ xa. Gió thổi cùng một hướng ở mọi cảnh. Xuất MP4 và ba khung để tôi chọn màu.",
+    "en": "Draw a 30-second short in code, 16:9, in a watercolor children's-book style: a small [ice cream cart] crosses a neighborhood and every stop changes a house's color. Paper texture, uneven outlines. Three shots, one silent character, ending when the whole street glows. Make the sounds: a bell, wheels, distant children. Wind blows the same way in every shot. Export MP4 plus three frames so I can pick the palette."
+   }
+  },
+  {
+   "id": "2128478106339926302",
+   "by": "cfenghub",
+   "name": "CF长风",
+   "date": "2026-12-03",
+   "model": "MiniMax M4",
+   "kind": "reel",
+   "at": "post",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2128471394241695744/img/90BTmG66U8oPs28N.jpg",
+   "title": {
+    "vi": "Showreel cho dân motion",
+    "en": "A motion designer's showreel"
+   },
+   "why": {
+    "vi": "Prompt ghi đủ độ dài, kích thước, nhịp và cả việc xem lại từ đầu trước khi giao. Phần kiểm tra này nhiều người quên.",
+    "en": "The prompt sets length, size and rhythm, and asks for a full playback before delivery. Many people forget that last check."
+   },
+   "prompt": {
+    "vi": "Làm phim giới thiệu năng lực 25 giây, khung dọc 4:5, cho [thợ gốm, thợ mộc hoặc nghề của bạn]. Năm công đoạn thật trong nghề, mỗi công đoạn thành một cảnh hình khối, nối nhau bằng cùng một hình tròn [vàng chanh] lần lượt là bàn xoay, mặt trời, con dấu. Tên hiện ở giây đầu, cách liên hệ đứng yên ba giây cuối. Tiếng dụng cụ làm nhịp thay cho trống. Đo từng nhịp với hình, sửa chỗ lệch quá hai khung. Xuất MP4 có tiếng.",
+    "en": "Make a 25-second 4:5 portrait reel for a [potter, carpenter or your own trade]. Five real steps of the craft become five scenes of simple shapes, linked by the same [lemon] circle that turns into a wheel, a sun and a stamp. The name shows in the first second; contact details hold still for the last three. Tool sounds keep the beat instead of drums. Measure every beat against the picture and fix anything more than two frames off. Export MP4 with sound."
+   }
+  },
+  {
+   "id": "2113990648646750546",
+   "by": "elvar_official",
+   "name": "Elvar",
+   "date": "2026-10-24",
+   "model": "Kimi K3.1 Pro",
+   "kind": "explain",
+   "at": "reply",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2113989807768551424/img/MMFOxPlekgwB4Plm.jpg",
+   "title": {
+    "vi": "Drone tháo ra xem bên trong",
+    "en": "A drone you can take apart"
+   },
+   "why": {
+    "vi": "Bắt đầu từ một thắc mắc đời thường: sao drone biết tay mình ở đâu. Câu hỏi thật làm phần giải thích có đích đến.",
+    "en": "It starts from an everyday question: how does a drone know where your palm is? A real question gives the explanation a goal."
+   },
+   "prompt": {
+    "vi": "Làm trang tương tác trả lời câu hỏi [vì sao nồi cơm điện biết cơm đã chín]. Vẽ đồ vật nghiêng 3 chiều kiểu minh họa sách hướng dẫn. Bên trái là sáu bước, bấm bước nào thì vật mở ra tới đó và bộ phận đang nói sáng lên. Cuối cùng một câu tóm tắt ý chính. Màu giấy ngà, nét đậm. Không dùng logo hãng. Kiểm nguyên lý với tài liệu kỹ thuật rồi ghi nguồn.",
+    "en": "Make an interactive page answering [how a rice cooker knows the rice is done]. Draw the object at a tilted angle like a manual illustration. Six steps on the left; choosing one opens the object that far and lights the part being explained. End with one sentence for the big idea. Ivory paper, bold lines. No brand logos. Check the principle against technical sources and cite them."
+   }
+  },
+  {
+   "id": "2122734346427650183",
+   "by": "dani_avila7",
+   "name": "Daniel San",
+   "date": "2026-11-17",
+   "model": "Qwen 4 Max",
+   "kind": "explain",
+   "at": "post",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2122732544940544001/img/_vwCWLw1sB3x-ciX.jpg",
+   "title": {
+    "vi": "Bên trong một trợ lý lập trình",
+    "en": "Inside a coding assistant"
+   },
+   "why": {
+    "vi": "Prompt một câu nói đủ ba điều: chủ đề, dạng tương tác, một tệp HTML. Người xem đi từng bước hoặc để tự chạy.",
+    "en": "One sentence covers the topic, the interactive form and a single HTML file. Viewers step through or let it play."
+   },
+   "prompt": {
+    "vi": "Làm trang 3D tương tác giải thích [đường đi của một bức thư] trong một tệp HTML. Các trạm là những cỗ máy nhỏ trên bệ tròn, một bưu phẩm sáng đi qua từng trạm. Hai chế độ: từng bước và tự chạy. Bấm vào trạm thì đọc được hai câu. Có một thanh chỉnh [số thư mỗi ngày] để thấy chỗ nào tắc. Ghi rõ điều đã đơn giản hóa. Thử trên điện thoại và bằng bàn phím.",
+    "en": "Build an interactive 3D page explaining [how a letter travels] in one HTML file. Stations are little machines on a round base, and a glowing parcel visits each. Two modes: step by step and autoplay. Tapping a station shows two sentences. One slider for [letters per day] reveals where things jam. State what is simplified. Test on a phone and with the keyboard."
+   }
+  },
+  {
+   "id": "2125011513195082204",
+   "by": "cfenghub",
+   "name": "CF长风",
+   "date": "2026-11-23",
+   "model": "GLM-5.4",
+   "kind": "reel",
+   "at": "reply",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2124973374233362432/img/TSTBcgLqalXJ0Usq.jpg",
+   "title": {
+    "vi": "Hạt sáng nhảy theo 60 nhịp",
+    "en": "Particles on a 60-beat pulse"
+   },
+   "why": {
+    "vi": "Tác giả đòi 3 triệu hạt, máy chỉ chạy nổi 1 triệu. Hãy đặt tốc độ trước rồi mới chọn số hạt.",
+    "en": "The author asked for 3 million particles; the computer managed 1 million. Set the speed first, then choose the count."
+   },
+   "prompt": {
+    "vi": "Làm phim hạt sáng 20 giây, khung ngang 16:9, theo nhạc 60 nhịp mỗi phút. Hạt bắt đầu hỗn loạn, mỗi phách tụ thành một hình: [vòng tròn], [chiếc lá], [bàn tay], [logo]. Giữa các phách thả lỏng. Trước khi dựng, đo máy tôi chạy được bao nhiêu hạt ở 60 khung hình mỗi giây rồi dùng 80 phần trăm số đó. Hai màu. Nhạc tự tạo. Xuất MP4 và ghi thời điểm từng phách khớp hình.",
+    "en": "Create a 20-second 16:9 particle film to music at 60 beats per minute. Chaos at first, then every beat gathers into a shape: [a ring], [a leaf], [a hand], [the logo]. Relax between beats. Before building, measure how many particles my machine runs at 60 fps and use 80 percent of that. Two colors. Original music. Export MP4 and log when each beat meets its shape."
+   }
+  },
+  {
+   "id": "2111623294810251526",
+   "by": "lemomo_ai",
+   "name": "Lemomo",
+   "date": "2026-10-18",
+   "model": "DeepSeek V4.1 Flash",
+   "kind": "explain",
+   "at": "none",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2111560165875163136/img/6YW8412g9P4SqRC0.jpg",
+   "title": {
+    "vi": "Bản tin nhìn từ vệ tinh",
+    "en": "A briefing from a satellite"
+   },
+   "why": {
+    "vi": "Dùng phong cách có sẵn trong bộ skill lemo-opuscar. Có khuôn tốt thì model rẻ hơn vẫn ra phim chỉn chu.",
+    "en": "It uses a ready-made style from the lemo-opuscar skill set. With a good template, a cheaper model still gives a tidy film."
+   },
+   "prompt": {
+    "vi": "Làm bản tin 40 giây, khung ngang 16:9, kiểu nhìn từ vệ tinh về [mùa mưa ở miền Trung]. Mở từ xa thấy Trái Đất, hạ dần xuống vùng cần nói. Bốn dữ kiện, mỗi dữ kiện một lớp đặt lên bản đồ: đường đi, vùng tô, con số, mốc thời gian. Chữ nhỏ, gọn như màn hình điều khiển. Dùng ảnh vệ tinh mở và ghi nguồn. Không dự báo điều không có số liệu. Xuất MP4.",
+    "en": "Create a 40-second 16:9 briefing seen from a satellite about [the rainy season in a region]. Start far away on the Earth and descend to the area. Four facts, each a layer on the map: a path, a shaded zone, a number, a date. Small, neat type like a control screen. Use open satellite imagery and credit it. Do not predict anything without data. Export MP4."
+   }
+  },
+  {
+   "id": "2118426372330663936",
+   "by": "superalesha",
+   "name": "Alexey Fateev",
+   "date": "2026-11-05",
+   "model": "HY4",
+   "kind": "web",
+   "at": "reply",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2118363130354876416/img/SPzdH6s7ZBJ6k3mO.jpg",
+   "title": {
+    "vi": "Ngọn hải đăng trên đảo thu nhỏ",
+    "en": "A lighthouse on a tiny island"
+   },
+   "why": {
+    "vi": "Cả thế giới nằm trên một miếng cắt nhỏ như bánh. Khung bao rõ ràng giúp cảnh gọn và dễ dựng trong một lần.",
+    "en": "A whole world on a slice the size of a cake. A clear boundary keeps the scene neat and easier to get right in one go."
+   },
+   "prompt": {
+    "vi": "Làm mô hình thu nhỏ 3D trên web: [làng chài trên một lát biển vuông], nhìn thấy cả lớp nước và đáy ở mặt cắt. Sóng đập vào đá, đèn hải đăng quét, khói bếp bay, một thuyền ra vào bến. Ngày chuyển sang đêm trong 40 giây, cửa sổ sáng dần. Màu tươi, cạnh hơi bo. Xoay được, có giới hạn góc để không thấy mặt dưới. Một tệp HTML. Chụp ban ngày và ban đêm cho tôi duyệt.",
+    "en": "Make a miniature 3D diorama for the web: [a fishing village on a square slice of sea], with water layers and seabed visible in the cut. Waves hit rocks, the lighthouse sweeps, smoke rises, one boat comes and goes. Day turns to night over 40 seconds as windows light up. Fresh colors, slightly rounded edges. Orbit with limits so the underside never shows. One HTML file. Send me a day and a night capture."
+   }
+  },
+  {
+   "id": "2121965512364331497",
+   "by": "ai_for_success",
+   "name": "AshutoshShrivastava",
+   "date": "2026-11-15",
+   "model": "Gemini 4 Carbon",
+   "kind": "web",
+   "at": "reply",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2121964098971901952/img/oQLRmQirDCOGe3Dm.jpg",
+   "title": {
+    "vi": "Xưởng cưa chạy bằng guồng nước",
+    "en": "A sawmill driven by a waterwheel"
+   },
+   "why": {
+    "vi": "Nước đẩy guồng, guồng kéo trục, trục nâng búa. Mọi thứ chuyển động vì một lý do nên cảnh rất cuốn.",
+    "en": "Water turns the wheel, the wheel turns the shaft, the shaft lifts the hammer. Everything moves for a reason."
+   },
+   "prompt": {
+    "vi": "Dựng cảnh 3D trên web: một [cối xay gió nghiền bột] cắt bổ để thấy bên trong. Gió quay cánh, trục truyền xuống bánh răng, đá xay chạy, bột rơi vào bao. Tính đúng tỉ số bánh răng, không cho quay ngẫu nhiên. Có thanh chỉnh sức gió và nút tách rời các phần. Xoay, phóng to bằng chuột hoặc ngón tay. Ánh sáng chiều, tiếng gỗ kẽo kẹt theo tốc độ. Kiểm mỗi bánh răng quay ngược chiều với bánh kề nó.",
+    "en": "Build a 3D web scene: a [windmill grinding flour], cut open to show the inside. Wind turns the sails, the shaft drives gears, the stones run, flour drops into a sack. Compute real gear ratios, no random spinning. Add a wind slider and a button that pulls the parts apart. Orbit and zoom by mouse or finger. Late light, wood creaking with the speed. Check that every gear turns opposite to its neighbor."
+   }
+  },
+  {
+   "id": "2128486818169381361",
+   "by": "gippp69",
+   "name": "Gipp 🦅",
+   "date": "2026-12-03",
+   "model": "MiniMax M4",
+   "kind": "explain",
+   "at": "none",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2128486497980502016/img/DXXb0gPs6Xt4_4xX.jpg",
+   "title": {
+    "vi": "Lược sử của ánh sáng",
+    "en": "A short history of light"
+   },
+   "why": {
+    "vi": "Một ý lớn kể bằng chữ động và một đốm sáng duy nhất đi xuyên phim, nên người xem không bị lạc.",
+    "en": "A big idea told with moving type and one point of light that runs through the film, so viewers never get lost."
+   },
+   "prompt": {
+    "vi": "Làm phim luận bằng hình 60 giây, khung ngang 16:9, về [lịch sử của muối]. Một hạt [muối trắng] có mặt ở mọi cảnh và dẫn người xem qua sáu mốc thời gian. Mỗi mốc một câu dưới mười từ, chữ chuyển động theo nghĩa của câu. Nền tối, một màu ấm. Nhịp chậm dần ở đoạn cuối. Kiểm từng mốc bằng hai nguồn, chưa chắc thì bỏ. Nhạc và tiếng động tự tạo. Xuất MP4.",
+    "en": "Make a 60-second 16:9 visual essay on [the history of salt]. One [white grain] appears in every shot and leads viewers through six dates. One line under ten words per date, with type moving to match its meaning. Dark background, one warm color. Slow down toward the end. Confirm each date with two sources and drop anything uncertain. Original music and sound. Export MP4."
+   }
+  },
+  {
+   "id": "2126744146434269381",
+   "by": "shmidtqq",
+   "name": "shmidt",
+   "date": "2026-11-28",
+   "model": "Gemini 4 Neon",
+   "kind": "launch",
+   "at": "reply",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2126743752232316929/img/nAyvMbZXafDBMRuw.jpg",
+   "title": {
+    "vi": "Phim ra mắt từ một tin nhắn",
+    "en": "A launch film from one message"
+   },
+   "why": {
+    "vi": "Tác giả bắt model vẽ từng khung theo thời gian, nên tua tới đâu hình cũng đúng và xuất phim không bị giật.",
+    "en": "The author had the model draw every frame from the clock, so any moment can be sought and the export never stutters."
+   },
+   "prompt": {
+    "vi": "Viết phim ra mắt 20 giây cho [sản phẩm] trong một tệp HTML, khung ngang 16:9, 60 khung hình mỗi giây. Mọi hình vẽ theo một hàm nhận thời gian, tua tới giây nào cũng ra đúng khung đó. Bốn đoạn: vấn đề, sản phẩm xuất hiện, một thao tác thật trên giao diện, lời mời. Một phông chữ, hai màu [A] và [B]. Tạo thanh tua để tôi xem. Kiểm giây 0, 5, 10, 15, 20 rồi mới xuất MP4.",
+    "en": "Write a 20-second launch film for [product] in one HTML file, 16:9 at 60 fps. Draw everything from a function of time so any second can be sought exactly. Four parts: the problem, the product arrives, one real action in its interface, an invitation. One typeface, two colors [A] and [B]. Add a scrubber for review. Check seconds 0, 5, 10, 15 and 20 before exporting MP4."
+   },
+   "tall": true
+  },
+  {
+   "id": "2113683399680700591",
+   "by": "Bhavani_00007",
+   "name": "Bhavy☄️",
+   "date": "2026-10-23",
+   "model": "Kimi K3.1",
+   "kind": "launch",
+   "at": "none",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2113682289033084928/img/f5bRR20EtzK704Qb.jpg",
+   "title": {
+    "vi": "Phim ra mắt trong 5 phút",
+    "en": "A launch film in five minutes"
+   },
+   "why": {
+    "vi": "Mở bằng một cánh đồng hoa thay vì logo, nên phim ra mắt có không khí riêng dù làm rất nhanh.",
+    "en": "It opens on a flower field instead of a logo, which gives a very quickly made launch film its own mood."
+   },
+   "prompt": {
+    "vi": "Dựng phim ra mắt 25 giây, khung ngang 16:9, bằng Three.js cho [sản phẩm]. Không mở bằng logo: bắt đầu ở [khu vườn buổi sáng], máy lướt thấp qua cỏ và gặp ba vật, mỗi vật tượng trưng một lợi ích [A], [B], [C]. Vật thứ ba mở ra thành giao diện thật của sản phẩm. Logo chỉ hiện ở ba giây cuối. Chữ ít, đứng yên đủ lâu để đọc hai lần. Nhạc ấm. Xuất MP4 và kiểm khung có chữ.",
+    "en": "Build a 25-second 16:9 launch film in Three.js for [product]. Do not open on the logo: begin in [a morning garden], glide low through grass and meet three objects, each standing for a benefit [A], [B], [C]. The third opens into the product's real interface. The logo appears only in the last three seconds. Little text, held long enough to read twice. Warm music. Export MP4 and check every frame with text."
+   }
+  },
+  {
+   "id": "2122726818335871041",
+   "by": "semichenkko",
+   "name": "Semichenko",
+   "date": "2026-11-17",
+   "model": "Qwen 4 Max",
+   "kind": "style",
+   "at": "none",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2122726781144768512/img/8Ba2by1zKrJDFMdt.jpg",
+   "title": {
+    "vi": "Kẹo dẻo có trọng lượng thật",
+    "en": "Gummy worms with real weight"
+   },
+   "why": {
+    "vi": "Tác giả đặt bản đầu cạnh bản cuối. Cùng một model, khác nhau ở chỗ prompt có nói rõ chất liệu và vật lý hay không.",
+    "en": "The author puts the first try beside the last. Same model; the difference is a prompt that spells out material and physics."
+   },
+   "prompt": {
+    "vi": "Mô phỏng 3D 10 giây, khung vuông: [mười viên trân châu] rơi vào đĩa nông. Tả rõ: mềm như thạch, nảy hai lần rồi nằm yên, dính nhẹ khi chạm nhau, ánh sáng xuyên qua thân, lớp đường bóng. Va chạm phải tính thật, không được lún vào nhau hay xuyên đĩa. Nền kem, bóng mềm. Làm bản đầu, tự ghi ba điểm chưa thật, sửa, rồi ghép hai bản cạnh nhau cho tôi so. Xuất MP4.",
+    "en": "Simulate 10 seconds in 3D, square: [ten tapioca pearls] fall into a shallow dish. Be specific: soft like jelly, two bounces then rest, slightly sticky on contact, light passing through, a glossy sugar coat. Compute real collisions, never sinking into each other or through the dish. Cream background, soft shadow. Make a first version, note three things that look fake, fix them, then show both side by side. Export MP4."
+   },
+   "tall": true
+  },
+  {
+   "id": "2124460788501106722",
+   "by": "chetaslua",
+   "name": "Chetaslua",
+   "date": "2026-11-22",
+   "model": "Gemini 4 Neon",
+   "kind": "film",
+   "at": "none",
+   "img": "https://pbs.twimg.com/media/HXuYnwqbwAA-roJ.jpg",
+   "title": {
+    "vi": "Gương mặt ASCII cất tiếng hát",
+    "en": "An ASCII face that sings"
+   },
+   "why": {
+    "vi": "Chữ cái vừa là hình vừa là lời bài hát. Ý tưởng gói trong một chất liệu duy nhất nên rất dễ nhớ.",
+    "en": "Letters are both the picture and the lyrics. One idea in one material makes it easy to remember."
+   },
+   "prompt": {
+    "vi": "Làm phim nhạc 30 giây, khung ngang 16:9, chỉ bằng ký tự trên nền đen. Một [con cú] ghép từ chữ cái hát ba câu do bạn viết về [đêm mất ngủ]. Miệng mở theo âm tiết, lời đang hát tách khỏi thân rồi bay thành sao. Cổ và mắt cử động chậm giữa các câu. Giọng và nhạc tự tổng hợp bằng code, không dùng dịch vụ ngoài. Chữ lời hát phải đọc được. Xuất MP4, kiểm khớp miệng ở từng câu.",
+    "en": "Make a 30-second 16:9 music film using only characters on black. An [owl] built from letters sings three lines you write about [a sleepless night]. The beak opens on syllables, and the words being sung leave the body and drift off as stars. Neck and eyes move slowly between lines. Synthesize voice and music in code, no outside service. Lyrics must be readable. Export MP4 and check mouth sync on every line."
+   }
+  },
+  {
+   "id": "2124727805409980521",
+   "by": "mikeluan123",
+   "name": "nooooob",
+   "date": "2026-11-23",
+   "model": "GLM-5.4",
+   "kind": "film",
+   "at": "none",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2124727507488579584/img/CFlxnWS3n7M3KZxF.jpg",
+   "title": {
+    "vi": "Phim nhạc vẽ bằng giấy xé",
+    "en": "A music video in torn paper"
+   },
+   "why": {
+    "vi": "GLM lo hình và cả phần soạn nhạc, mọi khung vẽ bằng HTML và canvas. Lớp giấy xé cho phim chất thủ công.",
+    "en": "GLM handled the pictures and the composition, with every frame drawn in HTML and canvas. Torn layers give it a handmade feel."
+   },
+   "prompt": {
+    "vi": "Làm phim nhạc 40 giây, khung ngang 16:9, bằng HTML và canvas, chất liệu giấy xé. Bài hát do bạn viết: bốn câu về [con đường về nhà]. Mỗi câu một cảnh, lớp giấy trượt vào từ hai bên và để lộ mép trắng. Từ quan trọng trong lời hát xuất hiện như mẩu báo cắt. Màu lạnh ở đầu, ấm ở cuối. Nhạc tự tổng hợp. Lời phải khớp giọng, sai lệch dưới ba khung hình. Xuất MP4.",
+    "en": "Make a 40-second 16:9 music video in HTML and canvas with a torn paper look. Write the song: four lines about [the road home]. One scene per line, with paper layers sliding in from both sides and showing white edges. Key words appear like newspaper cuttings. Cool colors first, warm at the end. Synthesize the music. Lyrics must match the voice within three frames. Export MP4."
+   }
+  },
+  {
+   "id": "2123745410405831123",
+   "by": "hqmank",
+   "name": "Kai",
+   "date": "2026-11-20",
+   "model": "Gemini 4 Neon",
+   "kind": "launch",
+   "at": "post",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2123745337097801728/img/f_hQycMwJ069bMUI.jpg",
+   "title": {
+    "vi": "Ba bước giới thiệu dự án mở",
+    "en": "An open-source project in three steps"
+   },
+   "why": {
+    "vi": "Prompt nêu đủ độ dài, tên và câu giới thiệu. Phim chỉ cần ba thẻ nối nhau là hiểu công cụ làm gì.",
+    "en": "The prompt gives the length, the name and the tagline. Three linked cards are enough to show what the tool does."
+   },
+   "prompt": {
+    "vi": "Làm video 20 giây, khung ngang 16:9, đặt ở đầu trang GitHub của [dự án]. Nền giấy sáng, một màu nhấn [cam]. Kể bằng ba thẻ nối tiếp: đầu vào [A], việc công cụ làm [B], kết quả [C]; một chấm sáng chạy theo đường nối và làm từng thẻ bật lên. Cuối phim gõ lệnh cài đặt thật [lệnh]. Đọc được khi tắt tiếng và khi thu nhỏ còn 600 px. Xuất MP4 cùng GIF dưới 5 MB.",
+    "en": "Make a 20-second 16:9 video for the top of [project]'s GitHub page. Light paper background, one [orange] accent. Tell it with three linked cards: input [A], what the tool does [B], result [C]; a glowing dot travels the line and pops each card. End by typing the real install command [command]. It must read with sound off and at 600 px wide. Export MP4 and a GIF under 5 MB."
+   }
+  },
+  {
+   "id": "2128503738650288316",
+   "by": "noclipepe",
+   "name": "noclipepe",
+   "date": "2026-12-03",
+   "model": "MiniMax M4",
+   "kind": "film",
+   "at": "none",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2128503478808887296/img/MfaUJY65wyCBFU5F.jpg",
+   "title": {
+    "vi": "Xưởng quà bốn tầng",
+    "en": "A four-floor gift workshop"
+   },
+   "why": {
+    "vi": "Mỗi trạm làm đúng một việc và món quà đi hết bốn tầng rồi quay lại. Vòng lặp 24 giây xem mãi không chán.",
+    "en": "Every station does one job, and gifts travel all four floors and come back. A 24-second loop you can watch for ages."
+   },
+   "prompt": {
+    "vi": "Vẽ bằng code cảnh cắt ngang [tiệm phở] ba tầng, khung dọc 4:5, lặp liền 24 giây. Sáu nhân vật, mỗi người một việc: thái, trụng, chan, bưng, rửa, thu tiền. Một bát phở đi qua mọi trạm và cảnh lặp lại đúng lúc bát mới xuất hiện. Không để đồ vật biến mất đột ngột. Ánh đèn ấm, hơi nước nhẹ. Tiếng bếp theo nhịp. Theo dõi riêng đường đi của bát ở từng giây rồi xuất MP4.",
+    "en": "Draw in code a cutaway of a three-floor [noodle shop], 4:5 portrait, seamless 24-second loop. Six characters with one job each: slice, blanch, pour, serve, wash, take payment. One bowl passes every station, and the loop restarts as a new bowl appears. Nothing may vanish suddenly. Warm lamps, light steam. Kitchen sounds on the beat. Trace the bowl's path second by second, then export MP4."
+   },
+   "tall": true
+  },
+  {
+   "id": "2121745863827697687",
+   "by": "SidraMiconi",
+   "name": "Sidra Miconi",
+   "date": "2026-11-14",
+   "model": "Gemini 4 Hydrogen",
+   "kind": "explain",
+   "at": "none",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2121745257624961024/img/bvaLM2ww-ippFWba.jpg",
+   "title": {
+    "vi": "Động cơ tí hon trong tế bào",
+    "en": "The tiny motor inside a cell"
+   },
+   "why": {
+    "vi": "Người xem tự quay chiếc vòng và thấy ngay số ATP tạo ra. Tác giả ghi rõ phần nào đã được đơn giản hóa.",
+    "en": "Viewers turn the ring themselves and watch the ATP count rise. The author states which part is simplified."
+   },
+   "prompt": {
+    "vi": "Dựng trang 3D giải thích [cách tim bơm máu] cho học sinh lớp 8. Mô hình xoay được, có ba nút: lắp ráp, tách rời, cắt ngang. Người học kéo một thanh để điều khiển nhịp và thấy số liệu đổi theo. Mỗi bộ phận có nhãn, bấm vào hiện một câu giải thích. Có lượt hướng dẫn năm bước. Ghi rõ chi tiết nào đã đơn giản hóa và nguồn dữ liệu. Thử trên điện thoại, nhãn không được chồng nhau.",
+    "en": "Build a 3D page explaining [how the heart pumps blood] to 13-year-olds. The model can be turned and has three buttons: assembled, exploded, cutaway. Learners drag a control to drive the beat and watch the numbers respond. Label each part; tapping shows one sentence. Add a five-step tour. State what is simplified and where the data comes from. Test on a phone; labels must not overlap."
+   }
+  },
+  {
+   "id": "2114000799156277357",
+   "by": "Adidotdev",
+   "name": "Adit_Yah ☄️",
+   "date": "2026-10-24",
+   "model": "Kimi K3.1",
+   "kind": "style",
+   "at": "none",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2113999810135273472/img/rx_YMWUW7jMWZasS.jpg",
+   "title": {
+    "vi": "Mâm đĩa than vẽ tách lớp",
+    "en": "An exploded turntable drawing"
+   },
+   "why": {
+    "vi": "Chỉ hình học, bốn mức sáng tối và thứ tự chồng lớp, vậy mà ra bản vẽ kỹ thuật đẹp như áp phích.",
+    "en": "Only geometry, four tones of shading and stacking order, yet it looks like a poster-quality technical drawing."
+   },
+   "prompt": {
+    "vi": "Vẽ [máy pha cà phê] bằng SVG theo góc nghiêng đều, bốn mức sáng tối cho mỗi màu, không ảnh ngoài. Làm hoạt hình 10 giây: vật đứng yên, các lớp tách dọc theo trục, đường nét đứt nối chỗ lắp, rồi khép lại. Mỗi bộ phận có số nhỏ và bảng chú thích. Nền giấy kem, viền mảnh như bản vẽ. Kiểm không lớp nào đè sai thứ tự khi đang di chuyển. Xuất SVG động và MP4.",
+    "en": "Draw a [coffee machine] in SVG at an even tilted angle, four tones per color, no outside images. Animate 10 seconds: it rests, layers separate along one axis, dashed lines show where they join, then it closes. Small numbers and a legend for the parts. Cream paper and a thin drawing border. Make sure no layer passes over another in the wrong order. Export animated SVG and MP4."
+   },
+   "tall": true
+  },
+  {
+   "id": "2121475034296520920",
+   "by": "badboy999654",
+   "name": "Anime fan",
+   "date": "2026-11-14",
+   "model": "Qwen 4 Max Preview",
+   "kind": "web",
+   "at": "post",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2121474719627284480/img/-xVax02hEotN7EPU.jpg",
+   "title": {
+    "vi": "Phong cảnh vẽ bằng JavaScript",
+    "en": "A landscape painted in JavaScript"
+   },
+   "why": {
+    "vi": "Từ một câu prompt ngắn, model tự thêm bảng chỉnh giờ, mùa và gió, nên người xem có thứ để chơi.",
+    "en": "From one short sentence the model added controls for time, season and wind, which gives viewers something to play with."
+   },
+   "prompt": {
+    "vi": "Vẽ phong cảnh [cánh đồng muối] bằng JavaScript thuần trên canvas, phong cách tranh in nhiều lớp. Có bốn mùa, đổi mùa thì màu trời, cây và người thay dần trong ba giây. Thanh chỉnh giờ làm mặt trời và bóng đi theo. Bấm vào mặt nước tạo gợn. Bảng điều khiển gọn, ẩn được. Nhớ lựa chọn lần trước. Chạy mượt trên máy tính cũ. Kèm nút lưu ảnh khổ lớn để in.",
+    "en": "Paint a [salt field] landscape in plain JavaScript on canvas, like a layered print. Four seasons; changing them shifts sky, trees and people over three seconds. A time slider moves the sun and shadows. Tapping the water makes ripples. A compact panel that can be hidden. Remember the last settings. Run smoothly on an old computer. Include a button that saves a large image for printing."
+   }
+  },
+  {
+   "id": "2124849481351069716",
+   "by": "_ryu15_",
+   "name": "Ryu",
+   "date": "2026-11-23",
+   "model": "Gemini 4 Neon",
+   "kind": "style",
+   "at": "none",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2124849470248783872/img/zPG-IRA8CKF1-BQK.jpg",
+   "title": {
+    "vi": "Tranh pixel xếp lớp thành khối",
+    "en": "Pixel art stacked into 3D"
+   },
+   "why": {
+    "vi": "Xếp nhiều lát tranh pixel chồng lên nhau sẽ ra khối 3D giả, vẫn giữ được nét pixel mà xoay được.",
+    "en": "Stacking slices of pixel art fakes a 3D object that still looks like pixels and can turn around."
+   },
+   "prompt": {
+    "vi": "Tạo một [con thuyền giấy] kiểu pixel xoay được bằng cách xếp 24 lát ảnh pixel chồng lên nhau, không dùng mô hình 3D. Mỗi lát 48 × 48 điểm, tối đa 12 màu. Cho nó xoay một vòng 6 giây, bồng bềnh theo sóng, bóng đổ bên dưới. Phóng to không làm mờ điểm ảnh. Kèm thanh kéo để xem từng lát. Xuất MP4 lặp liền và một tấm ảnh chứa đủ các lát để tôi sửa tay.",
+    "en": "Create a rotatable pixel [paper boat] by stacking 24 pixel slices, without a 3D model. Each slice is 48 by 48 pixels with at most 12 colors. Turn it once in 6 seconds, bobbing on waves, with a shadow below. Scaling must not blur the pixels. Add a slider to inspect each slice. Export a seamless MP4 loop and one sheet with all slices so I can edit them by hand."
+   }
+  },
+  {
+   "id": "2128532212022682015",
+   "by": "saber_kurama",
+   "name": "星砚AI手记",
+   "date": "2026-12-03",
+   "model": "MiniMax M4",
+   "kind": "film",
+   "at": "none",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2128405862528290816/img/hUsFYRJpocZap4Nw.jpg",
+   "title": {
+    "vi": "Chú robot nhỏ và các ô phím",
+    "en": "A little robot and its tiles"
+   },
+   "why": {
+    "vi": "Vài cử động nhỏ như nghiêng đầu, nhún chân làm nhân vật có tính cách. Máy quay đi mượt vì chỉ theo một nhân vật.",
+    "en": "Tiny moves such as a head tilt or a hop give it a personality. The camera is smooth because it follows one character."
+   },
+   "prompt": {
+    "vi": "Làm phim 3D 25 giây, khung ngang 16:9, về [giọt nước nhỏ] tò mò đi qua một dãy ô, mỗi ô là một [ứng dụng]. Bốn cảm xúc: ngại, thử, thích, tự hào, thể hiện bằng dáng chứ không bằng lời. Trước mỗi cú nhảy có nhịp nhún, sau khi đáp thì rung nhẹ. Máy đi cùng hướng nhân vật, chỉ một lần đổi hướng. Nền trắng xanh. Tiếng động mềm. Xuất MP4 và soi khung ở mỗi cú đáp.",
+    "en": "Make a 25-second 16:9 3D film about a curious [water drop] crossing a row of tiles, each one an [app]. Four feelings: shy, trying, delighted, proud, shown through posture rather than words. Crouch before each jump and wobble after landing. The camera travels with the character and changes direction only once. White and pale blue. Soft sounds. Export MP4 and inspect the frame of every landing."
+   }
+  },
+  {
+   "id": "2121846407950639541",
+   "by": "vamsibatchuk",
+   "name": "Vamsi Batchu",
+   "date": "2026-11-15",
+   "model": "Gemini 4 Hydrogen",
+   "kind": "film",
+   "at": "none",
+   "img": "https://pbs.twimg.com/tweet_video_thumb/HXJP03gWYAA1w_C.jpg",
+   "title": {
+    "vi": "Cô bé đội mũ có chim puffin",
+    "en": "A girl and her puffin hat"
+   },
+   "why": {
+    "vi": "Bắt đầu từ một hình vẽ tĩnh đã ưng rồi mới cho cử động, nên nhân vật không bị biến dạng giữa chừng.",
+    "en": "It starts from a finished still and only then adds movement, so the character never drifts out of shape."
+   },
+   "prompt": {
+    "vi": "Vẽ bằng code một chân dung minh họa: [cậu bé đội mũ có con cáo ngủ]. Cho tôi duyệt hình tĩnh trước. Sau đó làm cảnh 5 giây, 10 khung hình mỗi giây như phim vẽ tay: mắt chớp, con cáo ngáp, tóc bay nhẹ. Giữ nguyên mọi đường nét của hình đã duyệt, chỉ dời điểm. Nền trắng, bốn màu đậm. Tất cả trong một tệp HTML, không ảnh ngoài. Xuất MP4 và dải khung để tôi kiểm từng hình.",
+    "en": "Draw an illustrated portrait in code: [a boy whose hat holds a sleeping fox]. Let me approve the still first. Then make a 5-second scene at 10 frames per second like hand-drawn film: a blink, the fox yawns, hair lifts. Keep every line of the approved drawing and only move its points. White background, four strong colors. One HTML file, no outside images. Export MP4 and a frame strip for review."
+   }
+  },
+  {
+   "id": "2124884426072916153",
+   "by": "ivanfioravanti",
+   "name": "Ivan Fioravanti",
+   "date": "2026-11-23",
+   "model": "GLM-5.4",
+   "kind": "film",
+   "at": "none",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2124875788969193472/img/wFO5WaJeyBi1Er7j.jpg",
+   "title": {
+    "vi": "Sách nổi đi qua Nhật Bản",
+    "en": "A pop-up book through Japan"
+   },
+   "why": {
+    "vi": "Mỗi trang lật là một nơi mới. Khuôn sách nổi giúp nối nhiều địa điểm mà không cần chuyển cảnh cầu kỳ.",
+    "en": "Each turned page is a new place. A pop-up book links many locations without any fancy transition."
+   },
+   "prompt": {
+    "vi": "Dựng phim 45 giây, khung ngang 16:9: một cuốn sách nổi đưa người xem qua [năm món ăn đường phố Việt Nam]. Mỗi trang mở ra một mô hình giấy ba lớp, có một chi tiết cử động như hơi bốc hay bánh xe lăn. Trang gập xong mới mở trang sau. Đèn bàn ấm chiếu từ một phía. Tên món viết tay ở góc. Kiểm giấy không xuyên qua nhau khi gập. Nhạc nhẹ tự tạo. Xuất MP4.",
+    "en": "Build a 45-second 16:9 film: a pop-up book takes viewers through [five street foods]. Each page raises a three-layer paper model with one moving detail such as steam or a rolling wheel. A page folds fully before the next opens. Warm desk light from one side. Handwritten names in the corner. Check that paper never passes through paper while folding. Soft original music. Export MP4."
+   }
+  },
+  {
+   "id": "2111623798428446964",
+   "by": "loktar00",
+   "name": "Loktar 🇺🇸",
+   "date": "2026-10-18",
+   "model": "DeepSeek Flash 1017",
+   "kind": "style",
+   "at": "none",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2111573294314864642/img/HFfE5pRwp2k1zup3.jpg",
+   "title": {
+    "vi": "Máy pha cà phê cắt đôi",
+    "en": "An espresso machine in cross-section"
+   },
+   "why": {
+    "vi": "Tranh pixel cắt ngang cho thấy nước đi qua từng khoang. Bảng đồng hồ nhỏ vừa đẹp vừa giải thích.",
+    "en": "A pixel cutaway shows water moving through each chamber. The little gauges are both decoration and explanation."
+   },
+   "prompt": {
+    "vi": "Vẽ tranh pixel động cắt ngang [cái tủ lạnh], khung ngang 16:9, lặp 12 giây. Độ phân giải gốc 320 × 180, phóng to không làm mờ, tối đa 24 màu. Cho thấy một chu trình đầy đủ: [khí lạnh] đi qua từng khoang, đồng hồ nhảy số, đèn báo bật tắt. Mỗi khoang có nhãn ngắn bằng chữ pixel. Nền gạch tối. Kiểm chu trình với sơ đồ thật. Xuất MP4 ở đúng bội số của kích thước gốc.",
+    "en": "Draw an animated pixel cross-section of a [refrigerator], 16:9, 12-second loop. Native size 320 by 180, scaled without blur, 24 colors at most. Show one full cycle: [cold gas] passing each chamber, gauges ticking, lamps switching. Short pixel labels per chamber. Dark tiled background. Check the cycle against a real diagram. Export MP4 at an exact multiple of the native size."
+   }
+  },
+  {
+   "id": "2123831991061840145",
+   "by": "chetaslua",
+   "name": "Chetaslua",
+   "date": "2026-11-20",
+   "model": "Gemini 4 Neon",
+   "kind": "style",
+   "at": "none",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2123830970818412544/img/NGzQZ94Ls3mSKnKZ.jpg",
+   "title": {
+    "vi": "Bồ nông đạp xe bằng ký tự",
+    "en": "A pelican on a bike, in characters"
+   },
+   "why": {
+    "vi": "Tác giả mách một mẹo: cho một trợ lý khác chấm điểm hình mà không biết ai làm, chưa đạt điểm thì sửa tiếp.",
+    "en": "The author shares a trick: a second assistant scores the picture blind, and work continues until the score is high enough."
+   },
+   "prompt": {
+    "vi": "Vẽ [con ốc sên cưỡi ván trượt] chỉ bằng ký tự, hoạt hình lặp 8 giây trên nền đen. Dùng ký tự dày cho vùng sáng, thưa cho vùng tối, ba màu. Bánh xe quay đúng tốc độ mặt đường. Sau mỗi bản, tự chấm ở vai người xem khó tính theo ba mục: nhận ra con vật, chuyển động hợp lý, bố cục; mục nào dưới 8 trên 10 thì sửa, tối đa năm vòng. Xuất MP4 và bảng điểm.",
+    "en": "Draw [a snail riding a skateboard] using only characters, as an 8-second loop on black. Dense characters for light, sparse for dark, three colors. Wheels must match the ground speed. After each version, score it as a picky viewer on three things: recognizable animal, believable motion, composition; fix anything under 8 out of 10, five rounds at most. Export MP4 and the score table."
+   }
+  },
+  {
+   "id": "2116429103645806643",
+   "by": "direkturcrypto",
+   "name": "direktur.crypto",
+   "date": "2026-10-31",
+   "model": "Kimi K3.1 Pro",
+   "kind": "film",
+   "at": "none",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2116427706342809600/img/vHEqQYT-layRZrWZ.jpg",
+   "title": {
+    "vi": "Chuyện học trò ngày ra trường",
+    "en": "A graduation day story"
+   },
+   "why": {
+    "vi": "Nhân vật đơn giản, bối cảnh quen thuộc. Tác giả đang làm thành loạt tập ngắn nên giữ nguyên bộ nhân vật.",
+    "en": "Simple figures in a familiar place. The author is turning it into short episodes, so the cast stays the same."
+   },
+   "prompt": {
+    "vi": "Dùng Remotion làm tập phim 2D dài 60 giây, khung ngang 16:9, về [ngày đầu đi làm]. Trước hết tạo bộ nhân vật dùng lại được: ba người, mỗi người năm nét mặt và bốn dáng. Kịch bản bốn cảnh, có một tình huống buồn cười ở giữa. Nhân vật có nhịp chuẩn bị trước khi đi và dừng mềm. Bối cảnh ghép từ các phần rời để tập sau dùng tiếp. Giọng đọc [tệp của tôi]. Xuất MP4 và thư mục nhân vật.",
+    "en": "Use Remotion for a 60-second 16:9 2D episode about [a first day at work]. First build a reusable cast: three people, five expressions and four poses each. A four-scene script with one funny moment in the middle. Characters anticipate before moving and settle softly. Build sets from separate parts for the next episode. Narration from [my file]. Export MP4 and the character folder."
+   }
+  },
+  {
+   "id": "2120386245658624446",
+   "by": "leo114119",
+   "name": "LeoChenX",
+   "date": "2026-11-11",
+   "model": "Qwen 4 Max Preview",
+   "kind": "style",
+   "at": "none",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2120386059876044800/img/NrVyvwOV5e8ixQA5.jpg",
+   "title": {
+    "vi": "Chim công thủy tinh xòe đuôi",
+    "en": "A glass peacock opens its tail"
+   },
+   "why": {
+    "vi": "Đuôi xòe ra từng lông, lông sau trễ hơn lông trước. Đối xứng và trễ nhịp là đủ tạo vẻ lộng lẫy.",
+    "en": "The tail opens feather by feather, each one later than the last. Symmetry and delay are enough to feel lavish."
+   },
+   "prompt": {
+    "vi": "Vẽ bằng SVG [chiếc quạt giấy cơ khí] mở ra trong 8 giây, khung ngang 16:9. Thân bằng đồng, nan bằng kính màu [ngọc]. Các nan bật từ giữa ra hai bên, mỗi nan trễ 40 mili giây, mở quá một chút rồi lùi về. Khi mở hết, ánh sáng chạy dọc các nan. Có trục và chốt trông như lắp được thật. Nền tối, bóng dưới chân. Kiểm hai bên đối xứng. Xuất SVG và MP4 lặp mở rồi khép.",
+    "en": "Draw a [mechanical paper fan] in SVG opening over 8 seconds, 16:9. Bronze body, [jade] glass ribs. Ribs spring outward from the center, each 40 milliseconds later, overshooting slightly before settling. Once open, light runs along them. The axle and pin should look buildable. Dark background, shadow at the base. Check both sides mirror. Export SVG and an MP4 loop that opens and closes."
+   }
+  },
+  {
+   "id": "2126986788841701500",
+   "by": "KanaWorks_AI",
+   "name": "KANA｜東京AI映像",
+   "date": "2026-11-29",
+   "model": "Gemini 4 Carbon",
+   "kind": "style",
+   "at": "none",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2126986588785950720/img/sh51uyQ8Hg9Ru62f.jpg",
+   "title": {
+    "vi": "Rêu mọc từ 32 lớp mỏng",
+    "en": "Moss grown from 32 thin layers"
+   },
+   "why": {
+    "vi": "Không vẽ chiếc lá nào: chỉ đẩy bề mặt đá ra ngoài 32 lần. Mẹo này làm được cả lông, cỏ và thảm.",
+    "en": "Not a single leaf was modeled: the rock's surface is pushed outward 32 times. The trick also works for fur, grass and carpet."
+   },
+   "prompt": {
+    "vi": "Trong Three.js, phủ [lớp nhung] lên một [chiếc ghế] bằng cách nhân bề mặt ra 32 lớp mỏng, mỗi lớp nhô ra một chút và thưa dần. Thêm thanh chỉnh độ dài, độ dày, hướng chải. Rê chuột thì sợi rạp xuống theo vệt tay rồi dựng lại. Ánh sáng xiên để thấy rìa mềm. Cho xem cảnh gần và cảnh xa. Đo tốc độ, nếu dưới 60 khung hình mỗi giây thì giảm số lớp ở xa.",
+    "en": "In Three.js, cover a [chair] with [velvet] by duplicating the surface into 32 thin layers, each a little further out and sparser. Add controls for length, density and brushing direction. Moving the pointer flattens the fibers, then they rise again. Use raking light to show the soft edge. Show a close and a far view. Measure speed and use fewer layers at a distance if it falls below 60 fps."
+   }
+  },
+  {
+   "id": "2128815286463639607",
+   "by": "superalesha",
+   "name": "Alexey Fateev",
+   "date": "2026-12-04",
+   "model": "MiniMax M4",
+   "kind": "film",
+   "at": "none",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2128814167238868992/img/Zk4TcVc8efejhUpH.jpg",
+   "title": {
+    "vi": "Đàn sáo bay lúc hoàng hôn",
+    "en": "Starlings over a lake at dusk"
+   },
+   "why": {
+    "vi": "Hàng nghìn con chim chỉ theo ba quy tắc đơn giản mà thành hình uyển chuyển. Mặt hồ nhân đôi vẻ đẹp.",
+    "en": "Thousands of birds follow three simple rules and form flowing shapes. The lake doubles the beauty."
+   },
+   "prompt": {
+    "vi": "Dựng cảnh WebGL lặp 30 giây: [đàn cá bạc] dưới biển tạo thành khối uốn lượn. Mỗi con theo ba quy tắc: gần đàn, cùng hướng, không chạm nhau. Thỉnh thoảng một [bóng lớn] lướt qua làm đàn tách rồi nhập lại. Ánh nắng xuyên nước đổi theo thời gian. Phong cách tô phẳng, màu xanh và hồng. Cho chỉnh số cá và nhìn từ dưới lên. Giữ 60 khung hình mỗi giây với ít nhất 5.000 con.",
+    "en": "Build a 30-second looping WebGL scene: a [school of silver fish] forms flowing shapes. Each follows three rules: stay close, match direction, never touch. Now and then a [large shadow] glides past and the school splits and rejoins. Sunlight through water changes over time. Flat shading in blue and pink. Let me set the number of fish and look up from below. Hold 60 fps with at least 5,000 fish."
+   }
+  },
+  {
+   "id": "2126701842809995634",
+   "by": "thebuggeddev",
+   "name": "The Bugged Dev",
+   "date": "2026-11-28",
+   "model": "Gemini 4 Neon",
+   "kind": "web",
+   "at": "none",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2126700456856748032/img/WuAsQJzXSN6SOUT5.jpg",
+   "title": {
+    "vi": "Bầy thú màu nước nảy tưng",
+    "en": "Bouncy watercolor creatures"
+   },
+   "why": {
+    "vi": "Mỗi con thú phản ứng như có lò xo khi chạm vào. Nhiều con nhỏ, một quy tắc chung, trang vẫn gọn.",
+    "en": "Each creature reacts to touch as if on a spring. Many small characters, one shared rule, and the page stays tidy."
+   },
+   "prompt": {
+    "vi": "Làm trang web có lưới 20 [món bánh] vẽ kiểu màu nước, có mắt và tính cách riêng. Rê chuột tới đâu, món gần đó nghiêng nhìn theo; bấm thì nó nhún như lò xo và kêu một tiếng ngắn. Hai món cạnh nhau va nhẹ vào nhau. Có nút đổi cả bộ sang tranh pixel. JavaScript thuần, một tệp. Dùng được bằng ngón tay, tôn trọng cài đặt giảm chuyển động. Quay 10 giây để tôi xem.",
+    "en": "Make a page with a grid of 20 watercolor [pastries], each with eyes and its own temper. Nearby ones lean toward the pointer; a tap makes one bounce like a spring with a short sound. Neighbors bump gently. Add a button that turns the whole set into pixel art. Plain JavaScript, one file. Works with touch and respects reduced motion. Record 10 seconds for review."
+   }
+  },
+  {
+   "id": "2119139816608616756",
+   "by": "Chris_Wozniczek",
+   "name": "Chris W",
+   "date": "2026-11-07",
+   "model": "Kimi K3.1 Pro",
+   "kind": "film",
+   "at": "none",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2119134172820234240/img/ky08Vxa2yFC_D2KR.jpg",
+   "title": {
+    "vi": "Đài phun nước lặp mãi",
+    "en": "A fountain that loops forever"
+   },
+   "why": {
+    "vi": "Vòng lặp 32 giây trong một tệp HTML. Nước là lựa chọn khéo vì mắt khó nhận ra chỗ nối.",
+    "en": "A 32-second loop in one HTML file. Water is a clever choice because the eye rarely notices the join."
+   },
+   "prompt": {
+    "vi": "Làm cảnh 3D lặp liền 20 giây trong một tệp HTML: [chiếc chuông gió] treo giữa sân có cột đá. Mọi chuyển động có chu kỳ chia hết cho 20 giây để khung cuối trùng khung đầu. Máy xoay đúng một vòng, tốc độ đều. Vật liệu đá, đồng, vải khác nhau rõ. Nắng di chuyển rồi quay lại. Không chữ. So khung 0 với khung cuối bằng số và ghi độ lệch. Xuất MP4 để dùng làm nền.",
+    "en": "Make a seamless 20-second 3D loop in one HTML file: a [wind chime] hanging in a courtyard with stone columns. Every movement has a period that divides 20 seconds, so the last frame equals the first. The camera makes exactly one steady orbit. Stone, bronze and cloth must look distinct. Sunlight travels and returns. No text. Compare the first and last frames numerically and report the difference. Export MP4 for use as a background."
+   }
+  },
+  {
+   "id": "2123668533968297999",
+   "by": "Diana_Osire",
+   "name": "Diana Osire",
+   "date": "2026-11-20",
+   "model": "Qwen 4 Max",
+   "kind": "launch",
+   "at": "none",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2123668506374029312/img/lEU3OgtanhJQagJc.jpg",
+   "title": {
+    "vi": "Quảng cáo nước hoa bằng code",
+    "en": "A perfume ad with no camera"
+   },
+   "why": {
+    "vi": "Tác giả tự nghĩ ra thương hiệu nên không vướng bản quyền. Prompt tả đủ chai, chất lỏng, hạt vàng, ánh sáng và chữ.",
+    "en": "The author invented the brand, so no rights issue. The brief names the bottle, liquid, gold dust, light and timed text."
+   },
+   "prompt": {
+    "vi": "Làm quảng cáo 12 giây, khung ngang 16:9, bằng HTML và CSS cho [lọ mật ong] mang thương hiệu tôi tự đặt: [tên]. Thủy tinh dày, chất lỏng vàng dao động nhẹ, bụi phấn hoa bay trong luồng sáng. Nhịp: bóng tối, ánh sáng quét qua cạnh lọ, nhãn hiện rõ, một câu [thông điệp]. Chữ có chân, giãn rộng. Không nhắc công dụng sức khỏe. Khung cuối dùng được làm ảnh tĩnh. Xuất MP4 và ảnh PNG.",
+    "en": "Make a 12-second 16:9 ad in HTML and CSS for a [honey jar] under a brand I invented: [name]. Thick glass, golden liquid swaying gently, pollen drifting in a beam. Beats: darkness, light sweeping the jar's edge, the label becoming clear, one line [message]. Widely spaced serif type. No health claims. The last frame should work as a still. Export MP4 and PNG."
+   }
+  },
+  {
+   "id": "2125168998698381586",
+   "by": "aijoey",
+   "name": "Joey",
+   "date": "2026-11-24",
+   "model": "GLM-5.4",
+   "kind": "web",
+   "at": "none",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2125168974375612416/img/5kys6CGCS1j4rp8p.jpg",
+   "title": {
+    "vi": "San hô lạ mọc từ phép toán",
+    "en": "Alien coral grown from math"
+   },
+   "why": {
+    "vi": "Không có mô hình nào: hai chất ảo phản ứng với nhau rồi tự thành hình. Mỗi lần chạy ra một khối khác.",
+    "en": "There is no model: two virtual chemicals react and the shape grows by itself, different every time."
+   },
+   "prompt": {
+    "vi": "Làm trang WebGPU mô phỏng [nấm mốc trên bánh mì] lớn lên theo thời gian, bằng quy tắc hai chất phản ứng và lan ra. Người xem chấm một điểm để gieo mầm, kéo thanh nuôi dưỡng và ăn mòn. Hiển thị như vật thật: bề mặt sần, ánh sáng xuyên rìa. Có ba mẫu lưu sẵn và nút chụp ảnh. Nếu máy không có WebGPU thì báo rõ và cho xem video. Ghi công thức bằng lời dễ hiểu.",
+    "en": "Make a WebGPU page that grows [mold on bread] over time with two substances that react and spread. Viewers tap to plant a seed and adjust feed and decay. Render it like a real object: rough surface, light through the edges. Three presets and a snapshot button. If WebGPU is missing, say so clearly and show a video. Explain the formula in plain words."
+   }
+  },
+  {
+   "id": "2129070614455501184",
+   "by": "alexanderchen",
+   "name": "Alexander Chen",
+   "date": "2026-12-05",
+   "model": "Gemini 4 Neon",
+   "kind": "web",
+   "at": "none",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2129069528487243776/img/w-iGb9MB5nUAnfQV.jpg",
+   "title": {
+    "vi": "Bản đồ cổ nổi thành núi giấy",
+    "en": "Old maps folded into paper mountains"
+   },
+   "why": {
+    "vi": "Bản đồ phẳng gồ lên đúng độ cao thật. Tác giả công bố cả mã nguồn và một skill để bạn làm với nơi mình sống.",
+    "en": "Flat maps rise to real elevation. The author also shares the code and a skill, so you can try your own region."
+   },
+   "prompt": {
+    "vi": "Làm trang web 3D: tấm bản đồ cũ của [tỉnh hoặc thành phố] nằm trên bàn, khi cuộn thì núi gồ lên như giấy gấp theo dữ liệu độ cao mở. Mép giấy sờn, nếp gấp thấy rõ, tiếng giấy sột soạt. Có thanh kéo so bản đồ năm [A] với năm [B]. Bấm vào ba địa danh hiện một câu chuyện ngắn. Chỉ dùng bản đồ hết bản quyền và ghi nguồn. Thử trên điện thoại.",
+    "en": "Create a 3D web page: an old map of [province or city] lies on a table, and scrolling lifts the mountains like folded paper using open elevation data. Worn edges, visible creases, rustling sounds. A slider compares the map of [year A] with [year B]. Three places reveal a short story when tapped. Use only out-of-copyright maps and credit them. Test on a phone."
+   }
+  },
+  {
+   "id": "2129072270635053300",
+   "by": "ViC305",
+   "name": "Cruz",
+   "date": "2026-12-05",
+   "model": "MiniMax M4",
+   "kind": "web",
+   "at": "none",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2129042140340908032/img/g6-4D_Uo43UqmSA7.jpg",
+   "title": {
+    "vi": "Cửa sổ mưa lau được bằng tay",
+    "en": "A rainy window you can wipe"
+   },
+   "why": {
+    "vi": "Lau thì hết sương, thở vào thì mờ lại. Trang chỉ một tệp 55 KB mà gợi đúng cảm giác quen thuộc.",
+    "en": "Wipe it and the fog clears; breathe and it returns. One 55 KB file brings back a familiar feeling."
+   },
+   "prompt": {
+    "vi": "Làm trang web toàn màn hình: [tấm gương phòng tắm] phủ hơi nước, vẽ được bằng ngón tay. Nét vẽ nhỏ giọt chảy xuống, vài giây sau mờ lại. Phía sau là ánh đèn ấm bị nhòe. Giữ lâu một chỗ thì sương dày thêm. Tiếng nước nhỏ giọt tự tạo, mặc định tắt. Một tệp HTML dưới 80 KB, không ảnh ngoài. Dùng được bằng chuột, cảm ứng. Thử trên điện thoại cũ và ghi tốc độ.",
+    "en": "Make a full-screen web page: a steamy [bathroom mirror] you can draw on with a finger. Strokes drip downward and fog over again after a few seconds. Warm blurred lights behind. Holding one spot thickens the steam. Generated dripping sounds, off by default. One HTML file under 80 KB, no outside images. Works with mouse and touch. Test on an old phone and report the speed."
+   }
+  },
+  {
+   "id": "2131298731412914196",
+   "by": "Untethered_X",
+   "name": "不系舟",
+   "date": "2026-12-11",
+   "model": "Gemini 4 Neon",
+   "kind": "film",
+   "at": "none",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2131297728055615488/img/xaOGD0qfj79OjD61.jpg",
+   "title": {
+    "vi": "Mặt bằng nhà hóa tranh mực",
+    "en": "A floor plan becomes an ink painting"
+   },
+   "why": {
+    "vi": "Từ một bản vẽ đen trắng bình thường, máy quay đi vào căn nhà như bước vào tranh. Hợp cho kiến trúc sư và nhà môi giới.",
+    "en": "From an ordinary black and white plan, the camera walks into the home as if into a painting. Good for architects and agents."
+   },
+   "prompt": {
+    "vi": "Từ mặt bằng [tệp ảnh], làm phim 20 giây, khung ngang 16:9, phong cách [khắc gỗ]. Mở bằng bản vẽ phẳng trên giấy; nét tường dựng lên thành khối, máy hạ xuống và đi qua cửa chính, phòng khách, dừng ở cửa sổ có nắng. Giữ đúng tỉ lệ và vị trí cửa, không tự thêm phòng. Đồ đạc chỉ gợi bằng vài nét. Nhạc nhẹ. Đối chiếu số phòng với bản vẽ trước khi xuất MP4.",
+    "en": "From the plan [image file], make a 20-second 16:9 film in a [woodcut] style. Open on the flat drawing; walls rise into volume, the camera drops and moves through the front door and living room, stopping at a sunlit window. Keep proportions and door positions and add no rooms. Suggest furniture with a few strokes. Soft music. Compare the room count with the plan before exporting MP4."
+   }
+  },
+  {
+   "id": "2113490614402924843",
+   "by": "NFT_Chen",
+   "name": "SuSu_酥酥👅",
+   "date": "2026-10-23",
+   "model": "Kimi K3.1",
+   "kind": "style",
+   "at": "none",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2113490171635302400/img/bRKRS1k1yrNXZhb4.jpg",
+   "title": {
+    "vi": "Bồ nông và xe đạp chồng nhau",
+    "en": "Pelicans and bikes in a stack"
+   },
+   "why": {
+    "vi": "Bài thử quen thuộc bị lật ngược: xe đạp cưỡi bồ nông. Đảo vai là cách nhanh nhất để có hình lạ mắt.",
+    "en": "The usual test turned upside down: the bicycle rides the pelican. Swapping roles is the quickest way to a fresh picture."
+   },
+   "prompt": {
+    "vi": "Vẽ áp phích động kiểu phẳng, khung dọc 4:5, lặp 8 giây: một chồng vô lý gồm [cái ấm], [con mèo], [chiếc xe máy], [con cá], cái sau đứng trên cái trước. Cả chồng lắc lư chậm, mỗi tầng trễ hơn tầng dưới một chút. Cảnh nền hoàng hôn với hai lớp sóng. Tối đa bảy màu. Mỗi vật có một cử động riêng nhỏ. SVG thuần. Kiểm các điểm tiếp xúc không hở khi lắc. Xuất MP4.",
+    "en": "Draw a flat animated poster, 4:5 portrait, 8-second loop: an absurd stack of [a kettle], [a cat], [a scooter] and [a fish], each standing on the last. The pile sways slowly and every level lags the one below. Sunset background with two layers of waves. Seven colors at most. Give each object one tiny movement of its own. Plain SVG. Check that contact points never open while swaying. Export MP4."
+   }
+  },
+  {
+   "id": "2122469864505798795",
+   "by": "GlitterPixely",
+   "name": "Glitter Gal",
+   "date": "2026-11-16",
+   "model": "Gemini 4 Carbon",
+   "kind": "web",
+   "at": "none",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2122468045566160896/img/lpBKdM_udcLC3hyg.jpg",
+   "title": {
+    "vi": "Đồng cỏ dịu lúc hoàng hôn",
+    "en": "A soft meadow at sunset"
+   },
+   "why": {
+    "vi": "186 nghìn ngọn cỏ nhưng chỉ một làn gió. Gió đi thành từng đợt nên cả đồng cỏ như đang thở.",
+    "en": "186 thousand blades of grass, one wind. It passes in waves, so the whole field seems to breathe."
+   },
+   "prompt": {
+    "vi": "Dựng trang web 3D để thư giãn: [bãi lau ven sông] lúc chiều muộn. Hàng trăm nghìn thân lau vẽ gộp để chạy nhanh, gió đi thành sóng nhìn thấy được. Thỉnh thoảng có đàn chim hoặc chiếc thuyền qua xa. Người xem chỉnh giờ trong ngày và sức gió. Tiếng gió, nước, côn trùng tự tạo bằng code. Không giao diện thừa, nút ẩn sau 3 giây. Tự giảm chi tiết trên máy yếu.",
+    "en": "Build a calming 3D web page: a [riverside reed bed] in late afternoon. Draw hundreds of thousands of stems in one batch for speed, with wind moving through as a visible wave. Now and then a flock or a boat passes far away. Viewers set the time of day and the wind. Generate wind, water and insects in code. No spare interface, controls fade after 3 seconds. Lower the detail on weak machines."
+   }
+  },
+  {
+   "id": "2125982905847701761",
+   "by": "jensenloke",
+   "name": "JΞNSΞN",
+   "date": "2026-11-26",
+   "model": "Qwen 4 Max",
+   "kind": "explain",
+   "at": "none",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2125979675910610944/img/2eBOTI74n2u6GfCn.jpg",
+   "title": {
+    "vi": "Đường ngắn nhất qua các ga",
+    "en": "The shortest route through all stations"
+   },
+   "why": {
+    "vi": "Bài toán khó trở nên gần gũi khi đặt lên bản đồ thành phố mình. Bốn cách giải chạy cạnh nhau, có số để so.",
+    "en": "A hard problem feels close when it sits on your own city's map. Several methods run with numbers you can compare."
+   },
+   "prompt": {
+    "vi": "Làm trang tương tác minh họa bài toán tìm đường ngắn nhất qua [các quán cà phê trong quận của bạn]. Lấy tọa độ mở, vẽ bản đồ tối giản. Bốn cách giải chọn bằng thẻ: đi đại, ghé chỗ gần nhất, gỡ đường cắt nhau, kết quả tốt nhất tìm được. Đường thay đổi theo từng bước, tổng quãng đường giảm dần bên cạnh. Có nút chậm lại và một câu nói cách đó đang làm gì. Kiểm mỗi điểm chỉ ghé một lần.",
+    "en": "Build an interactive page showing the shortest route through [the cafés in your district]. Use open coordinates and draw a minimal map. Four methods as tabs: random, visit the nearest, untangle crossings, best found. The line changes step by step while the total distance drops beside it. Add a slow button and one sentence saying what the method is doing. Check that every point is visited once."
+   }
+  },
+  {
+   "id": "2122337187970879968",
+   "by": "alexanderchen",
+   "name": "Alexander Chen",
+   "date": "2026-11-16",
+   "model": "Gemini 4 Carbon",
+   "kind": "style",
+   "at": "none",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2122336072596107264/img/78isyNCrfszNTiI1.jpg",
+   "title": {
+    "vi": "Xe đạp vẽ nên giai điệu",
+    "en": "Bicycles that draw a melody"
+   },
+   "why": {
+    "vi": "Đường đi của xe chính là nốt nhạc: lên dốc thì âm cao dần. Nhìn là nghe được, không cần giải thích.",
+    "en": "The bikes' path is the music: riding uphill raises the pitch. You can hear it by looking, with no explanation."
+   },
+   "prompt": {
+    "vi": "Làm hoạt hình có nhạc 20 giây, khung vuông: ba [chú kiến] đi trên giấy kẻ, vệt chân mỗi con là một giai điệu. Đi lên thì nốt cao, đi xuống thì trầm, nhảy cóc là ngắt nghỉ. Ba con dùng ba âm sắc và ba màu, thỉnh thoảng gặp nhau thành hợp âm. Viết đường đi trước, từ đó sinh âm thanh, để hình và tiếng luôn khớp. Nền màu kem, nét mảnh. Xuất MP4 lặp được.",
+    "en": "Make a 20-second square musical animation: three [ants] walk on ruled paper and each trail is a melody. Climbing raises the pitch, descending lowers it, a hop is a rest. Three tones, three colors, and now and then they meet as a chord. Write the paths first and generate sound from them so picture and audio always match. Cream background, thin lines. Export a loopable MP4."
+   }
+  },
+  {
+   "id": "2130231856775987212",
+   "by": "MinLiBuilds",
+   "name": "实践哥 Li",
+   "date": "2026-12-08",
+   "model": "MiniMax M4",
+   "kind": "film",
+   "at": "none",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2130231503460470784/img/4rU-gIs7CDBU0bNi.jpg",
+   "title": {
+    "vi": "Lịch sử trong đồng hồ cát",
+    "en": "Human history in an hourglass"
+   },
+   "why": {
+    "vi": "Mỗi thời đại là một lớp cát rơi xuống. Chọn được một hình ẩn dụ đúng thì 30 giây cũng đủ kể chuyện dài.",
+    "en": "Each era is a layer of falling sand. With the right metaphor, 30 seconds can hold a very long story."
+   },
+   "prompt": {
+    "vi": "Làm phim dọc 9:16 dài 30 giây kể [lịch sử của một ngôi làng] bên trong [chiếc lọ thủy tinh]. Mỗi giai đoạn lấp thêm một lớp: đất, cây, nhà, đèn, và lớp sau xây trên dấu vết của lớp trước. Máy lên chậm từ đáy tới miệng lọ. Sáu mốc, mỗi mốc một con số thật. Nét phấn trên nền xanh bảng. Kết khi nắp lọ mở ra. Tất cả trong một tệp HTML, không ảnh ngoài. Xuất MP4.",
+    "en": "Make a 30-second 9:16 film telling [the history of a village] inside a [glass jar]. Each period adds a layer: soil, trees, houses, lamps, built on traces of the one before. The camera climbs slowly from bottom to mouth. Six dates, one real number each. Chalk lines on blackboard green. End as the lid opens. One HTML file, no outside images. Export MP4."
+   },
+   "tall": true
+  },
+  {
+   "id": "2126472055465844792",
+   "by": "superalesha",
+   "name": "Alexey Fateev",
+   "date": "2026-11-28",
+   "model": "GLM-5.4",
+   "kind": "film",
+   "at": "none",
+   "img": "https://pbs.twimg.com/ext_tw_video_thumb/2126471892206833664/pu/img/dd8BtIOD9nAr2IeI.jpg",
+   "title": {
+    "vi": "64 giây lịch sử nhân loại",
+    "en": "Human history in 64 seconds"
+   },
+   "why": {
+    "vi": "Các thời đại biến hình liền vào nhau bằng shader, từ Vụ Nổ Lớn đến kính màu nhà thờ, không một lần cắt cảnh.",
+    "en": "Eras melt into one another through shaders, from the Big Bang to stained glass, without a single cut."
+   },
+   "prompt": {
+    "vi": "Làm phim 40 giây, khung ngang 16:9, một cú máy không cắt, bằng shader: [vòng đời của một ngôi sao]. Sáu trạng thái, mỗi trạng thái giữ hai giây rồi tan vào trạng thái sau qua một hình chung, ví dụ vòng tròn. Tên giai đoạn và thời gian thật ở góc trái. Màu đi từ xanh lạnh tới đỏ rồi trắng. Nhạc một nốt trầm dày lên. Kiểm số liệu với nguồn thiên văn. Xuất MP4 và ảnh của từng lần chuyển.",
+    "en": "Make a 40-second 16:9 shader film in one unbroken shot: [the life of a star]. Six states, each held two seconds, then melting into the next through a shared shape such as a circle. Stage name and real time span at top left. Color travels from cold blue to red to white. One low note that thickens. Check the figures with an astronomy source. Export MP4 and a still of each change."
+   }
+  },
+  {
+   "id": "2111402753566310600",
+   "by": "hiwise_aigc",
+   "name": "启明破晓",
+   "date": "2026-10-17",
+   "model": "DeepSeek V4.1 Flash",
+   "kind": "launch",
+   "at": "post",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2111402571789402112/img/Xvm66d7F_MNZpsF0.jpg",
+   "title": {
+    "vi": "Cá voi DeepSeek dưới biển sâu",
+    "en": "The DeepSeek whale in deep water"
+   },
+   "why": {
+    "vi": "Prompt cho phép trộn SVG, canvas, Three.js và tư liệu miễn phí. Cả phim tốn chừng 2 tệ.",
+    "en": "The prompt allows mixing SVG, canvas, Three.js and free material. The whole film cost about two yuan."
+   },
+   "prompt": {
+    "vi": "Làm phim 30 giây, khung ngang 16:9, với linh vật do tôi vẽ: [con rùa đèn lồng]. Biển đêm, linh vật là nguồn sáng duy nhất, đi tới đâu lộ cảnh tới đó. Ba nơi: [rạn san hô], [xác tàu], [thành phố]. Thân linh vật bằng Three.js, chữ bằng SVG, bụi nước bằng canvas; nói rõ vì sao chọn cho mỗi phần. Chỉ dùng tư liệu có giấy phép mở và ghi nguồn. Xuất MP4, báo tổng chi phí.",
+    "en": "Make a 30-second 16:9 film starring a mascot I drew: a [lantern turtle]. In a night sea it is the only light source and reveals the world as it swims. Three places: [a reef], [a wreck], [a city]. Mascot in Three.js, type in SVG, drifting specks in canvas; explain each choice. Use only openly licensed material and credit it. Export MP4 and report the total cost."
+   }
+  },
+  {
+   "id": "2129544906272334246",
+   "by": "paisalrvldo",
+   "name": "paisalrvldo.base.eth",
+   "date": "2026-12-06",
+   "model": "Gemini 4",
+   "kind": "film",
+   "at": "none",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2129544854229377024/img/hBYPNeUu8xgMDEMU.jpg",
+   "title": {
+    "vi": "Truyện cổ Indonesia bằng giấy",
+    "en": "An Indonesian folktale in paper"
+   },
+   "why": {
+    "vi": "Truyện Malin Kundang kể bằng mô hình giấy cắt. Chuyện cổ dân gian là nguồn kịch bản tốt vì ai cũng được dùng.",
+    "en": "The tale of Malin Kundang told in cut paper. Folktales make good scripts because anyone may use them."
+   },
+   "prompt": {
+    "vi": "Kể truyện cổ [Sọ Dừa] thành phim 60 giây, khung ngang 16:9, như mô hình giấy cắt trên bàn. Năm cảnh, mỗi cảnh là một trang sách nổi mở ra rồi gập lại. Nhà, cây, người đều là giấy có bề dày, bóng đổ thật, mép hơi cong. Nhân vật cử động khớp đơn giản như rối. Người kể đọc chậm, phụ đề hai thứ tiếng. Tra cốt truyện từ hai nguồn và ghi chỗ khác nhau. Xuất MP4.",
+    "en": "Tell the folktale [title] as a 60-second 16:9 film staged as cut paper on a table. Five scenes, each a pop-up page that opens and folds away. Houses, trees and people are thick paper with real shadows and slightly curled edges. Characters move on simple joints like puppets. Slow narrator, captions in two languages. Check the plot in two sources and note differences. Export MP4."
+   }
+  },
+  {
+   "id": "2113702615263359305",
+   "by": "marcthecreatorr",
+   "name": "Marcel",
+   "date": "2026-10-23",
+   "model": "Kimi K3.1",
+   "kind": "launch",
+   "at": "none",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2113702389110722560/img/sqG1Qz5lUcvGuaSL.jpg",
+   "title": {
+    "vi": "Máy tính cổ tấu nhạc xưa",
+    "en": "An old computer plays the classics"
+   },
+   "why": {
+    "vi": "Hình 3D vẽ hoàn toàn bằng code, sửa qua nhiều vòng với hình tham khảo. Tác giả nói thẳng là không phải làm một lần ra ngay.",
+    "en": "The 3D is drawn entirely in code over many rounds with references. The author says plainly it was not a one-shot."
+   },
+   "prompt": {
+    "vi": "Dựng phim 30 giây, khung ngang 16:9, bằng Three.js: một [chiếc đài cũ] trên nền trắng bật lên và phát nhạc cổ điển đã hết bản quyền, bản [tên tác phẩm]. Mỗi nhạc cụ vào thì một bộ phận của đài mọc thêm hoặc đổi hình. Cuối cùng đài thành cả dàn nhạc rồi thu lại. Nhựa cũ hơi ngả vàng, bóng đổ mềm. Bản thu phải tự tổng hợp. Làm ba vòng, mỗi vòng gửi tôi sáu khung để góp ý.",
+    "en": "Create a 30-second 16:9 Three.js film: an [old radio] on white switches on and plays a public-domain classical piece, [title]. As each instrument enters, part of the radio grows or changes shape. It becomes a whole orchestra, then folds back. Slightly yellowed plastic, soft shadows. Synthesize the recording yourself. Work in three rounds and send me six frames each time for notes."
+   }
+  },
+  {
+   "id": "2123467103110078747",
+   "by": "ai_for_success",
+   "name": "AshutoshShrivastava",
+   "date": "2026-11-19",
+   "model": "Gemini 4 Neon",
+   "kind": "style",
+   "at": "none",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2123466356586868736/img/rmwG9F82AnaAJOmM.jpg",
+   "title": {
+    "vi": "Một bức ảnh có chiều sâu",
+    "en": "One picture gains depth"
+   },
+   "why": {
+    "vi": "Model tự tính độ sâu, tách ảnh thành lớp rồi thêm mưa và hơi nóng. Một ảnh tĩnh đủ làm cảnh mở đầu.",
+    "en": "The model worked out depth, split the picture into layers, then added rain and steam. One still can open a film."
+   },
+   "prompt": {
+    "vi": "Từ một ảnh tôi có quyền dùng [tệp], làm cảnh động 10 giây trong Three.js. Tính bản đồ độ sâu trên máy, tách ảnh thành năm lớp, vẽ bù chỗ bị che. Máy trượt ngang rất nhẹ, lớp gần đi nhanh hơn lớp xa. Thêm [tuyết rơi] ở ba độ sâu và ánh đèn nhấp nháy đúng chỗ có đèn. Người trong ảnh đứng yên, không biến đổi khuôn mặt. Soi mép các lớp ở hai đầu chuyển động rồi xuất MP4.",
+    "en": "From a picture I may use [file], make a 10-second moving scene in Three.js. Compute a depth map on my machine, split the image into five layers and paint in hidden areas. Slide the camera slightly, with near layers moving faster. Add [falling snow] at three depths and flicker the lamps that are really there. Keep people still and never alter faces. Inspect layer edges at both ends of the move, then export MP4."
+   }
+  },
+  {
+   "id": "2128601137607778722",
+   "by": "aijoey",
+   "name": "Joey",
+   "date": "2026-12-03",
+   "model": "Qwen 4 Max",
+   "kind": "explain",
+   "at": "none",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2128599957309464576/img/bA1Ci45sirVGkSaP.jpg",
+   "title": {
+    "vi": "Nấm nhầy tự tìm lối ra mê cung",
+    "en": "Slime mold solves a maze"
+   },
+   "why": {
+    "vi": "Không có dòng nào chỉ đường: 2 triệu hạt chỉ ngửi mùi phía trước rồi rẽ. Quy tắc nhỏ cho ra lời giải lớn.",
+    "en": "No code plans the route: 2 million agents just sniff ahead and turn. Small rules add up to a big solution."
+   },
+   "prompt": {
+    "vi": "Mô phỏng [đàn kiến tìm đường tới miếng bánh] trong một khu vườn 3D nhìn từ trên. Mỗi con chỉ biết: đi, ngửi mùi, để lại mùi. Hiện vệt mùi bằng màu để thấy đường tốt nhất dần đậm lên. Người xem đặt vật cản và xem đàn đổi đường. Có đồng hồ và số kiến tới đích. Ghi rõ không có thuật toán tìm đường. Chạy ít nhất 10.000 con ở 60 khung hình mỗi giây. Quay 20 giây tua nhanh.",
+    "en": "Simulate [ants finding a piece of cake] in a 3D garden seen from above. Each ant only knows how to walk, smell and leave a scent. Show the scent as color so the best path darkens over time. Viewers place obstacles and watch the colony adapt. Add a clock and a count of arrivals. State that no route-finding algorithm is used. Run at least 10,000 ants at 60 fps. Record 20 seconds sped up."
+   }
+  },
+  {
+   "id": "2112241373961416717",
+   "by": "SahilPanhotra",
+   "name": "Sahil Panhotra | Indie Builder",
+   "date": "2026-10-19",
+   "model": "MiniMax M3.1 Flash",
+   "kind": "film",
+   "at": "none",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2112241265916129280/img/GA7ysKB7JmlcMIX8.jpg",
+   "title": {
+    "vi": "Chim công đạp xe",
+    "en": "A peacock rides a bicycle"
+   },
+   "why": {
+    "vi": "Tác giả khen màu và chuyển động, cũng chỉ ra chân còn như que và một cánh hóa thành tay. Nên tự soi như vậy.",
+    "en": "The author praises color and motion but points out stick legs and a wing that became an arm. Review your own work like this."
+   },
+   "prompt": {
+    "vi": "Vẽ hoạt hình SVG 15 giây, khung ngang 16:9, kiểu phim thiếu nhi: [chú voi con đi xe ba bánh] qua đồng quê. Bàn chân luôn bám bàn đạp, đầu gối gập đúng chiều, tai và đuôi trễ nhịp theo thân. Ba lớp nền trôi khác tốc độ. Giữa phim có một cú xóc làm chú giật mình rồi cười. Màu tươi, viền tròn. Xong thì liệt kê lỗi giải phẫu ở tám khung và sửa trước khi xuất MP4.",
+    "en": "Draw a 15-second 16:9 SVG cartoon for children: a [baby elephant on a tricycle] crossing the countryside. Feet stay on the pedals, knees bend the right way, ears and tail trail the body. Three background layers move at different speeds. Midway a bump startles him, then he laughs. Bright colors, round outlines. Afterwards list anatomy errors in eight frames and fix them before exporting MP4."
+   }
+  },
+  {
+   "id": "2126178640488730692",
+   "by": "ZryMiller",
+   "name": "Zach",
+   "date": "2026-11-27",
+   "model": "Gemini 4 Neon",
+   "kind": "explain",
+   "at": "none",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2126178392664068096/img/7WrgC0KtYOihwfXH.jpg",
+   "title": {
+    "vi": "Tháo rời động cơ V8",
+    "en": "Taking a V8 engine apart"
+   },
+   "why": {
+    "vi": "Từng chi tiết rời ra theo đúng thứ tự thợ máy tháo, nên người xem hiểu được cách nó lắp với nhau.",
+    "en": "Parts come off in the order a mechanic would remove them, so you learn how they fit together."
+   },
+   "prompt": {
+    "vi": "Làm cảnh 3D 30 giây tháo rời [chiếc đồng hồ cơ] trên nền sáng như ảnh sản phẩm. Từng cụm tách ra theo đúng thứ tự tháo thật, bay về vị trí ngay hàng, có nhãn ngắn. Dừng ở bộ phận quan trọng nhất và cho nó chạy chậm. Sau đó lắp ngược lại nhanh gấp ba. Kim loại, đá, da phải khác nhau rõ. Tra sơ đồ thật trước khi dựng và ghi nguồn. Xuất MP4 cùng bản xoay được trên web.",
+    "en": "Create a 30-second 3D teardown of a [mechanical watch] on a bright product-photo background. Groups separate in the true disassembly order and line up with short labels. Pause on the most important part and run it in slow motion. Then reassemble at triple speed. Metal, jewel and leather must look different. Study a real diagram first and cite it. Export MP4 and a web version I can turn."
+   },
+   "tall": true
+  },
+  {
+   "id": "2126708948791071003",
+   "by": "niklaslenz_ai",
+   "name": "Niklas | Local AI",
+   "date": "2026-11-28",
+   "model": "GLM-5.4",
+   "kind": "style",
+   "at": "none",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2126661017874677760/img/JzAfSGKJlIlFjfDn.jpg",
+   "title": {
+    "vi": "Bến cảng cyberpunk bằng ký tự",
+    "en": "A cyberpunk harbor in characters"
+   },
+   "why": {
+    "vi": "Chỉ có chữ và số mà vẫn thấy đèn, nước và sương. Tác giả để máy chạy gần ba giờ, không sửa tay.",
+    "en": "Just letters and digits, yet you see lamps, water and haze. It ran for nearly three hours with no manual fixes."
+   },
+   "prompt": {
+    "vi": "Vẽ cảnh động lặp 15 giây, khung ngang 16:9, chỉ bằng ký tự: [chợ nổi lúc 4 giờ sáng]. Bốn lớp sâu, lớp xa dùng ký tự nhỏ và mờ hơn. Đèn thuyền phản chiếu xuống nước, bóng nước nhiễu nhẹ. Tối đa năm màu trên nền đen. Có một thuyền đi ngang làm mắt có điểm theo. Chữ không được nhấp nháy gây mỏi. Bản nháp trong 20 phút cho tôi xem trước khi chạy lâu. Xuất MP4.",
+    "en": "Draw a 15-second 16:9 loop using only characters: [a floating market at 4 a.m.]. Four depth layers, with smaller and dimmer characters far away. Boat lamps reflect in slightly noisy water. Five colors at most on black. One boat crosses so the eye has something to follow. Characters must not flicker tiringly. Show me a 20-minute draft before any long run. Export MP4."
+   }
+  },
+  {
+   "id": "2124508873897726028",
+   "by": "thebuggeddev",
+   "name": "The Bugged Dev",
+   "date": "2026-11-22",
+   "model": "Gemini 4 Neon",
+   "kind": "explain",
+   "at": "none",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2124506977971892224/img/yUdKs3yxdtJwGZqH.jpg",
+   "title": {
+    "vi": "Nhìn vào bên trong mắt người",
+    "en": "A human eye you can look inside"
+   },
+   "why": {
+    "vi": "Dựa trên số đo thật của mắt, có nút xem quang học và võng mạc. Người học tự khám phá thay vì xem một chiều.",
+    "en": "Based on real eye measurements, with views for optics and the retina. Learners explore instead of just watching."
+   },
+   "prompt": {
+    "vi": "Dựng mô hình 3D tương tác về [cái tai] cho người lớn tò mò. Bốn chế độ: bề ngoài, bên trong, đường đi của âm thanh, khi bị suy giảm. Khi tôi phát một âm, từng bộ phận rung lần lượt, chậm lại 100 lần. Chú thích viết như đang nói chuyện. Kích thước lấy từ tài liệu y khoa, ghi nguồn và nói rõ đây không phải lời khuyên y tế. Nền sáng, màu dịu. Kiểm trên điện thoại.",
+    "en": "Build an interactive 3D model of [the ear] for curious adults. Four modes: outside, inside, the path of sound, when hearing fades. When I play a tone, each part vibrates in turn, slowed 100 times. Write notes as if talking to a friend. Take sizes from medical references, cite them, and say this is not medical advice. Light background, gentle colors. Check it on a phone."
+   }
+  },
+  {
+   "id": "2113751620014002629",
+   "by": "superalesha",
+   "name": "Alexey Fateev",
+   "date": "2026-10-23",
+   "model": "Kimi K3.1 Pro",
+   "kind": "launch",
+   "at": "none",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2113750632175636480/img/xkjmZ3yhalX8ydMv.jpg",
+   "title": {
+    "vi": "Kimi tự làm phim ra mắt mình",
+    "en": "Kimi makes its own launch film"
+   },
+   "why": {
+    "vi": "Tác giả cho model dùng cả Three.js, Blender và máy tính riêng của mình, chỉ yêu cầu thật có phong cách.",
+    "en": "The author let it use Three.js, Blender and their own computer, and asked only that it be as stylish as possible."
+   },
+   "prompt": {
+    "vi": "Làm phim ra mắt 45 giây, khung ngang 16:9, cho [công cụ] theo hướng [thiên văn học]: sản phẩm là một hành tinh, mỗi tính năng là một vệ tinh. Dùng Blender cho cảnh có chiều sâu, code cho chữ và sơ đồ, ghép sao cho màu và hạt giống nhau. Đỉnh phim ở giây 32 khi mọi quỹ đạo thẳng hàng. Trước khi chạy cảnh nặng, báo thời gian dự kiến và chờ tôi đồng ý. Nhạc tự tạo. Xuất MP4.",
+    "en": "Make a 45-second 16:9 launch film for [tool] with an [astronomy] theme: the product is a planet and each feature a moon. Use Blender for deep shots and code for type and diagrams, matching color and grain. Peak at second 32 when all orbits align. Before any heavy render, tell me the expected time and wait for my yes. Create the music. Export MP4."
+   }
+  },
+  {
+   "id": "2121939161812697367",
+   "by": "ItsmeAjayKV",
+   "name": "AJ",
+   "date": "2026-11-15",
+   "model": "Qwen 4 Max Preview",
+   "kind": "web",
+   "at": "none",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2121937352197386240/img/SzGgQgFs_CEnQ-Dz.jpg",
+   "title": {
+    "vi": "Ao cá giữa rừng thu",
+    "en": "A koi pond in an autumn forest"
+   },
+   "why": {
+    "vi": "Nước, cá, lá rơi và nắng xiên cùng chạy trong một cảnh. Thanh chỉnh giờ cho người xem lý do ở lại lâu hơn.",
+    "en": "Water, fish, falling leaves and slanted light in one scene. A time control gives people a reason to stay."
+   },
+   "prompt": {
+    "vi": "Dựng cảnh 3D trên web: [giếng làng dưới gốc đa] sáng sớm mùa thu. Lá rơi chạm nước tạo gợn, cá tản ra rồi quay lại. Nắng xuyên tán lá thành vệt. Có thanh chỉnh giờ và nút chuyển sang mưa. Máy ở tầm mắt người ngồi, xoay chậm. Ít nhất ba thứ chuyển động ở ba tốc độ khác nhau. Một tệp HTML, tự giảm lá trên điện thoại. Chụp ba giờ khác nhau cho tôi xem.",
+    "en": "Build a 3D web scene: [a village well under an old banyan tree] on an autumn morning. Falling leaves touch the water and make ripples; fish scatter and return. Sun breaks through the canopy in beams. A time slider and a rain button. The camera sits at eye level and turns slowly. At least three things move at three speeds. One HTML file, fewer leaves on phones. Send captures at three times of day."
+   }
+  },
+  {
+   "id": "2113225129862062523",
+   "by": "Saccc_c",
+   "name": "Sac",
+   "date": "2026-10-22",
+   "model": "MiniMax M3.1 Flash",
+   "kind": "launch",
+   "at": "none",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2113225029244846080/img/z5YHXFEC0sA7c-Ah.jpg",
+   "title": {
+    "vi": "Tên lửa cam trên bệ phóng",
+    "en": "An orange rocket on its pad"
+   },
+   "why": {
+    "vi": "Khối tròn, chất liệu mờ như đồ chơi và ánh sáng studio làm cảnh 3D bằng code trông mềm và đắt tiền.",
+    "en": "Rounded shapes, matte toy-like surfaces and studio light make a coded 3D scene feel soft and expensive."
+   },
+   "prompt": {
+    "vi": "Dựng phim quảng bá 3D 20 giây, khung ngang 16:9, cho [ứng dụng] theo kiểu mô hình đồ chơi nhựa mờ. Một [tàu điện nhỏ] chạy quanh đường ray tròn, mỗi ga mở ra một tính năng. Cạnh vật bo tròn, bóng mềm, ba màu chính trên nền [tím nhạt]. Máy ở độ cao đứa trẻ nhìn đồ chơi. Khói là những quả cầu nhỏ phồng rồi xẹp. Kết ở ga cuối có tên ứng dụng. Xuất MP4 và một ảnh tĩnh làm bìa.",
+    "en": "Create a 20-second 16:9 3D promo for [app] in a matte plastic toy style. A [small train] circles a round track and every station opens into a feature. Rounded edges, soft shadows, three main colors on [pale violet]. Camera at the height of a child looking at a toy. Smoke is small spheres that swell and shrink. End at the last station with the app's name. Export MP4 and one still for the cover."
+   }
+  },
+  {
+   "id": "2125639642330357994",
+   "by": "samsheffer",
+   "name": "Sam Sheffer",
+   "date": "2026-11-25",
+   "model": "Gemini 4 Neon",
+   "kind": "web",
+   "at": "reply",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2125638641233895424/img/jomq-XaRZVpywJYk.jpg",
+   "title": {
+    "vi": "Sân chơi mực loang",
+    "en": "A playground of flowing ink"
+   },
+   "why": {
+    "vi": "Chạm tay là chất lỏng xoáy theo với hơn 16 nghìn hạt nhỏ. Một hiệu ứng đủ hay thì không cần nội dung khác.",
+    "en": "Touch it and the fluid swirls along with more than 16 thousand particles. One good effect needs no other content."
+   },
+   "prompt": {
+    "vi": "Làm trang web toàn màn hình mô phỏng [khói hương] phản ứng với chuột và nhiều ngón tay. Khói bốc chậm, xoáy khi gặp tay, tan dần. Hai màu trộn vào nhau chứ không chồng lên. Thêm bụi sáng trôi theo dòng. Có ba nút: đổi màu, xóa, lưu ảnh. Giữ 60 khung hình mỗi giây, tự hạ độ phân giải khi máy chậm. Tránh chớp sáng mạnh. Thử với năm ngón tay cùng lúc.",
+    "en": "Make a full-screen web page simulating [incense smoke] that reacts to the mouse and several fingers. Smoke rises slowly, curls around the hand and fades. Two colors mix rather than overlap. Add glowing dust carried by the flow. Three buttons: change colors, clear, save image. Hold 60 fps by lowering resolution on slow machines. Avoid strong flashes. Test with five fingers at once."
+   }
+  },
+  {
+   "id": "2130185383938003066",
+   "by": "techartist_",
+   "name": "Techartist",
+   "date": "2026-12-08",
+   "model": "Gemini 4 Neon",
+   "kind": "film",
+   "at": "none",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2130184346636365824/img/gdK73k1teCmVK1Tx.jpg",
+   "title": {
+    "vi": "Sách giấy kể chuyện không lời",
+    "en": "A wordless story in digital paper"
+   },
+   "why": {
+    "vi": "Câu chuyện nằm hết trong trang giấy lật và hình gấp, không cần chữ, nên người nước nào cũng xem được.",
+    "en": "The whole story lives in turning pages and folded shapes with no text, so anyone in any country can follow."
+   },
+   "prompt": {
+    "vi": "Làm phim 40 giây, khung ngang 16:9, trong Three.js: một cuốn sách mở ra kể chuyện [hai người hàng xóm và bức tường] mà không dùng chữ. Trang trái là nhà người này, trang phải là nhà người kia, gáy sách là bức tường. Giấy uốn cong thật khi lật, hình bật lên theo nếp gấp. Hai bên dùng hai tông màu, cuối cùng hòa làm một. Tiếng giấy và đàn dây tự tạo. Cho ba người xem thử, hỏi họ hiểu chuyện gì. Xuất MP4.",
+    "en": "Make a 40-second 16:9 film in Three.js: a book opens to tell the story of [two neighbors and a wall] without words. The left page is one home, the right page the other, and the spine is the wall. Pages bend believably and shapes pop up along folds. Each side has its own color, blending at the end. Create paper and string sounds. Plan a quick test: ask three viewers what they understood. Export MP4."
+   }
+  },
+  {
+   "id": "2113689744014209045",
+   "by": "renoiseai",
+   "name": "Renoise",
+   "date": "2026-10-23",
+   "model": "Kimi K3.1 Pro",
+   "kind": "reel",
+   "at": "post",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2113689601332428800/img/-foFiqTIFTOO9XRc.jpg",
+   "title": {
+    "vi": "Bài học motion trong 15 giây",
+    "en": "A motion lesson in 15 seconds"
+   },
+   "why": {
+    "vi": "Thay vì khoe hiệu ứng, phim dạy từng nguyên tắc: nhịp, tăng giảm tốc, biến hình, tương phản. Prompt chỉ một câu.",
+    "en": "Rather than show off effects, it teaches one principle at a time: rhythm, easing, morphing, contrast. The prompt is one sentence."
+   },
+   "prompt": {
+    "vi": "Làm video 20 giây, khung vuông, dạy năm nguyên tắc chuyển động cho người mới: [chuẩn bị], [trễ nhịp], [đường cong], [nhấn], [dừng]. Chỉ dùng một quả bóng và một đường kẻ, nền [xanh lá đậm]. Mỗi nguyên tắc 3 giây: bên trái làm sai, bên phải làm đúng, tên nguyên tắc hiện sau khi người xem đã thấy khác biệt. Cuối phim quả bóng làm cả năm điều trong một cú nhảy. Tiếng nảy đúng lúc chạm. Xuất MP4.",
+    "en": "Make a 20-second square video teaching beginners five motion principles: [anticipation], [overlap], [arcs], [accent], [settle]. Use one ball and one line on [deep green]. Three seconds each: wrong on the left, right on the right, and the name appears only after viewers have seen the difference. At the end the ball does all five in one jump. Bounce sounds land on contact. Export MP4."
+   }
+  },
+  {
+   "id": "2128696215546257655",
+   "by": "liyue_ai",
+   "name": "李岳",
+   "date": "2026-12-04",
+   "model": "MiniMax M4",
+   "kind": "launch",
+   "at": "post",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2128695488220409856/img/TBhqrsm-18LWipYA.jpg",
+   "title": {
+    "vi": "Phim từ một đường link",
+    "en": "A film from a single link"
+   },
+   "why": {
+    "vi": "Tác giả đưa link game, bảo model vào dùng thử rồi mới làm phim. Nhờ vậy cảnh trong phim là tính năng thật.",
+    "en": "The author gave a link and told it to try the game before making the film, so the shots show real features."
+   },
+   "prompt": {
+    "vi": "Mở trang [link của tôi], dùng thử như khách mới trong vài phút và chụp những màn hình đẹp nhất. Viết ba điều khiến bạn bất ngờ. Từ đó làm phim 30 giây, khung ngang 16:9: mỗi điều một cảnh, dùng hình thật của sản phẩm, thêm chuyển động máy và ánh sáng. Lấy màu từ chính trang. Nhạc có nhịp rõ, cắt cảnh theo phách. Không hứa điều trang không có. Xuất MP4 kèm danh sách ảnh đã dùng.",
+    "en": "Open [my link], use it for a few minutes as a newcomer and capture the best screens. Write three things that surprised you. Build a 30-second 16:9 film from them: one scene each, using the product's real pictures with camera moves and light. Take colors from the site. Music with a clear pulse, cuts on the beat. Promise nothing the site lacks. Export MP4 with a list of the captures used."
+   }
+  },
+  {
+   "id": "2128336399099187504",
+   "by": "zeng_wt",
+   "name": "Zeng 💜",
+   "date": "2026-12-03",
+   "model": "MiniMax M4",
+   "kind": "explain",
+   "at": "post",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2128336034953904128/img/JzlCKfvT1enx5lRD.jpg",
+   "title": {
+    "vi": "Một giây trên internet",
+    "en": "One second on the internet"
+   },
+   "why": {
+    "vi": "Ba câu prompt: làm gì, dùng số thật, hãy làm tôi ngạc nhiên. Nhớ kiểm lại nguồn của từng con số.",
+    "en": "Three short sentences: what to make, use real data, surprise me. Remember to check the source of every number."
+   },
+   "prompt": {
+    "vi": "Làm phim dữ liệu 60 giây, khung ngang 16:9, về [một ngày của thành phố bạn sống]. Tìm tám số liệu công khai, lập bảng gồm con số, năm, đường dẫn; số nào không có nguồn rõ thì bỏ. Mỗi số thành một hình có tỉ lệ đúng, ví dụ mỗi chấm là 100 chuyến xe. Thời gian chạy từ 0 đến 24 giờ. Nhạc dày lên giờ cao điểm. Nguồn hiện nhỏ ở góc. Xuất MP4 và gửi kèm bảng.",
+    "en": "Make a 60-second 16:9 data film about [a day in your city]. Find eight public figures and table the number, year and link; drop any without a clear source. Turn each into a true-to-scale picture, for example one dot per 100 bus trips. Time runs from hour 0 to 24. Music thickens at rush hour. Show sources small in a corner. Export MP4 and send the table."
+   }
+  },
+  {
+   "id": "2115082090190684247",
+   "by": "iamfakhrealam",
+   "name": "Fakhr",
+   "date": "2026-10-27",
+   "model": "Kimi K3.1 Pro",
+   "kind": "explain",
+   "at": "post",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2115081780965625856/img/aYlHYExQ8uX8T1Kz.jpg",
+   "title": {
+    "vi": "Model ngôn ngữ chạy ra sao",
+    "en": "How a language model works"
+   },
+   "why": {
+    "vi": "Prompt chỉ nêu câu hỏi, model tự chọn cách kể: đi từ câu bạn gõ đến câu trả lời.",
+    "en": "The prompt only asks the question; the model chose the path itself, from what you type to what comes back."
+   },
+   "prompt": {
+    "vi": "Làm video 60 giây, khung ngang 16:9, giải thích [cách máy tìm kiếm xếp hạng trang] cho phụ huynh không rành công nghệ. Đi theo hành trình của một câu hỏi cụ thể [câu hỏi], từ lúc gõ đến lúc có kết quả. Năm chặng, mỗi chặng một hình ảnh đời thường như tủ sách, người thủ thư. Không thuật ngữ, từ nào bắt buộc thì giải thích ngay. Nền sáng. Giọng đọc và phụ đề khớp nhau. Nhờ một người chưa biết xem thử. Xuất MP4.",
+    "en": "Create a 60-second 16:9 video explaining [how a search engine ranks pages] to parents who are not technical. Follow one real question, [question], from typing to results. Five stops, each with an everyday picture such as a bookshelf or a librarian. No jargon; explain any word you must use on the spot. Light background. Narration and captions match. Suggest one newcomer to test it on. Export MP4."
+   }
+  },
+  {
+   "id": "2129546887409901940",
+   "by": "notjazii",
+   "name": "J A Z I I",
+   "date": "2026-12-06",
+   "model": "Step 5",
+   "kind": "film",
+   "at": "none",
+   "img": "https://pbs.twimg.com/amplify_video_thumb/2129542361654902784/img/qBgTI07fp5J2siDU.jpg",
+   "title": {
+    "vi": "Phim về chuyện buông bỏ",
+    "en": "A film about letting go"
+   },
+   "why": {
+    "vi": "Đề bài chỉ là một cảm xúc. Chủ đề trừu tượng dễ thành chung chung, nên hãy buộc nó vào một đồ vật cụ thể.",
+    "en": "The brief was a single feeling. Abstract themes easily turn vague, so tie yours to one concrete object."
+   },
+   "prompt": {
+    "vi": "Làm phim hoạt hình 45 giây, khung ngang 16:9, về cảm xúc [nhớ nhà], kể qua đúng một đồ vật: [chiếc chìa khóa]. Không lời, không chữ. Ba lần đồ vật xuất hiện: lúc được trao, lúc bị quên, lúc được dùng lại. Mỗi lần ánh sáng khác nhau, cùng một góc máy. Vẽ bằng code, ít màu, nhiều khoảng trống. Nhạc bắt đầu bằng im lặng. Giữ cảnh cuối ba giây. Xuất MP4 và nói ngắn gọn bạn muốn người xem cảm thấy gì.",
+    "en": "Make a 45-second 16:9 animation about [homesickness], told through exactly one object: [a key]. No words, no text. It appears three times: when given, when forgotten, when used again. Different light each time, same camera angle. Drawn in code, few colors, lots of empty space. Music begins with silence. Hold the last shot for three seconds. Export MP4 and tell me briefly what you want viewers to feel."
    }
   }
  ]

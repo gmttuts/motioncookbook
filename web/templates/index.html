@@ -666,7 +666,6 @@ a.link:hover{text-decoration:underline}
     <nav class="nav" aria-label="Chính" data-i18n-attr="aria-label:nav.label">
       <a data-nav="prompts" href="prompt-library.html" data-keep-lang data-i18n="nav.prompts">Mẫu</a>
       <a data-nav="skills" href="skills.html" data-keep-lang data-i18n="nav.skills">Skill</a>
-      <a data-nav="principles" href="principles.html" data-keep-lang data-i18n="nav.principles">Nguyên lý</a>
       <a data-nav="inspiration" href="inspiration.html" data-keep-lang data-i18n="nav.inspiration">Cảm hứng</a>
       <a data-nav="agents" href="agents.html" data-keep-lang data-i18n="nav.agents">Cách dùng</a>
     </nav>
@@ -698,7 +697,6 @@ a.link:hover{text-decoration:underline}
     <nav aria-label="Chính" data-i18n-attr="aria-label:nav.label">
       <a data-nav="prompts" href="prompt-library.html" data-keep-lang><span data-i18n="nav.prompts">Mẫu</span><svg class="ic"><use href="#i-chevr"/></svg></a>
       <a data-nav="skills" href="skills.html" data-keep-lang><span data-i18n="nav.skills">Skill</span><svg class="ic"><use href="#i-chevr"/></svg></a>
-      <a data-nav="principles" href="principles.html" data-keep-lang><span data-i18n="nav.principles">Nguyên lý</span><svg class="ic"><use href="#i-chevr"/></svg></a>
       <a data-nav="inspiration" href="inspiration.html" data-keep-lang><span data-i18n="nav.inspiration">Cảm hứng</span><svg class="ic"><use href="#i-chevr"/></svg></a>
       <a data-nav="agents" href="agents.html" data-keep-lang><span data-i18n="nav.agents">Cách dùng</span><svg class="ic"><use href="#i-chevr"/></svg></a>
       <a data-nav="collections" href="collections.html" data-keep-lang><span data-i18n="nav.collections">Nơi tìm thêm</span><svg class="ic"><use href="#i-chevr"/></svg></a>
@@ -714,9 +712,9 @@ a.link:hover{text-decoration:underline}
 
 <main id="main">
   <section class="hx" id="hero">
-    <canvas aria-hidden="true"></canvas>
+    <div class="hx-film" aria-hidden="true"><!--hero-film--></div>
     <div class="hx-mid">
-      <h1 class="hx-h"><span><i data-i18n="h5.l1">Trọn bộ công thức motion</i></span> <span><i data-i18n="h5.l2">không giấu một dòng</i></span></h1>
+      <h1 class="hx-h"><!--hero-title--></h1>
       <a class="hx-cta" href="prompt-library.html" data-keep-lang><span data-i18n="hero.cta">Chọn một mẫu</span><svg class="ic"><use href="#i-right"/></svg></a>
     </div>
     <button class="hx-pp" type="button" aria-label="Dừng chuyển động" data-i18n-attr="aria-label:hero.pause"><svg class="ic fill i-pause" viewBox="0 0 16 16"><rect x="3.5" y="2.5" width="3" height="11" rx="1"/><rect x="9.5" y="2.5" width="3" height="11" rx="1"/></svg><svg class="ic fill i-playf" viewBox="0 0 16 16"><path d="M4.5 2.8v10.4a.7.7 0 0 0 1.06.6l8.3-5.2a.7.7 0 0 0 0-1.2l-8.3-5.2a.7.7 0 0 0-1.06.6z"/></svg></button>
@@ -1407,7 +1405,7 @@ Object.assign(MC.S.en, {
    Cut = clip-path wipe 340 ms (strong ease-in-out) + accent hairline on the wipe edge + the outgoing shot pushed 6 %.
    Reduced motion: posters only, no autoplay, chapters crossfade 200 ms; the play button still works on request. */
 Object.assign(MC.S.vi, {
-  "h5.l1": "Trọn bộ công thức motion", "h5.l2": "không giấu một dòng", "h5.h": "Xem phim, chép luôn prompt", "hero.cta": "Chọn một mẫu", "hero.pause": "Dừng chuyển động", "hero.play": "Phát chuyển động",
+  "h5.h": "Xem phim, chép luôn prompt", "hero.cta": "Chọn một mẫu", "hero.pause": "Dừng chuyển động", "hero.play": "Phát chuyển động",
   "h5.sub": "Prompt, skill và bộ sưu tập motion cho Claude, Codex và Gemini. Miễn phí, ghi rõ nguồn và giấy phép từng mục.",
   "h5.reel": "Showreel: video xem trước của prompt và công thức", "h5.rail": "Các cảnh trong showreel",
   "h5.take": "Lấy prompt", "h5.recipe": "Mở công thức", "h5.recipeKind": "công thức video", "h5.pause": "Tạm dừng showreel", "h5.play": "Phát showreel",
@@ -1415,7 +1413,7 @@ Object.assign(MC.S.vi, {
   h5Cr: (src, lic, rec, recLic) => `Video xem trước: ${src}, giấy phép ${lic}. ${rec}: Motion Cookbook, ${recLic}.`,
 });
 Object.assign(MC.S.en, {
-  "h5.l1": "Full motion recipes", "h5.l2": "not a line hidden", "h5.h": "Watch the film, copy the prompt", "hero.cta": "Pick a template", "hero.pause": "Pause the motion", "hero.play": "Play the motion",
+  "h5.h": "Watch the film, copy the prompt", "hero.cta": "Pick a template", "hero.pause": "Pause the motion", "hero.play": "Play the motion",
   "h5.sub": "Motion prompts, skills and collections for Claude, Codex and Gemini. Free, with the source and licence on every item.",
   "h5.reel": "Showreel: preview videos of prompts and recipes", "h5.rail": "Showreel chapters",
   "h5.take": "Take the prompt", "h5.recipe": "Open the recipe", "h5.recipeKind": "video recipe", "h5.pause": "Pause showreel", "h5.play": "Play showreel",
