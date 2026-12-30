@@ -1,0 +1,241 @@
+{
+ "about": "Scenes per film (cuts + 1): lower quarter, middle, upper quarter, of films rated 3 of 5 or better in the Motion Cookbook study (6,295 films, December 2026). Usual, not required.",
+ "types": {
+  "launch": [
+   {
+    "seconds": [0, 8],
+    "films": 18,
+    "scenes": [1, 1, 2]
+   },
+   {
+    "seconds": [8, 18],
+    "films": 204,
+    "scenes": [1, 4, 6]
+   },
+   {
+    "seconds": [18, 25],
+    "films": 248,
+    "scenes": [3, 5, 9]
+   },
+   {
+    "seconds": [25, 40],
+    "films": 622,
+    "scenes": [4, 7, 12]
+   },
+   {
+    "seconds": [40, 55],
+    "films": 479,
+    "scenes": [5, 10, 18]
+   },
+   {
+    "seconds": [55, 75],
+    "films": 392,
+    "scenes": [8, 15, 23]
+   },
+   {
+    "seconds": [75, 130],
+    "films": 450,
+    "scenes": [13, 22, 31]
+   }
+  ],
+  "saas": [
+   {
+    "seconds": [8, 18],
+    "films": 10,
+    "scenes": [4, 4, 4]
+   },
+   {
+    "seconds": [18, 25],
+    "films": 12,
+    "scenes": [1, 3, 8]
+   },
+   {
+    "seconds": [25, 40],
+    "films": 40,
+    "scenes": [2, 6, 9]
+   },
+   {
+    "seconds": [40, 55],
+    "films": 26,
+    "scenes": [2, 5, 9]
+   },
+   {
+    "seconds": [55, 75],
+    "films": 31,
+    "scenes": [5, 8, 12]
+   },
+   {
+    "seconds": [75, 130],
+    "films": 31,
+    "scenes": [4, 11, 22]
+   }
+  ],
+  "knowledge": [
+   {
+    "seconds": [0, 8],
+    "films": 9,
+    "scenes": [1, 1, 2]
+   },
+   {
+    "seconds": [8, 18],
+    "films": 22,
+    "scenes": [1, 2, 3]
+   },
+   {
+    "seconds": [18, 25],
+    "films": 9,
+    "scenes": [1, 2, 4]
+   }
+  ],
+  "showreel": [
+   {
+    "seconds": [8, 18],
+    "films": 50,
+    "scenes": [6, 8, 8]
+   },
+   {
+    "seconds": [18, 25],
+    "films": 8,
+    "scenes": [4, 10, 16]
+   },
+   {
+    "seconds": [25, 40],
+    "films": 21,
+    "scenes": [9, 12, 18]
+   },
+   {
+    "seconds": [40, 55],
+    "films": 18,
+    "scenes": [17, 28, 32]
+   },
+   {
+    "seconds": [55, 75],
+    "films": 15,
+    "scenes": [25, 36, 49]
+   },
+   {
+    "seconds": [75, 130],
+    "films": 8,
+    "scenes": [31, 41, 49]
+   }
+  ],
+  "logo": [
+   {
+    "seconds": [0, 8],
+    "films": 76,
+    "scenes": [1, 1, 2]
+   },
+   {
+    "seconds": [8, 18],
+    "films": 37,
+    "scenes": [1, 2, 4]
+   }
+  ],
+  "brand": [
+   {
+    "seconds": [8, 18],
+    "films": 29,
+    "scenes": [2, 5, 8]
+   },
+   {
+    "seconds": [18, 25],
+    "films": 22,
+    "scenes": [3, 7, 10]
+   },
+   {
+    "seconds": [25, 40],
+    "films": 22,
+    "scenes": [6, 11, 15]
+   },
+   {
+    "seconds": [40, 55],
+    "films": 26,
+    "scenes": [5, 12, 18]
+   },
+   {
+    "seconds": [55, 75],
+    "films": 23,
+    "scenes": [16, 26, 36]
+   },
+   {
+    "seconds": [75, 130],
+    "films": 16,
+    "scenes": [4, 14, 39]
+   }
+  ],
+  "advert": [
+   {
+    "seconds": [0, 8],
+    "films": 20,
+    "scenes": [1, 3, 4]
+   },
+   {
+    "seconds": [8, 18],
+    "films": 100,
+    "scenes": [2, 5, 7]
+   },
+   {
+    "seconds": [18, 25],
+    "films": 51,
+    "scenes": [4, 7, 10]
+   },
+   {
+    "seconds": [25, 40],
+    "films": 113,
+    "scenes": [6, 10, 14]
+   },
+   {
+    "seconds": [40, 55],
+    "films": 58,
+    "scenes": [7, 13, 17]
+   },
+   {
+    "seconds": [55, 75],
+    "films": 48,
+    "scenes": [12, 19, 26]
+   },
+   {
+    "seconds": [75, 130],
+    "films": 25,
+    "scenes": [21, 33, 54]
+   }
+  ],
+  "title": [
+   {
+    "seconds": [0, 8],
+    "films": 17,
+    "scenes": [1, 1, 2]
+   },
+   {
+    "seconds": [8, 18],
+    "films": 29,
+    "scenes": [2, 3, 5]
+   },
+   {
+    "seconds": [18, 25],
+    "films": 15,
+    "scenes": [2, 4, 9]
+   },
+   {
+    "seconds": [25, 40],
+    "films": 25,
+    "scenes": [3, 9, 14]
+   },
+   {
+    "seconds": [40, 55],
+    "films": 11,
+    "scenes": [8, 9, 15]
+   },
+   {
+    "seconds": [55, 75],
+    "films": 13,
+    "scenes": [10, 15, 17]
+   },
+   {
+    "seconds": [75, 130],
+    "films": 8,
+    "scenes": [9, 30, 40]
+   }
+  ]
+ }
+}

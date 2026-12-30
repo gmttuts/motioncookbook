@@ -10,6 +10,21 @@ A film of past work answers one question for someone who hires, pays or judges: 
 
 Read `references/craft.md` for joins, time and endings. `references/study.md` says where the rules come from and what they cannot tell you.
 
+## Step by step, or straight to a draft
+
+Unless the request already says which, ask this in your first message:
+
+1. **Step by step:** brief, script, sketch, style frames, storyboard, animation, sound. Each is approved before the next, and the person may bring any of them.
+2. **The short way:** the same in four stops: brief with script, sketch with style frames, storyboard, film.
+3. **Straight to a draft:** the parts below, with only their own questions.
+4. **Lazy mode:** Claude makes every choice, with free means only. All steps are still made and kept, so that they can look at the script, the sketch or the storyboard afterwards and change any of it.
+
+Recommend the short way: brief with running order, sketch with style frames, board, film. "Quick" means 2, "a draft" means 3, "lazy", "you decide" or "no questions" means 4. **For 1, 2 and 4 the `motion-process` skill leads from here on** (type `showreel`): go to its step 1 without asking for the way again. The directions of part 1 below are offered there, as part of the brief, and its questions replace the ones in this file.
+
+If `motion-process` is not installed, offer only 3 and go on.
+
+**When a `process.json` lies in the project folder, way 1, 2 or 4 is under way.** Run the process script's `status`, then use this skill for its rules, not for its questions: the choice and the look at everything (parts 1 and 2) are the brief; the order (part 3) is the script; joins (part 4) are the sketch; card and labels (part 5) are the style frames. What is approved is not asked, offered or rewritten again. Times, words, order and pictures come from the approved `board.json`; here you decide how they move. A rule of this skill that an approved step breaks is named once, with a proposal; the person decides.
+
 ## 1. Let the person choose
 
 **Look first**, as far as you can without asking: the site, the folder of clips, the profile. Count the projects that are strong enough to stand alone; for someone who does one craft, count shots.
@@ -79,9 +94,12 @@ Most cuts are straight cuts, chosen well. Look at the last frame of one shot and
 
 - same place in the frame, or same direction of travel;
 - circle to circle, line to horizon, hand to cursor;
+- **the same thing in another project**: door to door, lamp to lamp, stairs to stairs, day to night. When several projects share a thing, make that the idea of the whole reel: it is then about this person and nobody else;
 - colour that spreads and becomes the next ground.
 
 Leave the work alone. No filters over it, no glitch or flash between shots, no re-timing that spoils the original easing. Do not crop out a client's credit.
+
+**Try the cut before the board.** With clips that exist, a rough cut on the beat takes minutes and says more than grey boxes. Make it from the list, look at four frames a second, then fill in the board from it.
 
 ## 5. Card and labels
 
@@ -94,7 +112,7 @@ Leave the work alone. No filters over it, no glitch or flash between shots, no r
 
 **An edit plan for another editor** is one table: number, start in the reel, file, in, out, what is seen, label, how it joins the next, sound. Add the music with its tempo, and a list of what is missing.
 
-In code, keep the list as data (`file, in, out, note`) and let one component play it, so the order can change without touching anything else. Keep each clip at its own frame rate and proportion; put clips that are not 16:9 on a ground taken from the clip, not on a blurred copy of it. Export one wide master, then a 15 to 20 second cut with only grade 1 shots for social media, rearranged and not simply cropped.
+In code, keep the list as data (`file, in, out, note`) and let one component play it, so the order can change without touching anything else. Keep each clip at its own frame rate and proportion; put clips that are not 16:9 on a ground taken from the clip, not on a blurred copy of it. A tall film fills the wide frame as three moments side by side, all three there from the first frame. If the projects kept their effects as a layer of their own, cut that layer with the same list as the picture: every sound then sits on its movement, and no old music comes with it. Export one wide master, then a 15 to 20 second cut with only grade 1 shots for social media, rearranged and not simply cropped.
 
 Set the cuts against the track: accents of the picture on accents of the music, most cuts on the beat, some deliberately off it.
 

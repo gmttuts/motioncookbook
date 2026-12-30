@@ -1,0 +1,1 @@
+An example, not a client: "ấm" is an invented tea house. Font: Be Vietnam Pro, Copyright 2021 The Be Vietnam Pro Project Authors (https://github.com/bettergui/BeVietnamPro), SIL Open Font License 1.1, https://openfontlicense.org.

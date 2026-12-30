@@ -1,0 +1,635 @@
+{
+ "brand": "ấm",
+ "title": "ấm, quảng cáo trà sen",
+ "message": "Trà ướp trong bông sen, để một đêm.",
+ "type": "advert",
+ "typeName": "Quảng cáo",
+ "style": "Cận cảnh sản phẩm",
+ "ui": "vi",
+ "language": "vi",
+ "ratio": "9:16",
+ "fps": 30,
+ "duration": 15,
+ "voice": {
+  "mode": "free",
+  "label": "Giọng nữ"
+ },
+ "stage": "brand",
+ "round": 1,
+ "theme": {
+  "bg": "#F5F0E3",
+  "ink": "#20372A",
+  "mute": "#77806F",
+  "accent": "#D4547A",
+  "on": "#FFFFFF",
+  "soft": "#E2DAC4",
+  "dark": "#1B2E23",
+  "deep": "#15261C",
+  "tea": "#C9A24B",
+  "petal": "#F0B3C4",
+  "blush": "#E58AA5",
+  "white": "#FFFFFF"
+ },
+ "fonts": {
+  "main": {
+   "family": "Be Vietnam Pro",
+   "file": "assets/BeVietnamPro-SemiBold.ttf",
+   "weight": 600
+  }
+ },
+ "scenes": [
+  {
+   "id": "drop",
+   "name": "Giọt sương",
+   "duration": 2,
+   "see": "Một giọt sương trên cánh sen, gần đến mức như một ngọn đồi",
+   "move": "Giọt nước lăn xuống, chậm rồi nhanh",
+   "voice": "",
+   "sound": "Im, một tiếng nước rơi",
+   "cut": {
+    "type": "zoom",
+    "how": "Giọt nước rơi, máy lùi theo nó"
+   },
+   "arrows": [
+    "M600 850V1180"
+   ],
+   "layers": [
+    {
+     "kind": "path",
+     "name": "Petal hill",
+     "d": "M0 1920V1180C260 760 760 640 1080 860V1920Z",
+     "fill": "accent"
+    },
+    {
+     "kind": "path",
+     "name": "Petal light",
+     "d": "M0 1330C300 930 720 830 1080 1010V860C760 640 260 760 0 1180Z",
+     "fill": "blush"
+    },
+    {
+     "kind": "group",
+     "name": "Drop",
+     "layers": [
+      {
+       "kind": "ellipse",
+       "name": "Drop body",
+       "x": 600,
+       "y": 690,
+       "rx": 120,
+       "fill": "white"
+      },
+      {
+       "kind": "ellipse",
+       "name": "Drop shade",
+       "x": 620,
+       "y": 714,
+       "rx": 92,
+       "fill": "soft"
+      },
+      {
+       "kind": "ellipse",
+       "name": "Drop light",
+       "x": 560,
+       "y": 645,
+       "rx": 26,
+       "fill": "white"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lotus",
+   "name": "Sen mở",
+   "duration": 3.5,
+   "see": "Bông sen nở ra trên nền xanh đậm",
+   "move": "Bảy cánh mở lần lượt, cánh giữa đứng yên",
+   "voice": "Trà sen, ướp trong bông sen.",
+   "sound": "Nhạc vào bằng một tiếng đàn tranh",
+   "cut": {
+    "type": "match",
+    "how": "Bông sen nhìn từ trên thành mặt chén tròn"
+   },
+   "arrows": [
+    "M300 760C200 820 150 900 140 990",
+    "M780 760C880 820 930 900 940 990"
+   ],
+   "layers": [
+    {
+     "kind": "rect",
+     "name": "Night",
+     "x": 0,
+     "y": 0,
+     "w": 1080,
+     "h": 1920,
+     "fill": "dark"
+    },
+    {
+     "kind": "group",
+     "name": "Lotus",
+     "layers": [
+      {
+       "kind": "path",
+       "name": "Outer petal 1",
+       "d": "M540.0 1240.0C379.1 1345.4 189.1 1284.0 98.4 1146.1C237.3 1057.0 435.9 1078.3 540.0 1240.0Z",
+       "fill": "petal"
+      },
+      {
+       "kind": "path",
+       "name": "Outer petal 2",
+       "d": "M540.0 1240.0C644.1 1078.3 842.7 1057.0 981.6 1146.1C890.9 1284.0 700.9 1345.4 540.0 1240.0Z",
+       "fill": "petal"
+      },
+      {
+       "kind": "path",
+       "name": "Outer petal 3",
+       "d": "M540.0 1240.0C349.2 1264.2 205.3 1125.7 184.2 962.0C348.1 942.9 517.3 1049.0 540.0 1240.0Z",
+       "fill": "petal"
+      },
+      {
+       "kind": "path",
+       "name": "Outer petal 4",
+       "d": "M540.0 1240.0C562.7 1049.0 731.9 942.9 895.8 962.0C874.7 1125.7 730.8 1264.2 540.0 1240.0Z",
+       "fill": "petal"
+      },
+      {
+       "kind": "path",
+       "name": "Inner petal 1",
+       "d": "M540.0 1240.0C346.5 1172.4 266.9 969.3 316.0 800.3C481.6 859.9 599.1 1043.7 540.0 1240.0Z",
+       "fill": "blush"
+      },
+      {
+       "kind": "path",
+       "name": "Inner petal 2",
+       "d": "M540.0 1240.0C480.9 1043.7 598.4 859.9 764.0 800.3C813.1 969.3 733.5 1172.4 540.0 1240.0Z",
+       "fill": "blush"
+      },
+      {
+       "kind": "path",
+       "name": "Front petal",
+       "d": "M540.0 1240.0C403.5 1101.4 424.0 898.1 540.0 778.0C656.0 898.1 676.5 1101.4 540.0 1240.0Z",
+       "fill": "accent"
+      }
+     ]
+    },
+    {
+     "kind": "text",
+     "name": "Line",
+     "x": 540,
+     "y": 1560,
+     "size": 104,
+     "text": [
+      "Ướp trong",
+      "bông sen"
+     ],
+     "fill": "white",
+     "align": "center",
+     "tracking": -0.02,
+     "leading": 1.25
+    }
+   ]
+  },
+  {
+   "id": "pour",
+   "name": "Rót trà",
+   "duration": 2.5,
+   "see": "Mặt chén nhìn từ trên xuống, dòng trà rót vào giữa",
+   "move": "Vòng sóng lan ra tới miệng chén",
+   "voice": "Để một đêm.",
+   "sound": "Tiếng nước rót",
+   "cut": {
+    "type": "camera",
+    "how": "Máy hạ xuống ngang miệng chén"
+   },
+   "arrows": [
+    "M960 520L800 730"
+   ],
+   "layers": [
+    {
+     "kind": "ellipse",
+     "name": "Saucer",
+     "x": 540,
+     "y": 900,
+     "rx": 500,
+     "fill": "soft"
+    },
+    {
+     "kind": "ellipse",
+     "name": "Cup from above",
+     "x": 540,
+     "y": 900,
+     "rx": 410,
+     "fill": "ink"
+    },
+    {
+     "kind": "ellipse",
+     "name": "Tea surface",
+     "x": 540,
+     "y": 900,
+     "rx": 360,
+     "fill": "tea"
+    },
+    {
+     "kind": "ellipse",
+     "name": "Ripple 1",
+     "x": 540,
+     "y": 900,
+     "rx": 250,
+     "stroke": "white",
+     "strokeWidth": 10,
+     "opacity": 0.5
+    },
+    {
+     "kind": "ellipse",
+     "name": "Ripple 2",
+     "x": 540,
+     "y": 900,
+     "rx": 150,
+     "stroke": "white",
+     "strokeWidth": 10,
+     "opacity": 0.75
+    },
+    {
+     "kind": "path",
+     "name": "Pour",
+     "d": "M900 420L540 900",
+     "stroke": "white",
+     "strokeWidth": 54
+    }
+   ]
+  },
+  {
+   "id": "cup",
+   "name": "Chén trà",
+   "duration": 2.5,
+   "see": "Chén trà nhìn ngang, khói bay lên",
+   "move": "Khói uốn nhẹ, chén đứng yên",
+   "voice": "Sáng ra, pha một ấm.",
+   "sound": "Nhạc nhỏ lại",
+   "cut": {
+    "type": "push",
+    "how": "Khói kéo màn hình lên"
+   },
+   "arrows": [
+    "M760 860V620"
+   ],
+   "layers": [
+    {
+     "kind": "rect",
+     "name": "Table",
+     "x": 0,
+     "y": 1330,
+     "w": 1080,
+     "h": 590,
+     "fill": "soft"
+    },
+    {
+     "kind": "path",
+     "name": "Steam 1",
+     "d": "M440 930C370 840 510 760 440 660",
+     "stroke": "mute",
+     "strokeWidth": 14
+    },
+    {
+     "kind": "path",
+     "name": "Steam 2",
+     "d": "M540 900C470 810 610 730 540 630",
+     "stroke": "mute",
+     "strokeWidth": 14
+    },
+    {
+     "kind": "path",
+     "name": "Steam 3",
+     "d": "M640 930C570 840 710 760 640 660",
+     "stroke": "mute",
+     "strokeWidth": 14
+    },
+    {
+     "kind": "group",
+     "name": "Cup",
+     "layers": [
+      {
+       "kind": "path",
+       "name": "Bowl",
+       "d": "M-250 0C-250 210 -120 300 0 300C120 300 250 210 250 0Z",
+       "fill": "ink"
+      },
+      {
+       "kind": "path",
+       "name": "Shade",
+       "d": "M120 0C120 160 60 260 0 300C120 300 250 210 250 0Z",
+       "fill": "deep"
+      },
+      {
+       "kind": "ellipse",
+       "name": "Rim",
+       "x": 0,
+       "y": 0,
+       "rx": 250,
+       "fill": "ink",
+       "ry": 52
+      },
+      {
+       "kind": "ellipse",
+       "name": "Tea",
+       "x": 0,
+       "y": 4,
+       "rx": 222,
+       "fill": "tea",
+       "ry": 38
+      },
+      {
+       "kind": "rect",
+       "name": "Foot",
+       "x": -90,
+       "y": 290,
+       "w": 180,
+       "h": 34,
+       "fill": "ink",
+       "radius": 8
+      }
+     ],
+     "at": [
+      540,
+      1010
+     ],
+     "scale": 1.25
+    }
+   ]
+  },
+  {
+   "id": "pack",
+   "name": "Hộp và chén",
+   "duration": 1.5,
+   "see": "Hộp trà và chén đứng cạnh nhau, đủ cả",
+   "move": "Hộp trượt vào, chạm nhẹ vào chén",
+   "voice": "",
+   "sound": "Một tiếng gỗ",
+   "cut": {
+    "type": "match",
+    "how": "Hình tròn trên hộp bay lên thành nền tên"
+   },
+   "arrows": [],
+   "layers": [
+    {
+     "kind": "rect",
+     "name": "Table",
+     "x": 0,
+     "y": 1330,
+     "w": 1080,
+     "h": 590,
+     "fill": "soft"
+    },
+    {
+     "kind": "group",
+     "name": "Box",
+     "layers": [
+      {
+       "kind": "rect",
+       "name": "Box front",
+       "x": 180,
+       "y": 640,
+       "w": 430,
+       "h": 730,
+       "fill": "dark",
+       "radius": 14
+      },
+      {
+       "kind": "group",
+       "name": "Window",
+       "layers": [
+        {
+         "kind": "rect",
+         "name": "Window ground",
+         "x": 235,
+         "y": 720,
+         "w": 320,
+         "h": 320,
+         "fill": "accent"
+        },
+        {
+         "kind": "group",
+         "name": "Lotus",
+         "layers": [
+          {
+           "kind": "path",
+           "name": "Outer petal 1",
+           "d": "M395.0 1010.0C315.3 1062.2 221.2 1031.8 176.3 963.5C245.1 919.4 343.4 929.9 395.0 1010.0Z",
+           "fill": "petal"
+          },
+          {
+           "kind": "path",
+           "name": "Outer petal 2",
+           "d": "M395.0 1010.0C446.6 929.9 544.9 919.4 613.7 963.5C568.8 1031.8 474.7 1062.2 395.0 1010.0Z",
+           "fill": "petal"
+          },
+          {
+           "kind": "path",
+           "name": "Outer petal 3",
+           "d": "M395.0 1010.0C300.5 1022.0 229.2 953.4 218.8 872.3C300.0 862.9 383.8 915.4 395.0 1010.0Z",
+           "fill": "petal"
+          },
+          {
+           "kind": "path",
+           "name": "Outer petal 4",
+           "d": "M395.0 1010.0C406.2 915.4 490.0 862.9 571.2 872.3C560.8 953.4 489.5 1022.0 395.0 1010.0Z",
+           "fill": "petal"
+          },
+          {
+           "kind": "path",
+           "name": "Inner petal 1",
+           "d": "M395.0 1010.0C299.2 976.5 259.7 875.9 284.0 792.2C366.1 821.8 424.3 912.8 395.0 1010.0Z",
+           "fill": "blush"
+          },
+          {
+           "kind": "path",
+           "name": "Inner petal 2",
+           "d": "M395.0 1010.0C365.7 912.8 423.9 821.8 506.0 792.2C530.3 875.9 490.8 976.5 395.0 1010.0Z",
+           "fill": "blush"
+          },
+          {
+           "kind": "path",
+           "name": "Front petal",
+           "d": "M395.0 1010.0C327.4 941.4 337.5 840.7 395.0 781.2C452.5 840.7 462.6 941.4 395.0 1010.0Z",
+           "fill": "accent"
+          }
+         ]
+        }
+       ],
+       "clip": [
+        235,
+        720,
+        320,
+        320,
+        160
+       ]
+      },
+      {
+       "kind": "text",
+       "name": "Box name",
+       "x": 395,
+       "y": 1190,
+       "size": 120,
+       "text": "ấm",
+       "fill": "white",
+       "align": "center",
+       "tracking": -0.02,
+       "leading": 1.25,
+       "decor": true
+      },
+      {
+       "kind": "text",
+       "name": "Box line",
+       "x": 395,
+       "y": 1270,
+       "size": 40,
+       "text": "trà sen",
+       "fill": "white",
+       "align": "center",
+       "tracking": -0.02,
+       "leading": 1.25,
+       "decor": true
+      }
+     ]
+    },
+    {
+     "kind": "group",
+     "name": "Tag",
+     "layers": [
+      {
+       "kind": "rect",
+       "name": "Tag ground",
+       "x": 480,
+       "y": 570,
+       "w": 300,
+       "h": 110,
+       "fill": "accent",
+       "radius": 55
+      },
+      {
+       "kind": "text",
+       "name": "Tag words",
+       "x": 630,
+       "y": 642,
+       "size": 48,
+       "text": "100 g",
+       "fill": "white",
+       "align": "center",
+       "tracking": -0.02,
+       "leading": 1.25
+      }
+     ],
+     "rotate": -9
+    },
+    {
+     "kind": "group",
+     "name": "Cup",
+     "layers": [
+      {
+       "kind": "path",
+       "name": "Bowl",
+       "d": "M-250 0C-250 210 -120 300 0 300C120 300 250 210 250 0Z",
+       "fill": "ink"
+      },
+      {
+       "kind": "path",
+       "name": "Shade",
+       "d": "M120 0C120 160 60 260 0 300C120 300 250 210 250 0Z",
+       "fill": "deep"
+      },
+      {
+       "kind": "ellipse",
+       "name": "Rim",
+       "x": 0,
+       "y": 0,
+       "rx": 250,
+       "fill": "ink",
+       "ry": 52
+      },
+      {
+       "kind": "ellipse",
+       "name": "Tea",
+       "x": 0,
+       "y": 4,
+       "rx": 222,
+       "fill": "tea",
+       "ry": 38
+      },
+      {
+       "kind": "rect",
+       "name": "Foot",
+       "x": -90,
+       "y": 290,
+       "w": 180,
+       "h": 34,
+       "fill": "ink",
+       "radius": 8
+      }
+     ],
+     "at": [
+      770,
+      1120
+     ],
+     "scale": 0.82
+    }
+   ]
+  },
+  {
+   "id": "name",
+   "name": "Tên và nơi mua",
+   "duration": 3,
+   "see": "Tên ấm trong vòng tròn, địa chỉ bên dưới",
+   "move": "Tên hiện bằng một nhịp, rồi đứng yên hai giây",
+   "voice": "ấm. Trà sen.",
+   "sound": "Nốt cuối ngân",
+   "cut": null,
+   "arrows": [],
+   "layers": [
+    {
+     "kind": "ellipse",
+     "name": "Moon",
+     "x": 540,
+     "y": 800,
+     "rx": 330,
+     "fill": "accent"
+    },
+    {
+     "kind": "text",
+     "name": "Name",
+     "x": 540,
+     "y": 880,
+     "size": 300,
+     "text": "ấm",
+     "fill": "white",
+     "align": "center",
+     "tracking": -0.02,
+     "leading": 1.25
+    },
+    {
+     "kind": "text",
+     "name": "What",
+     "x": 540,
+     "y": 1330,
+     "size": 96,
+     "text": "Trà sen",
+     "fill": "ink",
+     "align": "center",
+     "tracking": -0.02,
+     "leading": 1.25
+    },
+    {
+     "kind": "text",
+     "name": "Where",
+     "x": 540,
+     "y": 1440,
+     "size": 56,
+     "text": "[địa chỉ cửa hàng]",
+     "fill": "mute",
+     "align": "center",
+     "tracking": -0.02,
+     "leading": 1.25
+    }
+   ]
+  }
+ ]
+}

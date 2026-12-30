@@ -10,6 +10,21 @@ An explainer has done its job when the viewer, without having seen the product, 
 
 Read `references/craft.md` before designing scenes. `references/study.md` says where the rules come from and what they cannot tell you.
 
+## Step by step, or straight to a draft
+
+Unless the request already says which, ask this in your first message:
+
+1. **Step by step:** brief, script, sketch, style frames, storyboard, animation, sound. Each is approved before the next, and the person may bring any of them.
+2. **The short way:** the same in four stops: brief with script, sketch with style frames, storyboard, film.
+3. **Straight to a draft:** the parts below, with only their own questions.
+4. **Lazy mode:** Claude makes every choice, with free means only. All steps are still made and kept, so that they can look at the script, the sketch or the storyboard afterwards and change any of it.
+
+Recommend step by step for a client, a new brand or a film over 15 s. "Quick" means 2, "a draft" means 3, "lazy", "you decide" or "no questions" means 4. **For 1, 2 and 4 the `motion-process` skill leads from here on** (type `saas`): go to its step 1 without asking for the way again. The directions of part 1 below are offered there, as part of the brief, and its questions replace the ones in this file.
+
+If `motion-process` is not installed, offer only 3 and go on.
+
+**When a `process.json` lies in the project folder, way 1, 2 or 4 is under way.** Run the process script's `status`, then use this skill for its rules, not for its questions: the task and the mechanism (parts 1 and 2) are the brief and the script; its body (part 3) is the sketch; one rebuilt screen (part 5) is a style frame. What is approved is not asked, offered or rewritten again. Times, words, order and pictures come from the approved `board.json`; here you decide how they move. A rule of this skill that an approved step breaks is named once, with a proposal; the person decides.
+
 ## 1. Look, let the person choose, then use the product
 
 **Look at the product first**, as far as you can without asking: the link, the screens, the repository, the documentation. Find out what it does and which moment shows it best. No link is needed: screenshots in the right order, a design file or a recording will do. If you were given only a name, ask for something to look at. If the software is not built yet, say so and offer H of launch-video (an idea, not built yet), or, when they must explain how it would work, D of this skill with every drawn screen marked as part 13 of `references/craft.md` says.

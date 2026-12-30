@@ -76,7 +76,7 @@ How to get there, when the film has music *(from use)*:
 2. Look for a track that comes in versions with and without drums. Open without, bring the drums in with the main turn.
 3. One short silence, about half a second, just before that turn. Use it once.
 4. Place each effect so that its loudest moment falls one frame after the picture. For a movement that repeats, take turns between several sounds.
-5. Aim for -16 to -14 LUFS with the peak at -1 dB or lower: `ffmpeg -hide_banner -nostats -i film.mp4 -af ebur128=peak=true:framelog=quiet -f null -`.
+5. Peaks of the layers: voice -1 to -2 dB, effects -6 to -10 (high sounds such as bells near -10, low ones near -6, long ones lower), music -14 to -20 under a voice. **Without a voice the music leads: -8 to -12**, and the effects, -6 to -12, stay behind it in loudness. Then the whole mix, never one layer, goes to -16 to -14 LUFS with its true peak at -1 dB or lower: `ffmpeg -hide_banner -nostats -i film.mp4 -af ebur128=peak=true:framelog=quiet -f null -`.
 6. Music and sounds need an open licence or one the person has paid for. Measured is not heard: if nobody has listened, say so.
 
 ## 8. The ending
@@ -97,6 +97,7 @@ These were common in the lowest-rated films, or repeated from film to film until
 - One giant word per cut that only names what motion is: MOTION, RHYTHM, TIMING.
 - Invented dashboards, invented customers, invented numbers.
 - Fading to black before the last line has been read.
+- Screens made of outlines and grey bars, flat clip-art objects, everything middle-sized on white: it looks like a cartoon of a product. Real words and numbers, two to four times their size, cut by the edge, with light and depth. With the `storyboard` skill installed, its `visual.md` says how such frames are built, and its `looks.md` holds 70 looks to choose from.
 
 ## 10. A space full of pictures *(from use)*
 

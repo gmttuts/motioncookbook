@@ -10,6 +10,21 @@ A knowledge film has done its job when the viewer can answer the question for so
 
 Read `references/craft.md` before designing scenes. `references/study.md` says where the rules come from and what they cannot tell you.
 
+## Step by step, or straight to a draft
+
+Unless the request already says which, ask this in your first message:
+
+1. **Step by step:** brief, script, sketch, style frames, storyboard, animation, sound. Each is approved before the next, and the person may bring any of them.
+2. **The short way:** the same in four stops: brief with script, sketch with style frames, storyboard, film.
+3. **Straight to a draft:** the parts below, with only their own questions.
+4. **Lazy mode:** Claude makes every choice, with free means only. All steps are still made and kept, so that they can look at the script, the sketch or the storyboard afterwards and change any of it.
+
+Recommend step by step, above all when somebody qualified has to approve the text. "Quick" means 2, "a draft" means 3, "lazy", "you decide" or "no questions" means 4. **For 1, 2 and 4 the `motion-process` skill leads from here on** (type `knowledge`): go to its step 1 without asking for the way again. The directions of part 1 below are offered there, as part of the brief, and its questions replace the ones in this file.
+
+If `motion-process` is not installed, offer only 3 and go on.
+
+**When a `process.json` lies in the project folder, way 1, 2 or 4 is under way.** Run the process script's `status`, then use this skill for its rules, not for its questions: question and facts (parts 1 and 2) are the brief; turn and script (parts 3 and 6) are the script; world and colour (parts 4 and 5) are the style frames; the drawn cause (part 7) is the sketch and the board. What is approved is not asked, offered or rewritten again. Times, words, order and pictures come from the approved `board.json`; here you decide how they move. A rule of this skill that an approved step breaks is named once, with a proposal; the person decides.
+
 ## 1. Let the person choose the question
 
 ### Offer the directions that fit
@@ -96,7 +111,7 @@ Then choose the **subject that stays**: the bottle, the code, the pill, the bloc
 
 ## 5. Give colour a job
 
-Decide before drawing, and write it in `SCRIPT.md`:
+Decide before drawing, and write it in `SCRIPT.md` (step by step or in lazy mode: with the style frames, step 4):
 
 - **One colour for one meaning, all the way through.** Heat is orange: the bottle, the chain and the words turn orange when they are heated and blue when they cool. One kind of learning is blue, another is red, and so is its ground.
 - **The thing to follow has the only bright colour** in a quiet picture.

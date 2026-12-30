@@ -10,6 +10,21 @@ A logo animation is one idea that ends as the logo. If another company's logo co
 
 Read parts 1, 2, 6, 9 and 11 of `references/craft.md` before designing; the other parts are about longer films. `references/study.md` says where the rules come from and what they cannot tell you.
 
+## Step by step, or straight to a draft
+
+Unless the request already says which, ask this in your first message:
+
+1. **Step by step:** brief, script, sketch, style frames, storyboard, animation, sound. Each is approved before the next, and the person may bring any of them.
+2. **The short way:** the same in four stops: brief with script, sketch with style frames, storyboard, film.
+3. **Straight to a draft:** the parts below, with only their own questions.
+4. **Lazy mode:** Claude makes every choice, with free means only. All steps are still made and kept, so that they can look at the script, the sketch or the storyboard afterwards and change any of it.
+
+Recommend the short way: brief with idea, sketch with style frames, board, film. "Quick" means 2, "a draft" means 3, "lazy", "you decide" or "no questions" means 4. **For 1, 2 and 4 the `motion-process` skill leads from here on** (type `logo`): go to its step 1 without asking for the way again. The directions of part 1 below are offered there, as part of the brief, and its questions replace the ones in this file.
+
+If `motion-process` is not installed, offer only 3 and go on.
+
+**When a `process.json` lies in the project folder, way 1, 2 or 4 is under way.** Run the process script's `status`, then use this skill for its rules, not for its questions: the job and the mark (parts 1 and 2) are the brief; the idea (part 3) is the script and the sketch; the order of building (part 4) is the board. What is approved is not asked, offered or rewritten again. Times, words, order and pictures come from the approved `board.json`; here you decide how they move. A rule of this skill that an approved step breaks is named once, with a proposal; the person decides.
+
 ## 1. What is it for?
 
 Ask this before anything else: the job decides the length, the structure and the files. Look first, as far as you can without asking (the logo file, the site, the app).
@@ -43,13 +58,13 @@ A film that also shows posters, packs and screens is brand-motion.
 
 ## 2. Read the mark
 
-Write `MARK.md` before any idea:
+Write `MARK.md` before any idea. With the storyboard skill installed, `storyboard.mjs mark logo.svg` measures colours, pieces, twins, openings, edges and grounds, draws them on a sheet and begins the file; what it is a picture of only an eye can say.
 
 - **Parts.** Strokes, dots, gaps, cuts, angles, repeated units. Name each one and give it an id in the SVG.
 - **Construction.** One line? Blocks on a grid? Circles that overlap? A letter turned over? A picture of something?
 - **What it is of.** An animal, a tool, a letter, a place. What does that thing do in life?
 - **The one part** people would draw if asked to draw it from memory.
-- **Accidental pictures.** Two dots and a curve are a face. A counter is a window, a mouth, a wheel. An accent is a roof, an eyebrow, a flame. Three bars are a menu button, a ring with a gap is a loader: next to an interface, make sure that nobody tries to press it.
+- **Accidental pictures.** Two dots and a curve are a face. A counter is a window, a mouth, a wheel. An accent is a roof, an eyebrow, a flame. Three bars are a menu button, a ring with a gap is a loader: next to an interface, make sure that nobody tries to press it. Look again once matter and thickness are chosen: two flat neighbours in warm colours can turn into a pill.
 - **What must not change.** Proportions, spacing, colours, the gap between symbol and name.
 
 ## 3. Let the construction choose the movement
@@ -108,6 +123,8 @@ An empty first frame is a poster of nothing. Show something by frame 3.
 - Playful brand: one overshoot of 3 to 8 %. Precise brand: stop dead with a long ease-out. Never a second bounce.
 - The name follows the symbol by 9 to 24 frames at 30 fps, and comes out of what the symbol just did.
 - Then **nothing moves for 1.2 to 2 s**. No shine, no drifting camera.
+
+- **From a solid thing to the flat file:** camera straight on, thickness to nothing, the light spreads until every part has its plain colour, then the original file takes over in the same place. Compare the last solid frame with the file laid over it.
 
 ### Names with diacritics
 
