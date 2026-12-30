@@ -46,6 +46,8 @@ Shares for all: the situation 10–15 %, why it is hard 0–15 %, the mechanism 
 - One colour means one thing all the way through.
 - No setup, no sign-in, no settings, unless that is the subject.
 
+**So that it is not one window from start to finish:** the `saas-explainer` skill lists openings, joins between steps and endings with their causes in its `moments.md`. Give each way of telling its own numbers from there, and write every join as "A becomes B because ...".
+
 ## Check
 
 After the frames alone: can someone say what goes in, what happens to it, and what comes out?

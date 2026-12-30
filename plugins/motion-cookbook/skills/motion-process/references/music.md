@@ -29,7 +29,7 @@ Offer three kinds from the table, the first one recommended, each in words that 
 > 3. **Made by Claude, in code.** Free, no licence. Good for effects, a sound mark, a quiet pulse; thin as music for a whole film.
 > 4. **Something else:** your own file, a tool on your computer, a composer, or no music.
 
-Recommend 2 for paid adverts on television, for clients who ask for papers, and when a well-known sound is wanted; 3 for a logo; 1 for the rest. **Effects are asked apart:** made by Claude is the recommendation there, because each one sits exactly on its movement.
+Recommend 2 for paid adverts on television, for clients who ask for papers, and when a well-known sound is wanted; 3 for a logo; 1 for the rest. **Effects are asked apart:** made by Claude is the recommendation there, because each one sits exactly on its movement; SFX Kit is one of the other choices.
 
 ## 3. Where to find which kind
 

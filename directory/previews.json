@@ -1431,6 +1431,14 @@
   "credit": "scenes.design",
   "fetched": "2026-12-19"
  },
+ "sfx-kit": {
+  "file": "sfx-kit.webp",
+  "source": "repo-demo",
+  "from": "https://github.com/wyzowl/sfx-kit/tree/92780e7ab0cdfb557497a988089c47f46e8c7412/sounds",
+  "credit": "github.com/wyzowl/sfx-kit",
+  "fetched": "2026-12-31",
+  "note": "Drawn by us from six of the kit's own sounds (CC0)"
+ },
  "shader-skills-gokayfem": {
   "file": "shader-skills-gokayfem.webp",
   "source": "repo-demo",

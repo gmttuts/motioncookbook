@@ -23,6 +23,8 @@ Recommend step by step for a client, a new brand or a film over 15 s. "Quick" me
 
 If `motion-process` is not installed, offer only 3 and go on.
 
+**Does a scene need somebody** (a person, mascot, animal, hands, a thing with legs)? Load the `2d-animation` skill for that scene: it asks which kind of character and where the drawing comes from, and makes it act. This film keeps leading. Use a character only when it causes something in the picture. Not installed: say so, and draw at most a hand or a simple object.
+
 **When a `process.json` lies in the project folder, way 1, 2 or 4 is under way.** Run the process script's `status`, then use this skill for its rules, not for its questions: the task and the mechanism (parts 1 and 2) are the brief and the script; its body (part 3) is the sketch; one rebuilt screen (part 5) is a style frame. What is approved is not asked, offered or rewritten again. Times, words, order and pictures come from the approved `board.json`; here you decide how they move. A rule of this skill that an approved step breaks is named once, with a proposal; the person decides.
 
 ## 1. Look, let the person choose, then use the product
@@ -92,7 +94,9 @@ Choose one picture that can hold every step and change in front of the viewer:
 
 The body appears early, stays through the middle and gives the ending. The study's strong explainers were carried by a diagram, a character or a place far more often than the weak ones, which were mostly carried by the screen itself.
 
-Offer the person two or three bodies with one line each on the start, the middle and the end. Recommend one. Skip this stop if they asked for no questions.
+**Read `references/moments.md` first:** 12 openings, 16 ways a screen acts and becomes the next step, 12 endings, each with its cause.
+
+Offer the person two or three bodies with one line each on the start, the middle and the end. They share no opening, no main device and no ending. Three things are not among them: the program already running in one whole window from start to finish; claim, row of separate cards, logo; and a typed prompt more than once. If people must be able to repeat the steps, take only the joins that file allows for it. Recommend one. Skip this stop if they asked for no questions.
 
 ## 4. Write the script
 

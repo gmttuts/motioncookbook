@@ -21,9 +21,9 @@ Each step decides one thing, while changing it is still cheap. The person approv
 
 This is for motion design. A cartoon with acting characters needs character design, a voice cast and key poses: say so when that is what they want.
 
-It needs the `storyboard` skill for steps 3 to 5 and one film skill for the craft: launch-video, saas-explainer, knowledge-explainer, showreel, logo-animation, brand-motion, advert-video or title-sequence. If one is missing, say which, and work from `references/by-film.md`.
+It needs the `storyboard` skill for steps 3 to 5 and one film skill for the craft: launch-video, saas-explainer, knowledge-explainer, showreel, logo-animation, brand-motion, advert-video, title-sequence or 2d-animation. A scene of any film that needs a character calls `2d-animation` as well. If one is missing, say which, and work from `references/by-film.md`.
 
-**The kind of film comes first.** Not clear from the request: ask *What do you want to make?* and name all eight (launch film, software explainer, knowledge film, showreel, logo animation, brand film, advert, title or opener), with the one you would take. Then load that film skill: its parts belong to the steps as the last table of `references/by-film.md` says.
+**The kind of film comes first.** Not clear from the request: ask *What do you want to make?* and name all nine (launch film, software explainer, knowledge film, showreel, logo animation, brand film, advert, title or opener, 2D animation), with the one you would take. Then load that film skill: its parts belong to the steps as the last table of `references/by-film.md` says.
 
 ## Rules of the approvals
 
@@ -114,6 +114,8 @@ The first answer holds for the rest of the film: the style frames choose the loo
 
 Then: *How should it be shown?* Show that many ways with their eyes, not in words: storyboard skill, part 3 and its `ways.md`, with `"sketch": true` in `styles.json`, so that the frames are grey. They may bring a drawing or a film they like: say what you take from it (order, distance, rhythm) and never copy its pictures.
 
+**The ways must also begin, join and end differently.** When the film skill of this kind is installed, its `moments.md` (for a logo `resolves.md`) names the default of the kind and many other ways with their causes. No two sketches share an ending, and none is the default.
+
 **Each way shows the whole film**, every scene with its length and one line on what is seen, not three samples. The chosen one becomes the board (`storyboard.mjs take styles.json <n>`) and is worked out: storyboard skill, part 4. Ask by scene number: *Keep going with this sketch, or change something?* 
 
 **Three answers at the sketches, the style frames and the storyboard, every time one of them is shown:** *1. approve, or choose a number · 2. tell me what to change · 3. **change the design yourself**, I open it in Claude's Design.* With buttons, the third is one of them. When they choose it: open it, give the link, wait for their "done", bring their edits home, then go on. Rules: storyboard skill, "Three answers" in part 4; how: its `claude-canvas.md`.
@@ -172,7 +174,7 @@ Always in this order.
 
 1. **The kind of music.** Offer three that fit this film, one recommended with a reason (table in `references/music.md`): *"For a launch I suggest light electronic, around 118 beats: it builds towards the reveal."*
 2. **Where the music comes from:** a **free library** (recommended to begin with), a **paid library or service**, **made by Claude** in code (for a sound mark or a quiet pulse; thin for a whole film), or **something else**: their own file, a tool on their computer, a composer, none.
-3. **Where the effects come from:** **made by Claude** (recommended: exactly on the movement, no licence), the effects that HyperFrames and Remotion bring, a library, a service, or none.
+3. **Where the effects come from:** **made by Claude** (recommended: exactly on the movement, no licence), **SFX Kit** (320 finished effects, free, fetched one by one: `references/sfx.md`), the effects that HyperFrames and Remotion bring, a library, a service, or none.
 
 The voice is usually settled since the brief; if not, ask for it here. Make, download and call nothing before the answer. Let them hear three or four tracks on their own film before anything is downloaded. The questions, the tools and the licences: `references/music.md` and `references/sound.md`.
 

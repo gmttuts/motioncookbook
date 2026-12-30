@@ -246,7 +246,7 @@ for (const x of entries) {
   if (z.status !== 0) throw new Error(`zip starter: ${z.stderr}`);
   rmSync(st, { recursive: true, force: true });
 }
-// The eight film skills, the process and the storyboard skill, one folder per zip, for people whose assistant takes an uploaded skill.
+// The nine film skills, the process and the storyboard skill, one folder per zip, for people whose assistant takes an uploaded skill.
 mkdirSync(join(OUT, "dl", "skills"), { recursive: true });
 for (const { id, dir } of [...filmSkills(true), ...PROCESS_SKILLS.map((id) => ({ id, dir: join(ROOT, "plugins/motion-cookbook/skills", id) }))]) {
   const z = spawnSync("zip", ["-qrX", join(OUT, "dl", "skills", `${id}.zip`), id], { cwd: dirname(dir) });

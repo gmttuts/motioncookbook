@@ -38,6 +38,8 @@ What somebody can do, shown so that others want to work with them. The work is r
 - Labels only if wanted: one small style, one place, long enough to read.
 - Contact held for 3 s.
 
+**So that it is not title card, clips, name on black:** the `showreel` skill lists openings, joins between jobs and endings with their causes in its `moments.md`. Give each way of telling its own join from there.
+
 ## Check
 
 Put another name at the end. Is it still true? Then the reel says too little about these people.

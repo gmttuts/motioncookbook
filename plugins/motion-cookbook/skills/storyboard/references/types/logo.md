@@ -27,19 +27,23 @@ For a bank, an insurer or a law firm start with the first two.
 |---|---|---|
 | Before | 5–10 % | The ground and the one thing that will act |
 | Getting ready | 10 % | A small movement the other way |
-| The act, two to four frames | 35–45 % | Large: a part fills the frame |
-| Landing | 8 % | A little too far, then right |
-| Name | 10 % | Arrives by the same act, not by a fade |
-| Rest | 30–40 %, at least 1.5 s | The original file, unchanged, nothing moving |
+| The burst, one or two frames | 5–8 % | The fastest moment: something large crosses the picture, the ground changes behind it |
+| The consequences, two to four frames | 25–35 % | What the burst sets off, each caused by the one before; three to five things alive |
+| Landing | 10–15 % | A long tail into the exact place |
+| Name | overlaps the landing | Comes out of the act, not by a fade |
+| Rest | 30–40 %, at least 1.5 s | The original file, unchanged; shape and place hold |
 
 - `cut.type` is `morph` for all of them. `move` says what travels from this state to the next, and how fast.
 - Between states, draw the frame that explains the trick: the moment where it is half one thing and half the other.
-- The ground may change once, at the peak, from the point where it happens.
+- The ground may change once, inside the burst, hidden by what crosses the picture.
+- Say for each state what is nearest to the lens, where the light comes from and how large the mark is: near, whole, small. A board in one plane and one size becomes a flat film.
+- With the `logo-animation` skill installed, its `motion.md` has the curves, the followers and the ways to depth. Offer ways of telling that differ in space (flat, deep, rich) and try the big move in grey before the look is chosen.
 - Draw the last frame first: the exact file, at its final size. Then go backwards.
 
 ## On every logo board
 
-- One act. No second trick after it.
+- One act and what it causes. No trick that nothing caused.
+- The ways of telling also differ in how the logo becomes complete: the symbol comes last, the camera pulls back out of a letter, a last piece closes it, the frame shrinks into the mark, the ground leaves. Not three times "symbol moves left, name comes out to the right". The `logo-animation` skill lists thirty-four in its `resolves.md`.
 - Proportions, colours and the space between symbol and name are those of the file.
 - Accidental pictures: does any state look like a face, a play button, a loading ring?
 - It still works in one colour, small, and without sound.

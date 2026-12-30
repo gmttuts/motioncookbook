@@ -23,6 +23,8 @@ Recommend step by step for a client, a new brand or a film over 15 s. "Quick" me
 
 If `motion-process` is not installed, offer only 3 and go on.
 
+**Does a scene need somebody** (a person, mascot, animal, hands, a thing with legs)? Load the `2d-animation` skill for that scene: it asks which kind of character and where the drawing comes from, and makes it act. This film keeps leading. Use a character only when it causes something in the picture. Not installed: say so, and draw at most a hand or a simple object.
+
 **When a `process.json` lies in the project folder, way 1, 2 or 4 is under way.** Run the process script's `status`, then use this skill for its rules, not for its questions: parts 1 to 3 are the brief; the three ideas (part 4) are the sketch. What is approved is not asked, offered or rewritten again. Times, words, order and pictures come from the approved `board.json`; here you decide how they move. A rule of this skill that an approved step breaks is named once, with a proposal; the person decides.
 
 ## 1. Look, let the person choose, then collect
@@ -101,7 +103,9 @@ How the logo itself moves: follow the `logo-animation` skill if it is installed.
 
 ## 4. Offer three ideas
 
-After the direction is chosen, offer three ideas that differ in what leads or how it is told, not in their colours. One line each on the start, the middle and the end. Recommend one. Where an idea depends on something you were not told (the reason for a change, a real story), say so in the idea. Without questions, choose one yourself and go on.
+**Read `references/moments.md` first:** 16 rules that can carry the middle of a brand film, 12 openings, 14 endings, each with its cause.
+
+After the direction is chosen, offer three ideas that differ in what leads or how it is told, not in their colours. **Each has its own rule (its B number), said in one sentence ("X never ...");** opening and ending follow from that rule. "Logo, tour of swatches and mock-ups, small centred logo on a plain ground" is not one of the three; its ending alone closes about half of the strong films we looked at, so watch that most. One line each on the start, the middle and the end. Recommend one. Where an idea depends on something you were not told (the reason for a change, a real story), say so in the idea. Without questions, choose one yourself and go on.
 
 **A shape worth knowing: one form, many meanings.** A voice or a short text speaks, and one simple form (a ball, a cube, a line) becomes a picture for each sentence, then the mark. Nine films of the study worked this way and most were rated strong. It suits C and E, and B2B brands with nothing to film. Rules: the form never leaves the frame; each picture says something the sentence does not; about ten to fifteen pictures a minute; one palette; the last form *is* a part of the mark. Without a voice the sentences must be on screen, or nobody will know what the pictures mean; then make it six to eight sentences with one picture each.
 

@@ -42,6 +42,8 @@ For something people can buy or use already. One thing, one reason, one thing to
 - The picture is a claim too: portion, colour and room as people will find them.
 - One thing to do. Address, telephone number or shop, held for 2 to 3 s.
 
+**So that it is not the product turning in the dark:** the `advert-video` skill lists openings, devices and endings with their causes in its `moments.md`. Give each way of telling its own numbers from there, and let the end be planted in the opening.
+
 ## Check
 
 After one look: what is it, why would I want it, where do I get it? For an offer also: until when?

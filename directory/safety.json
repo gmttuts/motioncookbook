@@ -1684,6 +1684,12 @@
    "checked": "2026-12-27",
    "commit": "0790b19424427ad975cdb3f4e6a89119476762c9",
    "note": "Scanned in full; instructions, hooks and installers read or searched. Nothing harmful found."
+  },
+  "wyzowl/sfx-kit": {
+   "grade": "ok",
+   "checked": "2026-12-31",
+   "commit": "92780e7ab0cdfb557497a988089c47f46e8c7412",
+   "note": "Only sounds, data and documents: no scripts, hooks or installers. Guide, licence and data read by hand; the sounds we fetched match the checksums in the list."
   }
  },
  "removed": {

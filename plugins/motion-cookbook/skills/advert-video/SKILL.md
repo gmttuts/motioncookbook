@@ -23,6 +23,8 @@ Recommend step by step from 15 s on, the short way for 6 s. "Quick" means 2, "a 
 
 If `motion-process` is not installed, offer only 3 and go on.
 
+**Does a scene need somebody** (a person, mascot, animal, hands, a thing with legs)? Load the `2d-animation` skill for that scene: it asks which kind of character and where the drawing comes from, and makes it act. This film keeps leading. Use a character only when it causes something in the picture. Not installed: say so, and draw at most a hand or a simple object.
+
 **When a `process.json` lies in the project folder, way 1, 2 or 4 is under way.** Run the process script's `status`, then use this skill for its rules, not for its questions: choice and claims list (parts 1 and 2) are the brief; words, terms and prices (part 5) are the script; one picture (part 3) is the sketch. What is approved is not asked, offered or rewritten again. Times, words, order and pictures come from the approved `board.json`; here you decide how they move. A rule of this skill that an approved step breaks is named once, with a proposal; the person decides.
 
 ## 1. Look, let the person choose
@@ -96,7 +98,9 @@ Rarer: one surprising act, once (2 of 4 strong); a trouble, then the way out (2 
 
 How to find it: write the reason in one plain sentence. List ten things that behave like it. Ask of each: what if the product did that? What if there were far too much of it? What would the world be without it? What does it look like from very near? Keep what can be drawn in one simple shape.
 
-Offer **three ideas in different ways of telling**, two lines each: first picture, the act, last picture. Recommend one. **Swap test:** put a competitor's name at the end. If it still works, the idea belongs to the trade and not to this business.
+**Read `references/moments.md` first:** 15 openings that hook by picture and movement, 16 devices that make the benefit visible, 16 ways product and brand arrive, each with its cause; it also says which ones suit a tall or a six-second film.
+
+Offer **three ideas in different ways of telling**, two lines each: first picture, the act, last picture. The three share no opening, no device and no ending. "The product alone in the dark, a strip of light on its edge, near details, a turn, black, small logo" is not one of them. Recommend one. **Swap test:** put a competitor's name at the end. If it still works, the idea belongs to the trade and not to this business.
 
 ## 4. Build
 

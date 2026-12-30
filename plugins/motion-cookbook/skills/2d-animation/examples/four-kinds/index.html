@@ -1,0 +1,7 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><title>Four kinds of character</title><style>body{margin:0;background:#26231d}canvas{display:block;width:100vw;aspect-ratio:16/9}</style><canvas id="c" width="1920" height="1080"></canvas>
+<script src="../../scripts/character.js"></script><script src="scenes.js"></script><script>
+const cv = document.getElementById("c"), x = cv.getContext("2d"), A = []; let sum = 0; for (const k of KINDS) { A.push([sum, k]); sum += k[2]; } window.LEN = sum;
+window.draw = (t) => { const [a, k] = A.findLast(([s]) => t >= s) || A[0]; x.setTransform(1.5, 0, 0, 1.5, 0, 0); x.save(); k[1](x, t - a); x.restore(); };
+window.shot = (f, n, type = "image/jpeg") => { draw(f / 60); return cv.toDataURL(type, .9); }; window.ready = true;
+if (location.search.includes("play")) { const t0 = performance.now(), go = (n) => { draw(((n - t0) / 1000) % LEN); requestAnimationFrame(go); }; requestAnimationFrame(go); } else draw(1);
+</script></html>

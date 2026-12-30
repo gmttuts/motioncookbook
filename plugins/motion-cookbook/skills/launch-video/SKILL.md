@@ -23,6 +23,8 @@ Recommend step by step for a client, a new brand or a film over 15 s. "Quick" me
 
 If `motion-process` is not installed, offer only 3 and go on.
 
+**Does a scene need somebody** (a person, mascot, animal, hands, a thing with legs)? Load the `2d-animation` skill for that scene: it asks which kind of character and where the drawing comes from, and makes it act. This film keeps leading. Use a character only when it causes something in the picture. Not installed: say so, and draw at most a hand or a simple object.
+
 **When a `process.json` lies in the project folder, way 1, 2 or 4 is under way.** Run the process script's `status`, then use this skill for its rules, not for its questions: one sentence, one carrier and the way to tell it (parts 2 and 3) are the script and the sketch; the shot list (part 4) is the board. What is approved is not asked, offered or rewritten again. Times, words, order and pictures come from the approved `board.json`; here you decide how they move. A rule of this skill that an approved step breaks is named once, with a proposal; the person decides.
 
 ## 1. Look, let the person choose, then fix the facts
@@ -95,7 +97,9 @@ Being on a public page is not permission. Write in `BRIEF.md` who owns the site,
 - **The sentence.** What the viewer repeats afterwards. If it needs "and", it is two films.
 - **The carrier.** One object, control, character or shape that acts in the scenes, leads from one to the next, and becomes or hands over to the mark. In the study this separated strong films from weak ones more than anything else that was counted.
 
-Offer the person three ideas that differ in their carrier, not in their colours, each in two lines: what the carrier is, and what it does at the start, the middle and the end. Recommend one. Skip this stop if they asked for no questions.
+**Read `references/moments.md` first:** 15 openings, 10 ways the product and its name appear, 12 joins, 14 endings, each with its cause.
+
+Offer the person three ideas that differ in their carrier, not in their colours, each in two lines: what the carrier is, and what it does at the start, the middle and the end. The three share no opening, no reveal and no ending. "Words or logo on an empty ground, screens and claims, small logo with line and address" is how a third of all launch films go: it is not one of the three, and if the brief forces it, use the rescue in the first rule of that file. Recommend one. Skip this stop if they asked for no questions.
 
 ## 3. Choose how to tell it
 

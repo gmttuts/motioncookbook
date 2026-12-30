@@ -1,0 +1,25 @@
+// Every sound is made here from noise and simple waves; nothing is sampled. node sound.mjs out.wav
+import { writeFileSync } from "node:fs"; const SR = 48000, LEN = 6.6, N = Math.round(SR * LEN), L = new Float32Array(N), R = new Float32Array(N); let seed = 7; const rnd = () => { seed = Math.imul(seed ^ (seed >>> 15), 0x2c1b3c6d) + 0x9e3779b9 | 0; return ((seed ^ (seed >>> 13)) >>> 0) / 2147483648 - 1; };
+const add = (at, len, pan, gain, f) => { const s = Math.round(at * SR), n = Math.round(len * SR), l = Math.cos((pan + 1) * Math.PI / 4), r = Math.sin((pan + 1) * Math.PI / 4); for (let i = 0; i < n && s + i < N; i++) { if (s + i < 0) continue; const v = f(i / SR, i / n) * gain; L[s + i] += v * l; R[s + i] += v * r; } };
+const noise = (freq, q) => { let lo = 0, ba = 0; return (f = freq) => { const k = 2 * Math.sin(Math.PI * Math.min(f, 9000) / SR), hi = rnd() - lo - ba / q; ba += k * hi; lo += k * ba; return ba; }; };
+const whoosh = (at, len, pan, gain, a, b, peak = .5, q = 1.2) => { const n = noise(a, q); add(at, len, pan, gain, (t, p) => n(a * (b / a) ** p) * (p < peak ? (p / peak) ** 2.4 : ((1 - p) / (1 - peak)) ** 1.8)); };
+const thump = (at, gain, f0 = 130, f1 = 42, d = 9) => { let ph = 0; add(at, .6, 0, gain, (t) => { ph += 2 * Math.PI * (f1 + (f0 - f1) * Math.exp(-t * 26)) / SR; return Math.sin(ph) * Math.exp(-t * d) * Math.min(1, t * 900); }); };
+const tick = (at, pan, gain, f, d = 60, q = 5) => { const n = noise(f, q); add(at, .16, pan, gain, (t) => n() * Math.exp(-t * d) * Math.min(1, t * 3000)); };
+const wood = (at, pan, gain, f) => { add(at, .16, pan, gain, (t) => (Math.sin(2 * Math.PI * f * t) + .45 * Math.sin(2 * Math.PI * f * 2.71 * t)) * Math.exp(-t * 46) * Math.min(1, t * 2500)); tick(at, pan, gain * .8, f * 5, 130, 2); };
+const HIT = .66, CATCH = 1.46, BACK = 2.52, DROP = 3.86;
+{ let a = 0, b = 0; add(0, HIT, 0, .11, (t, p) => { a += 2 * Math.PI * 55 / SR; b += 2 * Math.PI * 82.6 / SR; return (Math.sin(a) + .6 * Math.sin(b + Math.sin(a * .02))) * p ** 1.5 * Math.min(1, (1 - p) * 30); }); } // the glow grows, then holds its breath
+whoosh(.5, .17, 0, .5, 500, 2600, .9); thump(HIT, .62); tick(HIT, 0, .75, 1700, 38, 1.4); tick(HIT + .008, .1, .4, 4200, 60, 1.2);
+for (let i = 0; i < 46; i++) { const at = HIT + .05 + i * .0135 + rnd() * .006; tick(at, -.7 + 1.4 * i / 46, .32 * (1 - .55 * i / 46) * (1 + .4 * rnd()), 2300 + 1900 * (rnd() + 1) / 2, 75, 1.3); } whoosh(HIT, .85, -.15, .3, 2600, 700, .25, .9); // the pages
+thump(1.7, .16, 100, 60, 16); tick(1.7, -.2, .3, 1300, 55, 1.5); // the cover falls
+const S = [0, 3, 7, 10, 12, 15]; const quint = (p) => (p < .5 ? 16 * p ** 5 : 1 - (2 - 2 * p) ** 5 / 2), when = (x) => { let t = 0; while (quint(t / 1.02) * 1065 + 22 < x && t < 1.06) t += .002; return CATCH + .06 + t; }; for (let i = 0; i < 14; i++) wood(when(130 + i * 60) + .13, -.45 + 1.1 * i / 13, .17 + .004 * i, 330 * 2 ** (S[i % 6] / 12)); // fourteen letters stand up
+tick(CATCH, .15, .5, 3600, 150, 3); wood(CATCH, .1, .2, 523); // the pointer catches it
+for (let i = 0; i < 6; i++) { const p = i / 5; whoosh(.74 + .56 * p, .13 + .04 * p, -.1 + .3 * p, .2 + .06 * Math.sin(Math.PI * p), 700 + 500 * (i % 2), 1500, .5, 1.6); } // it turns over in the air
+whoosh(CATCH + .2, .78, .1, .4, 380, 1400, .5, 1); // drawn to the right, the name gets up
+whoosh(BACK - .22, .5, .55, .16, 900, 500, .5, .8); // the turn
+whoosh(BACK + .2, .8, 0, .42, 1500, 420, .5, 1); for (let i = 0; i < 10; i++) wood(BACK + .42 + i * .035, .6 - i * .1, .055, 390 - 14 * i); // and back past the letters
+tick(DROP - .4, -.25, .2, 5200, 190, 6); add(DROP - .4, .12, -.25, .07, (t) => Math.sin(2 * Math.PI * 1318 * t) * Math.exp(-t * 40)); // the guides catch
+tick(DROP - .012, -.1, .5, 3000, 190, 3); thump(DROP, .42, 170, 65, 14); wood(DROP, -.15, .42, 392); // let go: click and lock
+[[784, .13, 7], [1175, .1, 6], [1568, .045, 5]].forEach(([f, g, d], i) => add(DROP + .012 * i, .95, .1 * (i - 1), g, (t, p) => Math.sin(2 * Math.PI * f * t) * Math.exp(-t * d) * Math.min(1, t * 700) * (1 - p)));
+whoosh(DROP + .02, .5, 0, .34, 1900, 420, .3, .9); whoosh(DROP + .36, .3, .35, .1, 1200, 3000, .7, 1.2);
+let pk = 0; for (let i = 0; i < N; i++) pk = Math.max(pk, Math.abs(L[i]), Math.abs(R[i])); const g = 10 ** (-6.5 / 20) / pk, b = Buffer.alloc(44 + N * 4); b.write("RIFF", 0); b.writeUInt32LE(36 + N * 4, 4); b.write("WAVEfmt ", 8); b.writeUInt32LE(16, 16); b.writeUInt16LE(1, 20); b.writeUInt16LE(2, 22); b.writeUInt32LE(SR, 24); b.writeUInt32LE(SR * 4, 28); b.writeUInt16LE(4, 32); b.writeUInt16LE(16, 34); b.write("data", 36); b.writeUInt32LE(N * 4, 40); for (let i = 0; i < N; i++) { b.writeInt16LE(Math.round(L[i] * g * 32767), 44 + i * 4); b.writeInt16LE(Math.round(R[i] * g * 32767), 46 + i * 4); } writeFileSync(process.argv[2], b);
+const E = []; for (let k = 0; k < 66; k++) { let m = 0; for (let i = k * 4800; i < (k + 1) * 4800; i++) m = Math.max(m, Math.abs(L[i] * g), Math.abs(R[i] * g)); E.push(Math.round(20 * Math.log10(m + 1e-5))); } console.log("peak per 0.1 s:", E.join(" "));

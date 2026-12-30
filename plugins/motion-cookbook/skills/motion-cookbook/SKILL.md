@@ -1,6 +1,6 @@
 ---
 name: motion-cookbook
-description: The front door of Motion Cookbook, for any motion film. Asks what the person wants to make (launch film, software explainer, knowledge film, showreel, logo animation, brand film, advert, title or opener, or one ready-made scene), then takes them through the whole process with the matching skill, or makes all choices for them in lazy mode. Also finds a ready-made motion template (title, logo sting, stat, chart, price card, feature list, steps, testimonial, lower third, captions, end card, app UI) in Motion Cookbook, the bilingual Vietnamese/English motion library, and install it into a HyperFrames or Remotion project (or render an fframes Rust crate), then customise and render it. Use when someone wants a product-video scene and a tested template would beat writing one from scratch, or names an entry from the library.
+description: The front door of Motion Cookbook, for any motion film. Asks what the person wants to make (launch film, software explainer, knowledge film, showreel, logo animation, brand film, advert, title or opener, 2D animation with characters, or one ready-made scene), then takes them through the whole process with the matching skill, or makes all choices for them in lazy mode. Also finds a ready-made motion template (title, logo sting, stat, chart, price card, feature list, steps, testimonial, lower third, captions, end card, app UI) in Motion Cookbook, the bilingual Vietnamese/English motion library, and install it into a HyperFrames or Remotion project (or render an fframes Rust crate), then customise and render it. Use when someone wants a product-video scene and a tested template would beat writing one from scratch, or names an entry from the library.
 ---
 
 # Motion Cookbook
@@ -21,6 +21,7 @@ description: The front door of Motion Cookbook, for any motion film. Asks what t
 | **Brand film** · Phim thương hiệu: who we are, a new identity | `brand-motion` |
 | **Advert** · Quảng cáo: something already for sale | `advert-video` |
 | **Title or opener** · Title, mở đầu: name and names | `title-sequence` |
+| **2D animation** · Hoạt hình 2D: a character, a short story, a gag, a set of actions | `2d-animation` |
 | **One ready-made scene** · Một cảnh có sẵn: title, chart, price, captions | the rest of this page |
 
 **They gave only a logo, or a name and a logo?** Read it before you ask: storyboard skill, `references/only-a-logo.md`. Say what the logo shows, ask what the brand does and for whom, and offer the films that work with what there is: logo animation, short brand film, opener. The others need one true sentence, screens or their own films: say which.
@@ -28,6 +29,8 @@ description: The front door of Motion Cookbook, for any motion film. Asks what t
 If the request already says it, do not ask: say which kind you take it for, and go on.
 
 **Then every film goes through the same steps:** brief, script, sketch, style frames, storyboard, animation with sound, final files, and then the question what they would like to change: script, sketch, look, storyboard, motion, music, voice, effects or another version. Load `motion-process` and start it with that type; it calls `storyboard` for the pictures and the film skill for the craft. In its first message they also choose the way: step by step, short, or **lazy mode**, where you decide everything and keep each step to be looked at. If `motion-process` is not installed, use the film skill by itself.
+
+**The skills call each other.** Any film that needs a person, a mascot or a thing with legs in one of its scenes loads `2d-animation` for that scene; an animated explainer loads `knowledge-explainer` for its facts, an animated logo `logo-animation` for its last picture. The film that was chosen leads; the other one lends its craft and asks nothing that is settled. A skill that is not installed cannot be called: say which one is missing.
 
 Ready-made scenes help inside a film too: at the storyboard and the animation, search the library below for supporting shots (a chart, a price, captions, an end card) before building one from nothing, and give them the film's own look.
 

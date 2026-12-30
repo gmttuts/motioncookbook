@@ -49,6 +49,8 @@ Choose the question first, then the look. Offer styles by drawing the *same* mom
 - Every fact has its source in `BRIEF.md`; sources stand in the last scene, long enough to read. Not sure: write "about", or leave it out.
 - Dates, maps, bodies and flags are checked, not drawn from memory.
 
+**So that it is not one picture per sentence:** the `knowledge-explainer` skill lists openings, joins that explain and endings with their causes in its `moments.md`. Give each way of telling its own numbers from there, and say every join with "because".
+
 ## Check
 
 Ask the question of the film to someone who saw only the frames. Then ask about a case that was not in it.

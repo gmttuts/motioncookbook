@@ -11,7 +11,7 @@ export const ENUMS = {
   promptKinds: ["gallery", "prompt-repo", "awesome-list", "template-pack", "marketplace", "newsletter", "showcase"],
   agents: ["claude-code", "claude-ai", "claude", "codex", "chatgpt", "gemini-cli", "gemini", "antigravity", "cursor", "windsurf", "kiro", "opencode", "copilot", "any-mcp-client", "any-agent-skills", "any"],
   engines: ["remotion", "hyperframes", "openmotion", "html-css", "gsap", "motion-dev", "three", "lottie", "rive", "manim", "motion-canvas", "revideo", "fframes", "after-effects", "premiere", "davinci", "blender", "ffmpeg", "capcut", "canvas", "svg", "unity", "genai-video", "mixed", "other"],
-  focus: ["saas", "launch-video", "explainer", "kinetic-type", "charts", "captions", "ui-demo", "ui-animation", "3d", "logo", "social-vertical", "editing", "principles", "showreel", "genai-video", "general"],
+  focus: ["saas", "launch-video", "explainer", "kinetic-type", "charts", "captions", "ui-demo", "ui-animation", "3d", "logo", "social-vertical", "editing", "principles", "showreel", "genai-video", "sound", "general"],
   price: ["free", "freemium", "paid"],
   cautions: ["account", "cloud", "credits", "paid-app", "writes-app", "runs-code", "telemetry", "edits-config", "curl-sh", "name-clash", "bundles-others", "copyleft"],
 };

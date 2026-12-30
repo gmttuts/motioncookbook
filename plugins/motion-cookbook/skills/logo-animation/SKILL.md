@@ -1,6 +1,6 @@
 ---
 name: logo-animation
-description: Animate a logo in code (HyperFrames, Remotion, SVG, Lottie or any engine that renders HTML), from the idea to tested files for video, web and app. Use when someone wants a logo animation, logo reveal, sting, ident, intro or outro, animated wordmark, looping, loading, thinking or interactive logo, an old logo turning into a new one, a holiday version, a set of channel idents, or asks why an existing one feels generic. Offers the jobs that fit, reads the mark, then draws ideas from eighteen families of movement. Keeps the final frame identical to the approved logo and handles names with diacritics such as Vietnamese. Works from rules drawn from watching more than 500 released logo animations, with a script that measures the result. For a whole identity or rebrand film use brand-motion, for a product announcement use launch-video, for an opener with names or a show title use title-sequence.
+description: Animate a logo in code (HyperFrames, Remotion, SVG, Lottie or any engine that renders HTML), from the idea to tested files for video, web and app. Use when someone wants a logo animation, logo reveal, sting, ident, intro or outro, animated wordmark, looping, loading, thinking or interactive logo, an old logo turning into a new one, a holiday version, a set of channel idents, or asks why an existing one feels generic. Offers the jobs that fit, reads the mark, then draws ideas from eighteen families of movement. Keeps the final frame identical to the approved logo and handles names with diacritics such as Vietnamese. Works from rules drawn from more than 500 released logo animations and from frame-by-frame study of leading studios (speed, depth, followers, light), with scripts for the curves and for finding flat movement. For a whole identity or rebrand film use brand-motion, for a product announcement use launch-video, for an opener with names or a show title use title-sequence.
 license: Apache-2.0
 ---
 
@@ -8,7 +8,7 @@ license: Apache-2.0
 
 A logo animation is one idea that ends as the logo. If another company's logo could take its place and the movement would still make sense, there is no idea yet.
 
-Read parts 1, 2, 6, 9 and 11 of `references/craft.md` before designing; the other parts are about longer films. `references/study.md` says where the rules come from and what they cannot tell you.
+**Read `references/motion.md` first: it says how the best studios move a logo, and it is what keeps a film from looking flat. Then `references/resolves.md`: thirty-four ways to become the finished logo.** Then parts 1, 2, 6, 9 and 11 of `references/craft.md`; the other parts are about longer films. `references/study.md` says where the rules come from and what they cannot tell you.
 
 ## Step by step, or straight to a draft
 
@@ -22,6 +22,8 @@ Unless the request already says which, ask this in your first message:
 Recommend the short way: brief with idea, sketch with style frames, board, film. "Quick" means 2, "a draft" means 3, "lazy", "you decide" or "no questions" means 4. **For 1, 2 and 4 the `motion-process` skill leads from here on** (type `logo`): go to its step 1 without asking for the way again. The directions of part 1 below are offered there, as part of the brief, and its questions replace the ones in this file.
 
 If `motion-process` is not installed, offer only 3 and go on.
+
+**Does a scene need somebody** (a person, mascot, animal, hands, a thing with legs)? Load the `2d-animation` skill for that scene: it asks which kind of character and where the drawing comes from, and makes it act. This film keeps leading. Use a character only when it causes something in the picture. Not installed: say so, and draw at most a hand or a simple object.
 
 **When a `process.json` lies in the project folder, way 1, 2 or 4 is under way.** Run the process script's `status`, then use this skill for its rules, not for its questions: the job and the mark (parts 1 and 2) are the brief; the idea (part 3) is the script and the sketch; the order of building (part 4) is the board. What is approved is not asked, offered or rewritten again. Times, words, order and pictures come from the approved `board.json`; here you decide how they move. A rule of this skill that an approved step breaks is named once, with a proposal; the person decides.
 
@@ -87,7 +89,17 @@ Learn the relation, never copy the film.
 
 **Then open `references/styles.md`**: eighteen families of movement, what each needs, and when it is a cliche. Cross out what the mark cannot do and what does not suit the brand. Do not show the list to the person.
 
-Write **three ideas from three different families**, each in one sentence with a part of the mark as the subject and a verb: "The accent lifts off the letter like the lid of a teapot, and tea runs out as the last letter." Say what the first frame shows. Mark your pick. If the person asked for no questions, still write all three, take your pick and go on.
+Write **three ideas from three different families**, each in one sentence with a part of the mark as the subject and a verb, and below it the chain of consequences joined by "so" (part 2 of `references/motion.md`): "The accent lifts off the letter like the lid of a teapot, and tea runs out as the last letter." Say what the first frame shows. Mark your pick. If the person asked for no questions, still write all three, take your pick and go on.
+
+**The three must also differ in space**, or the person sees the same film three times:
+
+1. **Flat and extreme:** one plane, one or two parts, all of it in the timing and the size.
+2. **Deep:** real thickness, one hard light, a camera that starts near and at an angle. Read `references/solid.md` before building it.
+3. **Rich:** many things under one rule (pages, lines, grains, drawings), or a material the brand gives a reason for.
+
+**And each must end differently:** give every idea its own number from `references/resolves.md` and a sentence "The logo is complete when …, because …". Symbol shrinks to the left and the name runs out to the right is not one of the three.
+
+Leave one out only when the brand or the job forbids it (an app opening stays flat), and say so. **Show them moving:** one or two seconds each in grey, side by side (part 10 of `references/motion.md`), never sentences or stills alone. If the answer is "not yet" or "too simple", do not polish: change the space, the size and the number of layers, and bring three new ones.
 
 **Swap test, now and not at the end:** put a well-known logo into each sentence. If it still works, drop the idea. For a very simple mark (a ring, three bars) almost everything survives; there the reason has to come from what the brand does, so ask: would this act make sense for a company in another trade?
 
@@ -98,9 +110,12 @@ These sentences always survive the swap, so do not offer them as they stand: par
 *Written for a reveal. The other jobs change it: see `references/directions.md`.*
 
 1. **The last frame.** Place the original file at its final position and size. Everything else is built backwards from it.
-2. **The key pictures.** Four or five stills: opening, turning point, just before landing, landed. If the stills are dull, movement will not save them.
-3. **The action**, in grey, at full speed. Beginning, peak, rest.
-4. **Colour, ground, sound.**
+2. **The action in grey**, at full speed: the big move only, with its creep, burst and tail. Check it with `scripts/pace.mjs`.
+3. **The key pictures.** Four or five stills: opening, the burst, just before landing, landed. Each has to work as a poster.
+4. **The followers**, one after the other: what the big move sets off.
+5. **Light, colour, ground, camera, sound.**
+
+`scripts/endings.mjs` sketches up to sixteen endings on the logo's own file, for the choice in part 3. `scripts/moves.js` has the curves, the followers with weight, the ripple, the beat and the moments for motion blur.
 
 ### The first frame
 
@@ -110,21 +125,22 @@ An empty first frame is a poster of nothing. Show something by frame 3.
 
 ### The action
 
-- **One thing happens.** A second trick after it makes the first one smaller.
-- **Get ready, act, land.** A small movement the other way, then the action, then a clean stop.
+- **One idea, three to five consequences.** Each is set off by the one before. A second trick that nothing caused makes the first one smaller.
+- **Get ready, burst, settle.** 5 to 20 frames that hardly move, 2 to 5 frames that carry a large share of the way, then a tail two to three times as long as the way up. A middling, even speed is the first cause of a flat film.
 - **Use size.** A part fills the frame, then the lockup sits small in the middle. This one jump does more than any effect, and it is why the final logo should not start at its final size.
-- **Ground as an event.** Let the action change the ground once, at its peak, from the point where it happens.
-- **Overlap.** Parts start 1 to 3 frames apart and finish together or in reading order. Equal delays look like a list.
+- **Ground as an event.** Let the action change the ground once, inside the burst, within 3 to 6 frames, hidden by something large that crosses the picture.
+- **Overlap.** Three to five layers are alive at the peak: leader, body, followers, ground, camera. Followers start 1 to 4 frames later and settle later. Equal delays look like a list.
 - **Keep moving until it is done.** Strong films reached their settled picture at about 64 % of the length, weak ones at about 42 %, with the same final hold. Weak films finish early and then only shine.
 
 ### The landing
 
 - Parts arrive at exact position, size, colour and corner radius. No scaled strokes, no squeezed letters left over.
-- Playful brand: one overshoot of 3 to 8 %. Precise brand: stop dead with a long ease-out. Never a second bounce.
-- The name follows the symbol by 9 to 24 frames at 30 fps, and comes out of what the symbol just did.
-- Then **nothing moves for 1.2 to 2 s**. No shine, no drifting camera.
+- Playful brand: one overshoot of 3 to 8 % at most. All others: a long tail (`expo.out`), no overshoot. Never a second bounce.
+- **The resolve is the one chosen in part 3**, with its cause, its last piece and its final size. The order may be any: name first, symbol last, both together, or neither moves and the ground leaves.
+- Where the name follows the symbol, it comes out of what the symbol just did and overlaps the landing: uncovered by the same front, breathed out, condensed, or thrown open (part 7 of `references/motion.md`).
+- Then **shape and position hold for 1.2 to 2 s**. Dead still, or one quiet thing that does not touch the shape goes on, such as a gradient. No shine.
 
-- **From a solid thing to the flat file:** camera straight on, thickness to nothing, the light spreads until every part has its plain colour, then the original file takes over in the same place. Compare the last solid frame with the file laid over it.
+- **From a solid thing to the flat file:** camera straight on, thickness to nothing, the light spreads until every part has its plain colour, all within about half a second; then the original file takes over in the same place. Or a hard cut from a frontal, evenly lit view to the flat mark, a little too large, which settles. Compare the last solid frame with the file laid over it.
 
 ### Names with diacritics
 
@@ -163,11 +179,12 @@ For D, and for any other job that has to repeat:
 
 Make only what the person will use. On the web, honour `prefers-reduced-motion` by showing the final logo, load the still first, and never hold up the page for the animation.
 
-**Sound.** One sound for the action and one on the landing, both from the thing in the idea (a lid, a page, a wheel) rather than a stock whoosh. It must also work silent.
+**Sound.** It grows with the speed, is loudest at the burst or up to three frames later, and is gone before the rest; followers get small, later sounds. All of it from the thing in the idea (a lid, a page, a wheel) rather than a stock whoosh. It must also work silent. Ask where it comes from: made in code, SFX Kit (`references/sfx.md`), the person's own files, or no sound.
 
 ## 7. Look, measure, fix
 
 ```bash
+node scripts/pace.mjs logo.mp4                                  # the speed frame by frame: is it flat?
 node scripts/measure.mjs logo.mp4 --type logo --sheet frames.jpg
 ```
 

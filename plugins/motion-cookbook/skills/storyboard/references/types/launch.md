@@ -44,6 +44,8 @@ Shares are starting points: turn them into seconds, then into scenes.
 - The product carries one bold element of the brand, not every colour at once.
 - An event: name, weekday, date, time with zone and place, all read back to the person.
 
+**So that it does not go like a third of all launch films:** the `launch-video` skill lists openings, reveals of product and name, joins and endings with their causes in its `moments.md`. Give each way of telling its own numbers from there.
+
 ## Check
 
 Cover the notes and look only at the frames, in order. Can someone say what it is, what it does and what to do next?

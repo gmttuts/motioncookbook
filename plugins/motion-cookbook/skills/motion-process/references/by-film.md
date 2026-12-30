@@ -11,6 +11,7 @@ The order is always the same. What a step holds changes.
 | **Advert** | One picture, one name, one thing to do; price and terms word for word | Pictures that stay in the head | The product, the offer with its terms, the end | 15 s and longer step by step; 6 s short |
 | **Title, opener** | Names in order, as they must be written; what must stay secret | Ways of telling | The title itself, a card with names, one empty frame | Step by step |
 | **Showreel** | The running order: clip, seconds used, what they did on it | Ways to join the clips | Labels, name card, end card | Short |
+| **2D animation** | Who wants what, and what gets in the way; what we see, not what they feel | Ways of telling, in poses: before, act, reaction | The character sheet: three unlike kinds in the same pose, then one worked out; one ground | Step by step; a gag short |
 | **Logo animation** | The idea in one sentence with one verb; three to choose from | Six to ten states of the one move | Ground, light, material. Often one: the logo is already designed | Short |
 
 ## What is different
@@ -27,6 +28,8 @@ The order is always the same. What a step holds changes.
 
 **Software explainer.** Walk through the real product before the script. If the product changes during the work, only the screens on the board change, not the script.
 
+**2D animation.** The character comes before the board: ask at the brief which kinds they like and where the drawing comes from, show three at the style frames, moving. The sheet (sides, faces, hands, size) is approved like a script. With speech the voice is recorded before the animation, because the mouth follows it.
+
 ## Which looks fit
 
 Numbers of the looks in the storyboard skill's `looks.md`; a place to begin, not a fence. How big, how near, how many grounds: its `visual.md`, "By kind of film".
@@ -41,6 +44,7 @@ Numbers of the looks in the storyboard skill's `looks.md`; a place to begin, not
 | Brand | 38 14 17 25 66 | 21 41 45 55 65 | A list of values over stock footage |
 | Advert | 4 14 40 49 67 | 23 36 51 53 69 | A feature list |
 | Title | 25 28 37 50 56 63 | 19 24 41 60 62 | Names in the middle over a picture |
+| 2D animation | 29 30 31 35 37 | 25 26 34 36 | The well-known flat office people |
 
 ## Where the film skills come in
 
@@ -56,3 +60,4 @@ Each has its own numbered parts. With an approved step, do not ask its questions
 | brand-motion | 1, 2, 3 | 2 | 4 | 3 | | 5, 6 | 6 |
 | advert-video | 1, 2 | 2, 5 | 3 | | | 4, 6 | 5, 6 |
 | title-sequence | 1, 2 | 2, 3 | 4 | | | 5, 6 | 6 |
+| 2d-animation | 1, 2 | 3 | 3 | 2 | | 4, 5, 6 | 6 |

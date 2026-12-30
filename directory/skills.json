@@ -6994,5 +6994,43 @@
    "vi": "Giọng đọc có sẵn chỉ chạy trên máy Mac chip Apple; máy khác làm được bản không lời.",
    "en": "The built-in voices need a Mac with an Apple chip; other machines can make a silent version."
   }
+ },
+ {
+  "id": "sfx-kit",
+  "kind": "toolkit",
+  "name": "SFX Kit",
+  "url": "https://github.com/wyzowl/sfx-kit",
+  "repo": "wyzowl/sfx-kit",
+  "author": "Wyzowl",
+  "official": false,
+  "agents": [
+   "any"
+  ],
+  "engines": [
+   "mixed"
+  ],
+  "focus": [
+   "sound",
+   "editing"
+  ],
+  "install": "git clone https://github.com/wyzowl/sfx-kit",
+  "license": "CC0-1.0",
+  "price": "free",
+  "stars": 1023,
+  "installs": null,
+  "last_update": "2026-10-20",
+  "archived": false,
+  "size": "320 sounds, 67 MB",
+  "notability": "~1,000 stars; every sound carries its sync point, level and uses, so an agent can choose and place it.",
+  "summary": {
+   "vi": "320 hiệu ứng âm thanh cho video và giao diện, chia 28 nhóm: tiếng vút, va chạm, gõ phím, giấy, logo… Mỗi tiếng ghi sẵn khi nào nên dùng, điểm khớp với hình và độ to. Skill làm phim của Motion Cookbook có thể lấy tiếng thẳng từ đây khi bạn chọn.",
+   "en": "320 sound effects for video and interfaces in 28 groups: whooshes, impacts, typing, paper, logo stings and more. Each says when to use it, where it meets the picture and how loud it is. Motion Cookbook's film skills can fetch from here when you choose it."
+  },
+  "evidence": [
+   "https://github.com/wyzowl/sfx-kit",
+   "https://api.github.com/repos/wyzowl/sfx-kit",
+   "https://huggingface.co/datasets/wyzowl/sfx-kit"
+  ],
+  "checked": "2026-12-31"
  }
 ]

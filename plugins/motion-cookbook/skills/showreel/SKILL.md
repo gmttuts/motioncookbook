@@ -23,6 +23,8 @@ Recommend the short way: brief with running order, sketch with style frames, boa
 
 If `motion-process` is not installed, offer only 3 and go on.
 
+**Does a scene need somebody** (a person, mascot, animal, hands, a thing with legs)? Load the `2d-animation` skill for that scene: it asks which kind of character and where the drawing comes from, and makes it act. This film keeps leading. Use a character only when it causes something in the picture. Not installed: say so, and draw at most a hand or a simple object.
+
 **When a `process.json` lies in the project folder, way 1, 2 or 4 is under way.** Run the process script's `status`, then use this skill for its rules, not for its questions: the choice and the look at everything (parts 1 and 2) are the brief; the order (part 3) is the script; joins (part 4) are the sketch; card and labels (part 5) are the style frames. What is approved is not asked, offered or rewritten again. Times, words, order and pictures come from the approved `board.json`; here you decide how they move. A rule of this skill that an approved step breaks is named once, with a proposal; the person decides.
 
 ## 1. Let the person choose
@@ -76,6 +78,10 @@ Make a sheet of frames for every clip, then list the shots in `SHOTS.csv`:
 | grade | 1: would send it on its own. 2: supports. 3: leave out |
 
 Use every 1, a few 2, no 3. Then ask the person which kind of work they want more of. That kind gets the first and the last place.
+
+### Then offer three ideas
+
+For A, C and D, and for B when the film needs more than the piece itself. **Read `references/moments.md`:** 15 openings, 16 ways one job becomes the next, 15 endings, each with its cause, and which ones leave a client's work whole. Offer three ideas that differ in the join (B number), made from what `SHOTS.csv` really holds: one from a thing several jobs share, one from the frame they are shown in, one from cause and effect. Two lines each and which clips would do it. Recommend one; skip the stop if the person asked for no questions. "Title card, clips on hard cuts, name on black" is not an idea. If the archive offers nothing, say so: two or three honest hand-overs among good hard cuts beat a device laid over everything.
 
 ## 3. Order
 

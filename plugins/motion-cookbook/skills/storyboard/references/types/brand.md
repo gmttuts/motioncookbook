@@ -39,6 +39,8 @@ What a brand is, looks like or believes. It is about the brand itself; a film ab
 - When a text leads, everything else is quieter than it.
 - The mark does not open the film.
 
+**So that it is not a tour of mock-ups:** the `brand-motion` skill lists rules for the middle, openings and endings with their causes in its `moments.md`. Give each way of telling its own rule from there and let opening and ending follow from it.
+
 ## Check
 
 Pick five frames blindly. Are they the same brand, and could they be no other?

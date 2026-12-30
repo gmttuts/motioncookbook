@@ -1,0 +1,222 @@
+{
+ "length": 6.6,
+ "peak": -1.5,
+ "cues": [
+  {
+   "id": "reverse-whoosh-medium-soft",
+   "at": 0.64,
+   "gain": -2,
+   "note": "drawn in before the blow"
+  },
+  {
+   "id": "impact-deep-firm",
+   "at": 0.665,
+   "gain": 1,
+   "note": "the keyframe strikes"
+  },
+  {
+   "id": "impact-medium-hard",
+   "at": 0.665,
+   "gain": 0
+  },
+  {
+   "id": "whoosh-slow-soft",
+   "from": 0.68,
+   "to": 1.4,
+   "gain": -1,
+   "ease": "out",
+   "note": "thrown up"
+  },
+  {
+   "id": "props-page-turn",
+   "from": 0.76,
+   "to": 1.24,
+   "gain": 1,
+   "pan": -0.3
+  },
+  {
+   "id": "props-page-turn",
+   "from": 1,
+   "to": 1.48,
+   "gain": 0,
+   "pan": 0.2
+  },
+  {
+   "id": "props-page-turn",
+   "from": 1.2,
+   "to": 1.68,
+   "gain": -1,
+   "pan": 0
+  },
+  {
+   "id": "props-book-close",
+   "at": 1.7,
+   "gain": 1,
+   "note": "cover down"
+  },
+  {
+   "id": "foley-plastic-touch",
+   "at": 1.46,
+   "gain": 3,
+   "note": "caught"
+  },
+  {
+   "id": "mechanical-ratchet-light",
+   "from": 1.56,
+   "to": 1.97,
+   "gain": -5
+  },
+  {
+   "id": "whoosh-slow-medium",
+   "from": 1.56,
+   "to": 2.54,
+   "gain": 0,
+   "pan": 0.15,
+   "note": "drawn to the right"
+  },
+  {
+   "id": "foley-wood-touch",
+   "at": 2.022,
+   "gain": -4,
+   "pan": -0.5,
+   "rate": 1
+  },
+  {
+   "id": "foley-wood-touch",
+   "at": 2.056,
+   "gain": -5,
+   "pan": -0.42,
+   "rate": 0.97
+  },
+  {
+   "id": "foley-wood-touch",
+   "at": 2.082,
+   "gain": -6,
+   "pan": -0.35,
+   "rate": 1.03
+  },
+  {
+   "id": "foley-wood-touch",
+   "at": 2.102,
+   "gain": -4,
+   "pan": -0.28,
+   "rate": 1
+  },
+  {
+   "id": "foley-wood-touch",
+   "at": 2.12,
+   "gain": -5,
+   "pan": -0.2,
+   "rate": 0.97
+  },
+  {
+   "id": "foley-wood-touch",
+   "at": 2.134,
+   "gain": -6,
+   "pan": -0.13,
+   "rate": 1.03
+  },
+  {
+   "id": "foley-wood-touch",
+   "at": 2.148,
+   "gain": -4,
+   "pan": -0.05,
+   "rate": 1
+  },
+  {
+   "id": "foley-wood-touch",
+   "at": 2.16,
+   "gain": -5,
+   "pan": 0.03,
+   "rate": 0.97
+  },
+  {
+   "id": "foley-wood-touch",
+   "at": 2.172,
+   "gain": -6,
+   "pan": 0.1,
+   "rate": 1.03
+  },
+  {
+   "id": "foley-wood-touch",
+   "at": 2.186,
+   "gain": -4,
+   "pan": 0.17,
+   "rate": 1
+  },
+  {
+   "id": "foley-wood-touch",
+   "at": 2.2,
+   "gain": -5,
+   "pan": 0.25,
+   "rate": 0.97
+  },
+  {
+   "id": "foley-wood-touch",
+   "at": 2.218,
+   "gain": -6,
+   "pan": 0.32,
+   "rate": 1.03
+  },
+  {
+   "id": "foley-wood-touch",
+   "at": 2.238,
+   "gain": -4,
+   "pan": 0.4,
+   "rate": 1
+  },
+  {
+   "id": "foley-wood-touch",
+   "at": 2.262,
+   "gain": -5,
+   "pan": 0.47,
+   "rate": 0.97
+  },
+  {
+   "id": "whoosh-slow-medium",
+   "from": 2.54,
+   "to": 3.6,
+   "gain": 0,
+   "pan": -0.1,
+   "note": "and back"
+  },
+  {
+   "id": "click-hover-soft",
+   "at": 3.44,
+   "gain": 2
+  },
+  {
+   "id": "click-hover-soft",
+   "at": 3.5,
+   "gain": 2
+  },
+  {
+   "id": "click-hover-soft",
+   "at": 3.56,
+   "gain": 2
+  },
+  {
+   "id": "mechanical-latch-heavy",
+   "at": 3.86,
+   "gain": 2,
+   "note": "in its place"
+  },
+  {
+   "id": "impact-medium-firm",
+   "at": 3.87,
+   "gain": 0
+  },
+  {
+   "id": "sting-minimal-short",
+   "at": 3.88,
+   "gain": 0
+  },
+  {
+   "id": "whoosh-medium-soft",
+   "from": 3.82,
+   "to": 4.4,
+   "gain": -3,
+   "note": "camera to the front"
+  }
+ ]
+}

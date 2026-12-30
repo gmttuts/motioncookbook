@@ -23,6 +23,8 @@ Recommend step by step, with the most time for the style frames. "Quick" means 2
 
 If `motion-process` is not installed, offer only 3 and go on.
 
+**Does a scene need somebody** (a person, mascot, animal, hands, a thing with legs)? Load the `2d-animation` skill for that scene: it asks which kind of character and where the drawing comes from, and makes it act. This film keeps leading. Use a character only when it causes something in the picture. Not installed: say so, and draw at most a hand or a simple object.
+
 **When a `process.json` lies in the project folder, way 1, 2 or 4 is under way.** Run the process script's `status`, then use this skill for its rules, not for its questions: place and names (parts 1 and 2) are the brief; secret and said (part 3) is the script; ways of telling (part 4) are the sketch. What is approved is not asked, offered or rewritten again. Times, words, order and pictures come from the approved `board.json`; here you decide how they move. A rule of this skill that an approved step breaks is named once, with a proposal; the person decides.
 
 ## 1. Where will it play?
@@ -89,7 +91,7 @@ Counted in the 126 title films of the study, with how many were rated strong.
 
 The table says what was common and liked in two galleries, not what is right for this film. Real photographs, papers and footage must be supplied, with the right to use them; **never make up a newspaper page, a document or an old photograph** for something true.
 
-Offer **three ideas from three different ways**, two lines each: what the first picture is, what changes, how the name arrives. Recommend one. If nobody has told you the theme, take it from what is certain (who meets, where, what they make), and call the idea provisional. **Swap test:** put another title at the end. If it still fits, return to the sentence of part 3.
+Offer **three ideas from three different ways**, two lines each: what the first picture is, what changes, how the name arrives. **Read `references/moments.md` first:** 12 openings, 16 ways names and pictures join, 14 ways the title arrives, each with its cause. The three ideas share none of them, and "everything clears, the name stands in the middle of an empty ground" is not one of the three. Recommend one. If nobody has told you the theme, take it from what is certain (who meets, where, what they make), and call the idea provisional. **Swap test:** put another title at the end. If it still fits, return to the sentence of part 3.
 
 ## 5. Build
 

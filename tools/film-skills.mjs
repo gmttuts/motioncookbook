@@ -1,14 +1,15 @@
-// The eight film skills. Each one must work alone once installed, so what they share is copied into every folder.
-// Two more lead to them and share nothing: motion-process (brief to final files, step by step) and storyboard. They are only checked.
-//   node tools/film-skills.mjs          copies tools/film-skills/shared/ into each skill and checks all ten
+// The nine film skills. Each one must work alone once installed, so what they share is copied into every folder.
+// Two more lead to them and share only the sound tool: motion-process (brief to final files, step by step) and storyboard. They are only checked.
+//   node tools/film-skills.mjs          copies tools/film-skills/shared/ into each skill and checks all eleven
 //   node tools/film-skills.mjs --check  only checks; fails when a copy differs from the shared file (CI)
 import { cpSync, existsSync, mkdirSync, readFileSync, readdirSync, statSync } from "node:fs";
 import { dirname, join, relative, resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), ".."), SHARED = join(ROOT, "tools/film-skills/shared"), SKILLS = join(ROOT, "plugins/motion-cookbook/skills");
-export const FILM_SKILLS = ["launch-video", "saas-explainer", "knowledge-explainer", "showreel", "logo-animation", "brand-motion", "advert-video", "title-sequence"];
+export const FILM_SKILLS = ["launch-video", "saas-explainer", "knowledge-explainer", "showreel", "logo-animation", "brand-motion", "advert-video", "title-sequence", "2d-animation"];
 export const PROCESS_SKILLS = ["motion-process", "storyboard"];
+const ALSO = { "motion-process": ["references/sfx.md", "scripts/sfx.mjs"] }; // the few shared parts the process skill needs as well
 const walk = (d) => readdirSync(d).flatMap((f) => (f.startsWith(".") ? [] : statSync(join(d, f)).isDirectory() ? walk(join(d, f)) : [join(d, f)]));
 
 export function filmSkills(check = false) {
@@ -17,7 +18,7 @@ export function filmSkills(check = false) {
     const dir = join(SKILLS, id), md = join(dir, "SKILL.md");
     if (!existsSync(md)) { errors.push(`${id}: no SKILL.md`); continue; }
     const film = FILM_SKILLS.includes(id);
-    if (film) for (const f of shared) {
+    for (const f of film ? shared : ALSO[id] || []) {
       const to = join(dir, f);
       if (check) { if (!existsSync(to) || readFileSync(to, "utf8") !== readFileSync(join(SHARED, f), "utf8")) errors.push(`${id}/${f}: differs from the shared file; run node tools/film-skills.mjs`); }
       else { mkdirSync(dirname(to), { recursive: true }); cpSync(join(SHARED, f), to); }

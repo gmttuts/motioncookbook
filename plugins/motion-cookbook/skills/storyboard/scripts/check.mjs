@@ -2,7 +2,7 @@
 import fs from 'node:fs'; import path from 'node:path';
 import { find } from './material.mjs';
 import { shapes, walk, voiceTime, spoken, syllables, speed, colour, contrast, asset, pictureSize, font, faceWeight, box, toPath, readSvg, isHex, r3 } from './core.mjs';
-const TYPES = ['launch', 'saas', 'knowledge', 'showreel', 'logo', 'brand', 'advert', 'title'];
+const TYPES = ['launch', 'saas', 'knowledge', 'showreel', 'logo', 'brand', 'advert', 'title', 'animation'];
 export function check(b) {
   const out = [], E = (s, m) => out.push(['ERROR', s, m]), W = (s, m) => out.push(['WARN', s, m]), N = (s, m) => out.push(['INFO', s, m]);
   const vi = b.language === 'vi', brand = b.stage === 'brand', unit = vi ? 'syllables' : 'words';

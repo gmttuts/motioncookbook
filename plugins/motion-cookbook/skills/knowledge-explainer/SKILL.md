@@ -23,6 +23,8 @@ Recommend step by step, above all when somebody qualified has to approve the tex
 
 If `motion-process` is not installed, offer only 3 and go on.
 
+**Does a scene need somebody** (a person, mascot, animal, hands, a thing with legs)? Load the `2d-animation` skill for that scene: it asks which kind of character and where the drawing comes from, and makes it act. This film keeps leading. Use a character only when it causes something in the picture. Not installed: say so, and draw at most a hand or a simple object.
+
 **When a `process.json` lies in the project folder, way 1, 2 or 4 is under way.** Run the process script's `status`, then use this skill for its rules, not for its questions: question and facts (parts 1 and 2) are the brief; turn and script (parts 3 and 6) are the script; world and colour (parts 4 and 5) are the style frames; the drawn cause (part 7) is the sketch and the board. What is approved is not asked, offered or rewritten again. Times, words, order and pictures come from the approved `board.json`; here you decide how they move. A rule of this skill that an approved step breaks is named once, with a proposal; the person decides.
 
 ## 1. Let the person choose the question
@@ -107,7 +109,7 @@ One material for the whole film, chosen because it suits the idea. Write it as o
 
 The last one is the strongest when it is possible: ask first whether **the film can do the thing it explains**.
 
-Then choose the **subject that stays**: the bottle, the code, the pill, the block of steel. Everything that happens, happens to it. Offer the person two or three worlds with a line on the start, the turning point and the end. Recommend one. Skip this stop if they asked for no questions.
+Then choose the **subject that stays**: the bottle, the code, the pill, the block of steel. Everything that happens, happens to it. **Read `references/moments.md` before you offer:** 12 openings, 16 ways one picture turns into the next so that the change itself explains, 14 endings, each with its cause and a table for the directions A to H. Offer the person two or three worlds with a line on the start, the turning point and the end. They share no opening, no main join and no ending. "A question on a plain ground, one new picture for every sentence, stop when the last sentence is said" is not among them. Recommend one. Skip this stop if they asked for no questions.
 
 ## 5. Give colour a job
 

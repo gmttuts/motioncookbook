@@ -9,7 +9,7 @@ Licences were read on the makers' own pages on 30 December 2026. They change: lo
 Three things are asked, because each may come from somewhere else: **voice, music, effects**. Leave out what is settled (the voice usually is, since the brief), and what the film does not need.
 
 1. **Music: first the kind, then the source.** `music.md` has both questions: three kinds that fit this film, one recommended; then free library, paid library or service, made by Claude, or something else.
-2. **Effects: the source.** Made by Claude in code (recommended: free, no licence, exactly on the movement), the free effects of the animation tool, a free library, a paid service, or none.
+2. **Effects: the source.** Made by Claude in code (recommended: free, no licence, exactly on the movement), **SFX Kit** (320 finished effects, CC0, fetched one by one and set on the movement by `scripts/sfx.mjs`; only when chosen, see `references/sfx.md`), the free effects of the animation tool, another free library, a paid service, or none.
 3. **Voice, if still open:** a free voice on their computer, an online service, their own recording, or none. Claude writes no voice in code.
 
 Kind and sources fit on one card, each with its own answers. **Make, download and call nothing before the answer.** Then ask only what the choice leaves open, such as whether the film is commercial.
@@ -83,7 +83,7 @@ Read on 30 December 2026.
 | **HyperFrames** | About 20 files come with its `media-use` skill (whoosh, click, typing, pop, chime, riser, impact …), from Pixabay under the [Pixabay licence](https://pixabay.com/service/license-summary/): commercial use, no credit needed. More through [Openverse](https://openverse.org), only CC0 and CC BY; CC BY needs the credit | No files of its own. The [HeyGen catalogue](https://developers.heygen.com/docs/hyperframes-heygen) after a sign-in, by its skill more than 10,000 tracks. The pages we read do not state the licence for commercial films: ask HeyGen first. Without a sign-in it makes music with Google's Lyria (a key) or MusicGen, whose model is **not for commercial films** |
 | **Remotion** | [`@remotion/sfx`](https://www.remotion.dev/docs/sfx/): 32 sounds. The package is MIT, each sound has its own licence on its own page: `whoosh` is CC0, while meme sounds such as [`vineBoom`](https://www.remotion.dev/docs/sfx/vine-boom) are not explicitly free. Open the page of every sound you use | None |
 | **Claude Motion** | Makes its own effects | Makes its own score, no voice unless its instructions offer one |
-| **After Effects** | None from this skill: use parts 1, 4 or 5 | The same |
+| **After Effects** | None from this skill: use parts 1, 4 or 5, or SFX Kit when chosen | The same |
 
 The files are ordinary sound files, so the effects of one can be used in the other when their licence allows it.
 

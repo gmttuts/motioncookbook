@@ -43,6 +43,8 @@ It carries people from their day into a film, a show or an evening, and leaves t
 - Cards fall on phrases of the music, not on every beat.
 - Titles inside a running video leave the lower fifth to subtitles.
 
+**So that it does not end like all others:** the `title-sequence` skill lists openings, joins and endings with their causes in its `moments.md`. Give each way of telling its own numbers from there.
+
 ## Check
 
 Describe the feeling in one word. Would three people who saw the frames choose a similar one? And do they know the name?

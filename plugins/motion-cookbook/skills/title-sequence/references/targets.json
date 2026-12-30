@@ -7,7 +7,8 @@
   "logo": "Logo animation",
   "brand": "Brand film",
   "ad": "Advert",
-  "title": "Title or opener"
+  "title": "Title or opener",
+  "animation": "2D animation"
  },
  "labels": {
   "dur": "Length (s)",
@@ -402,6 +403,54 @@
    "end": [
     0.0,
     0.2,
+    1.9
+   ]
+  },
+  "animation": {
+   "n": 132,
+   "dur": [
+    9.2,
+    24.1,
+    42.0
+   ],
+   "cpm": [
+    1.88,
+    10.71,
+    17.94
+   ],
+   "shot": [
+    2.05,
+    3.22,
+    5.16
+   ],
+   "still": [
+    0.01,
+    0.09,
+    0.23
+   ],
+   "hold": [
+    0.0,
+    0.6,
+    1.0
+   ],
+   "move": [
+    4.8,
+    7.67,
+    11.4
+   ],
+   "grounds": [
+    1.0,
+    2.0,
+    4.0
+   ],
+   "flips": [
+    0.0,
+    1.0,
+    4.0
+   ],
+   "end": [
+    0.0,
+    0.7,
     1.9
    ]
   }

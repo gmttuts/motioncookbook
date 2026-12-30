@@ -1,6 +1,6 @@
 # Craft: how strong films move from one thing to the next
 
-Shared by the eight film skills. The numbers are in `references/study.md`; this file holds what the numbers cannot show, taken from watching the best-rated films half a second at a time. Film names say where a device was seen. Learn the device, never copy the film: not its layout, words, mascot or sequence.
+Shared by the nine film skills. The numbers are in `references/study.md`; this file holds what the numbers cannot show, taken from watching the best-rated films half a second at a time. Film names say where a device was seen. Learn the device, never copy the film: not its layout, words, mascot or sequence.
 
 Lines marked *(from use)* come from making one launch film with these skills in December 2026. They are one trial, not a finding of the study. Where a skill gives a narrower rule than this file, follow the skill; only part 12 (tall films) and part 13 (what the person has) go before it. Most examples are films about products. In a film about an idea, a person or a place, read "the mark" as the picture the film ends on, and do not force a claim or a place to go into it.
 
@@ -75,7 +75,7 @@ How to get there, when the film has music *(from use)*:
 1. Choose the track before the shot list is final. Its tempo sets the grid: at 120 beats a minute and 30 fps, one beat is 15 frames. Put the turns of the film on the first beat of a bar. With a voice, the voice sets the time instead: `references/voice.md`.
 2. Look for a track that comes in versions with and without drums. Open without, bring the drums in with the main turn.
 3. One short silence, about half a second, just before that turn. Use it once.
-4. Place each effect so that its loudest moment falls one frame after the picture. For a movement that repeats, take turns between several sounds.
+4. Place each effect so that its loudest moment falls one frame after the picture. **Ask where the effects come from:** made in code, SFX Kit (free, finished sounds), the person's own files or another library, or none. Only when they choose SFX Kit: `references/sfx.md`. For a movement that repeats, take turns between several sounds.
 5. Peaks of the layers: voice -1 to -2 dB, effects -6 to -10 (high sounds such as bells near -10, low ones near -6, long ones lower), music -14 to -20 under a voice. **Without a voice the music leads: -8 to -12**, and the effects, -6 to -12, stay behind it in loudness. Then the whole mix, never one layer, goes to -16 to -14 LUFS with its true peak at -1 dB or lower: `ffmpeg -hide_banner -nostats -i film.mp4 -af ebur128=peak=true:framelog=quiet -f null -`.
 6. Music and sounds need an open licence or one the person has paid for. Measured is not heard: if nobody has listened, say so.
 

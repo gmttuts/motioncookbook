@@ -2,7 +2,7 @@
 // Keeps the approvals of a film project. State: process.json. For people: APPROVALS.md. Shown versions: approvals/.
 import fs from 'node:fs'; import path from 'node:path'; import crypto from 'node:crypto';
 const STEPS = ['brief', 'script', 'sketch', 'look', 'board', 'animatic', 'film', 'final'];
-const TYPES = ['launch', 'saas', 'knowledge', 'showreel', 'logo', 'brand', 'advert', 'title'];
+const TYPES = ['launch', 'saas', 'knowledge', 'showreel', 'logo', 'brand', 'advert', 'title', 'animation'];
 // Short way: the steps of one group may be shown and approved together.
 const GROUPS = { full: STEPS.map(s => [s]), short: [['brief', 'script'], ['sketch', 'look'], ['board'], ['animatic'], ['film', 'final']], lazy: STEPS.map(s => [s]) };
 const NAME = {
