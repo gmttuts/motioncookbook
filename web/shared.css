@@ -64,6 +64,13 @@ img.mlogo{object-fit:contain}
 .fs-v video{display:block;width:100%;height:100%;object-fit:cover}
 .fs-v button{position:absolute;right:12px;bottom:12px;width:48px;height:48px;border-radius:50%;border:1px solid rgba(255,255,255,.28);background:rgba(10,10,12,.72);color:#fff;display:grid;place-items:center;cursor:pointer}
 .fs-v button .ic{width:20px;height:20px}
+.fp{margin-bottom:72px}
+.fp-s{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.fp-s img{display:block;width:100%;height:100%;object-fit:cover}
+.fp-s div:has(>img){cursor:default}
+.fp-s h3{margin-top:12px;font-size:17px;font-weight:700;letter-spacing:-.015em;line-height:1.3}
+.fp .fs-a{padding-top:20px}
+@media (max-width:1000px){.fp-s{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 14px}.fp{margin-bottom:56px}}
 .fs-a{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:12px}
 @media (max-width:700px){.fs{grid-template-columns:minmax(0,1fr);gap:32px}.fs-h h2{font-size:24px}}
 

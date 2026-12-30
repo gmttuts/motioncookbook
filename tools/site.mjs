@@ -19,7 +19,7 @@
 //   api/catalog.json, api/entries/<id>.json   public JSON
 //   install/<id>.md, llms.txt, llms-full.txt, sitemap.xml, robots.txt
 import { buildWeb, routeOf, HERO_FILES } from "./web.mjs";
-import { filmSkills } from "./film-skills.mjs";
+import { filmSkills, PROCESS_SKILLS } from "./film-skills.mjs";
 import { readFileSync, writeFileSync, mkdirSync, rmSync, existsSync, cpSync, readdirSync, statSync } from "node:fs";
 import { join, dirname, resolve, relative } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -246,9 +246,9 @@ for (const x of entries) {
   if (z.status !== 0) throw new Error(`zip starter: ${z.stderr}`);
   rmSync(st, { recursive: true, force: true });
 }
-// The eight film skills, one folder per zip, for people whose assistant takes an uploaded skill.
+// The eight film skills, the process and the storyboard skill, one folder per zip, for people whose assistant takes an uploaded skill.
 mkdirSync(join(OUT, "dl", "skills"), { recursive: true });
-for (const { id, dir } of filmSkills(true)) {
+for (const { id, dir } of [...filmSkills(true), ...PROCESS_SKILLS.map((id) => ({ id, dir: join(ROOT, "plugins/motion-cookbook/skills", id) }))]) {
   const z = spawnSync("zip", ["-qrX", join(OUT, "dl", "skills", `${id}.zip`), id], { cwd: dirname(dir) });
   if (z.status !== 0) throw new Error(`zip skill ${id}: ${z.stderr}`);
 }
