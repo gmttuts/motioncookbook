@@ -19,7 +19,7 @@ Each step decides one thing, while changing it is still cheap. The person approv
 | 6 | **Animation and sound** | How it moves and what is heard | A film with its sound, from the first version on |
 | 7 | **Final files** | Which files leave, in which shapes | The finished files |
 
-This is for motion design. A cartoon with acting characters needs character design, a voice cast and key poses: say so when that is what they want.
+This is for motion design. A cartoon with acting characters is type `animation`: the `2d-animation` skill adds the character sheet, the poses and the faces.
 
 It needs the `storyboard` skill for steps 3 to 5 and one film skill for the craft: launch-video, saas-explainer, knowledge-explainer, showreel, logo-animation, brand-motion, advert-video, title-sequence or 2d-animation. A scene of any film that needs a character calls `2d-animation` as well. If one is missing, say which, and work from `references/by-film.md`.
 
@@ -48,6 +48,8 @@ node <skill>/scripts/process.mjs status                          # also after a 
 It refuses a step whose earlier ones are open or whose approved work was changed since, and refuses to approve what changed after it was shown. Never write an approval that the person did not give: `--said` holds their words.
 
 ## The first message
+
+**Did `motion-cookbook` ask its two rounds already?** Then kind, way, place, length, language and voice are settled: begin with step 1 and ask only what is still open. Called directly, this message comes first, and nothing is made before it is answered.
 
 Look at what they gave you first: the link, the files, the logo. Then, in one message:
 

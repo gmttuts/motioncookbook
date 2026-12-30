@@ -1,15 +1,19 @@
 ---
 name: motion-cookbook
-description: The front door of Motion Cookbook, for any motion film. Asks what the person wants to make (launch film, software explainer, knowledge film, showreel, logo animation, brand film, advert, title or opener, 2D animation with characters, or one ready-made scene), then takes them through the whole process with the matching skill, or makes all choices for them in lazy mode. Also finds a ready-made motion template (title, logo sting, stat, chart, price card, feature list, steps, testimonial, lower third, captions, end card, app UI) in Motion Cookbook, the bilingual Vietnamese/English motion library, and install it into a HyperFrames or Remotion project (or render an fframes Rust crate), then customise and render it. Use when someone wants a product-video scene and a tested template would beat writing one from scratch, or names an entry from the library.
+description: The front door of Motion Cookbook, for any motion film. Use whenever someone names Motion Cookbook, motioncookbook or motion cook book, or wants a film and has not chosen a skill. Always asks a few questions first and waits for the answers, beginning with what to make (launch film, software explainer, knowledge film, showreel, logo animation, brand film, advert, title or opener, 2D animation with characters, or one ready-made scene), what it is about, where it will be seen and how to work; then leads through the process with the matching skill. Also finds a ready-made template (title, logo sting, stat, chart, price card, feature list, steps, testimonial, lower third, captions, end card, app UI) in the Vietnamese/English library and installs it into a HyperFrames or Remotion project (or render an fframes Rust crate). Also for a product-video scene where a tested template beats writing one, or an entry of the library by name.
 ---
 
 # Motion Cookbook
 
 ## Start here
 
-**Called without a clear task** ("use Motion Cookbook", "make me a video for …"): ask one question first, in their language, with question cards if your tool has them. Where a card holds only four answers, show the four that fit best what they gave you and name the others in the question; never drop one in silence.
+**Ask first, always.** When somebody names Motion Cookbook or wants a film, your first reply is questions, also when the request looks complete. Read `references/questions.md` and ask its round 1: **what kind of film, what it is about and what they have, where it will be seen, how to work.** In their language, with question cards if your tool has them, each with ready answers and your pick. What they have said already you confirm instead of asking.
 
-*What do you want to make?*
+Then stop and wait. Until they answer you may read what they gave you and nothing else: no script, no pictures, no code, no installing, no rendering. After the answer comes round 2, and only then the brief.
+
+Three exceptions: they say in the same message that you decide everything (lazy mode), a film is already under way (`process.json` in the folder), or they only look something up in the library.
+
+*The kinds of film:*
 
 | Answer | Goes on with |
 |---|---|
@@ -26,9 +30,7 @@ description: The front door of Motion Cookbook, for any motion film. Asks what t
 
 **They gave only a logo, or a name and a logo?** Read it before you ask: storyboard skill, `references/only-a-logo.md`. Say what the logo shows, ask what the brand does and for whom, and offer the films that work with what there is: logo animation, short brand film, opener. The others need one true sentence, screens or their own films: say which.
 
-If the request already says it, do not ask: say which kind you take it for, and go on.
-
-**Then every film goes through the same steps:** brief, script, sketch, style frames, storyboard, animation with sound, final files, and then the question what they would like to change: script, sketch, look, storyboard, motion, music, voice, effects or another version. Load `motion-process` and start it with that type; it calls `storyboard` for the pictures and the film skill for the craft. In its first message they also choose the way: step by step, short, or **lazy mode**, where you decide everything and keep each step to be looked at. If `motion-process` is not installed, use the film skill by itself.
+**Then every film goes through the same steps:** brief, script, sketch, style frames, storyboard, animation with sound, final files, and then the question what they would like to change: script, sketch, look, storyboard, motion, music, voice, effects or another version. After the two rounds load `motion-process` and start it with that type and that way (step by step, short, or **lazy mode**, where you decide everything and keep each step to be looked at); it calls `storyboard` for the pictures and the film skill for the craft. Neither asks again what the two rounds settled. If `motion-process` is not installed, use the film skill by itself.
 
 **The skills call each other.** Any film that needs a person, a mascot or a thing with legs in one of its scenes loads `2d-animation` for that scene; an animated explainer loads `knowledge-explainer` for its facts, an animated logo `logo-animation` for its last picture. The film that was chosen leads; the other one lends its craft and asks nothing that is settled. A skill that is not installed cannot be called: say which one is missing.
 
