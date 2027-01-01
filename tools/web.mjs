@@ -269,6 +269,11 @@ function replaceInner(body, id, inner) {
 }
 
 /* ---------- build ---------- */
+// The picture chat apps and social networks show with a link. Its size is stated on the page, because Facebook
+// otherwise may leave the picture out the first time a link is shared; the ?v= makes them fetch a new one when it changes.
+const SHARE_JPG = readFileSync(new URL("../web/brand/share.jpg", import.meta.url));
+const SHARE = { path: `/assets/brand/share.jpg?v=${createHash("sha1").update(SHARE_JPG).digest("hex").slice(0, 8)}`, width: 1200, height: 630, alt: { vi: "Logo Motion Cookbook giữa các khung hình từ thư viện", en: "The Motion Cookbook logo among frames from the library" } };
+
 export function buildWeb(ctx) {
   const { root, write, href, abs, config, LANGS, build, fontCss, fontPreload } = ctx;
   const defaults = { prompt: ctx.defaultPromptId, recipe: ctx.defaultRecipeId };
@@ -289,6 +294,7 @@ export function buildWeb(ctx) {
     const t = T[name];
     const path = routeOf(name, lang, id);
     const alt = Object.fromEntries(LANGS.map((l) => [l, routeOf(name, l, id)]));
+    const share = image || { url: abs(SHARE.path), width: SHARE.width, height: SHARE.height, alt: SHARE.alt[lang] };
     let body = localise(t.body, { ...t.dict.vi, ...(lang === "en" ? t.dict.en : {}) });
     body = rewriteLinks(body, lang, href, defaults);
     if (name === "index") body = heroHTML(body, lang, href);
@@ -311,7 +317,9 @@ ${langPick}<meta charset="utf-8">
 ${noindex ? '<meta name="robots" content="noindex">' : `<link rel="canonical" href="${abs(path)}">
 ${LANGS.map((l) => `<link rel="alternate" hreflang="${l}" href="${abs(alt[l])}">`).join("\n")}
 <link rel="alternate" hreflang="x-default" href="${abs(alt.vi)}">`}
-<meta property="og:site_name" content="${esc(config.name[lang])}"><meta property="og:type" content="website"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(description)}"><meta property="og:url" content="${abs(path)}"><meta property="og:image" content="${esc(image || abs("/assets/brand/share.jpg"))}"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:site_name" content="${esc(config.name[lang])}"><meta property="og:type" content="website"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(description)}"><meta property="og:url" content="${abs(path)}"><meta property="og:locale" content="${lang === "vi" ? "vi_VN" : "en_US"}"><meta property="og:locale:alternate" content="${lang === "vi" ? "en_US" : "vi_VN"}">
+<meta property="og:image" content="${esc(share.url)}"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="${share.width}"><meta property="og:image:height" content="${share.height}"><meta property="og:image:alt" content="${esc(share.alt || title)}">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(title)}"><meta name="twitter:description" content="${esc(description)}"><meta name="twitter:image" content="${esc(share.url)}"><meta name="twitter:image:alt" content="${esc(share.alt || title)}">
 <link rel="icon" href="${href("/assets/brand/favicon.ico")}" sizes="32x32"><link rel="icon" href="${href("/assets/brand/favicon.svg")}" type="image/svg+xml">
 <link rel="apple-touch-icon" href="${href("/assets/brand/apple-touch-icon.png")}"><link rel="manifest" href="${href("/assets/brand/site.webmanifest")}">
 <link rel="alternate" type="text/plain" title="llms.txt" href="${href("/llms.txt")}">

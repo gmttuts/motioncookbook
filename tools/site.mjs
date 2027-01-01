@@ -23,7 +23,7 @@ import { filmSkills, PROCESS_SKILLS } from "./film-skills.mjs";
 import { readFileSync, writeFileSync, mkdirSync, rmSync, existsSync, cpSync, readdirSync, statSync } from "node:fs";
 import { join, dirname, resolve, relative } from "node:path";
 import { fileURLToPath } from "node:url";
-import { spawnSync } from "node:child_process";
+import { spawn, spawnSync } from "node:child_process";
 import { createHash } from "node:crypto";
 import { listEntries } from "./validate.mjs";
 import { blockHtml, assetFiles, declaredVariables, mountSnippet } from "./blockify.mjs";
@@ -378,6 +378,28 @@ const plSource = Object.fromEntries(PL.sources.map((x) => [x.id, x]));
 // Preview videos made by tools/prompt-previews/*.mjs (rendered from the author's code, or the author's own film).
 const PLPREV = existsSync(join(ROOT, "prompt-library", "previews.json")) ? JSON.parse(readFileSync(join(ROOT, "prompt-library", "previews.json"), "utf8")) : {};
 if (existsSync(join(ROOT, "prompt-library", "media"))) cpSync(join(ROOT, "prompt-library", "media"), join(OUT, "prompt-library", "media"), { recursive: true });
+// Link-share pictures: many chat apps show no WebP, and posters come in every shape. Each becomes an 800×420 JPEG with the
+// whole frame on a blurred copy of itself. Several posters per ffmpeg run, a few runs at a time.
+const SHARE_W = 800, SHARE_H = 420;
+const shareUrl = (id) => (PLPREV[id] ? { url: abs(`/prompt-library/share/${id}.jpg`), width: SHARE_W, height: SHARE_H } : null);
+async function sharePictures(jobs) {
+  const batches = [];
+  for (let i = 0; i < jobs.length; i += 24) batches.push(jobs.slice(i, i + 24));
+  const one = (batch) => new Promise((ok, fail) => {
+    const graph = batch.map((_, i) => `[${i}:v]split[a${i}][b${i}];[a${i}]scale=100:53:force_original_aspect_ratio=increase,crop=100:52,gblur=sigma=5,scale=${SHARE_W}:${SHARE_H}[c${i}];[b${i}]scale=${SHARE_W}:${SHARE_H}:force_original_aspect_ratio=decrease[d${i}];[c${i}][d${i}]overlay=(W-w)/2:(H-h)/2,format=yuvj420p[o${i}]`).join(";");
+    const p = spawn("ffmpeg", ["-v", "error", "-y", ...batch.flatMap((j) => ["-i", j.from]), "-filter_complex", graph, ...batch.flatMap((j, i) => ["-map", `[o${i}]`, "-frames:v", "1", "-update", "1", "-q:v", "4", j.to])], { stdio: ["ignore", "ignore", "pipe"] });
+    let err = "";
+    p.stderr.on("data", (d) => { err += d; });
+    p.on("error", fail);
+    p.on("close", (code) => (code ? fail(new Error(`share pictures: ${err.slice(0, 800)}`)) : ok()));
+  });
+  await Promise.all(Array.from({ length: 4 }, async () => { while (batches.length) await one(batches.pop()); }));
+}
+mkdirSync(join(OUT, "prompt-library", "share"), { recursive: true });
+await sharePictures([
+  ...PL.items.filter((it) => PLPREV[it.id]).map((it) => ({ from: join(ROOT, "prompt-library", PLPREV[it.id].poster), to: join(OUT, "prompt-library", "share", `${it.id}.jpg`) })),
+  ...api.flatMap((a) => LANGS.map((l) => ({ from: join(DIST, a.id, `poster-${l}.jpg`), to: join(OUT, "media", a.id, `share-${l}.jpg`) }))),
+]);
 const plPreview = (id) => { const v = PLPREV[id]; return v ? { video: abs(`/prompt-library/${v.video}`), poster: abs(`/prompt-library/${v.poster}`), width: v.width, height: v.height, duration_s: v.duration_s, ...(v.film_s ? { film_s: v.film_s } : {}), ...(v.key_frames ? { key_frames: v.key_frames } : {}), made: v.how, credit: v.credit } : null; };
 const plIndex = (it) => ({ id: it.id, title: it.title, summary: it.summary, source: it.source, license: it.license || plSource[it.source].license, lang: it.prompt.lang, has_vi: Boolean(it.prompt.vi), engines: it.engines, focus: it.focus, tags: it.tags || [], model: it.meta?.model ?? null, url: abs(pUrl("en", it.id)), json: abs(`/api/prompt-library/${it.id}.json`), source_url: it.source_url, preview: plPreview(it.id) });
 if (PL.items.length) {
@@ -713,14 +735,14 @@ const cmpData = (lang) => `<template id="cmp-data">${pairs.map((ids) => `<sectio
       const title = pick(it.title, lang), summary = pick(it.summary, lang);
       const text = (lang === "vi" && it.prompt.vi) || it.prompt.orig || it.prompt.vi || "";
       W("prompt", lang, {
-        id: it.id, title: `${title} · ${lang === "vi" ? "Prompt motion" : "Motion prompt"} · ${name[lang]}`, description: summary, image: pv?.poster,
+        id: it.id, title: `${title} · ${lang === "vi" ? "Prompt motion" : "Motion prompt"} · ${name[lang]}`, description: summary, image: shareUrl(it.id),
         jsonld: { "@context": "https://schema.org", "@type": "CreativeWork", name: title, description: summary, inLanguage: lang, license: src.license_url || lic, author: src.attribution, isBasedOn: it.source_url, isPartOf: site, ...(pv ? { video: { "@type": "VideoObject", name: title, description: summary, thumbnailUrl: pv.poster, contentUrl: pv.video, uploadDate: build } } : {}) },
         pre: { detail: `<article class="pre"><h1>${esc(title)}</h1>${pv ? `<img src="${esc(pv.poster)}" alt="" width="${pv.width}" height="${pv.height}">` : ""}<p>${esc(summary)}</p><p>${esc(src.name)} · ${esc(lic)} · <a href="${esc(it.source_url)}">${lang === "vi" ? "Nguồn" : "Source"}</a></p><pre>${esc(text)}</pre></article>` },
       });
     }
     for (const a of api) {
       W("recipe", lang, {
-        id: a.id, title: `${a.title[lang]} · ${lang === "vi" ? "Công thức video" : "Video recipe"} · ${name[lang]}`, description: a.summary[lang], image: a.preview[lang].poster,
+        id: a.id, title: `${a.title[lang]} · ${lang === "vi" ? "Công thức video" : "Video recipe"} · ${name[lang]}`, description: a.summary[lang], image: { url: abs(`/media/${a.id}/share-${lang}.jpg`), width: SHARE_W, height: SHARE_H },
         jsonld: { "@context": "https://schema.org", "@type": "VideoObject", name: a.title[lang], description: a.summary[lang], thumbnailUrl: a.preview[lang].poster, contentUrl: a.preview[lang].video, duration: iso(a.format.duration_s), uploadDate: build, license: SPDX_URL(a.license), isPartOf: site },
         // `npx remotion elements use <page>` reads this script; without it the command finds no Element.
         head: byId[a.id].elementHtml ? `\n<script type="application/vnd.remotion.element+json">${byId[a.id].elementHtml[lang]}</script>` : "",
