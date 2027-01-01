@@ -7032,5 +7032,56 @@
    "https://huggingface.co/datasets/wyzowl/sfx-kit"
   ],
   "checked": "2026-12-31"
+ },
+ {
+  "id": "iki",
+  "kind": "plugin",
+  "name": "Iki",
+  "url": "https://github.com/zeikar/iki",
+  "repo": "zeikar/iki",
+  "author": "Zeikar",
+  "official": false,
+  "agents": [
+   "claude-code",
+   "codex",
+   "any-mcp-client"
+  ],
+  "engines": [
+   "canvas"
+  ],
+  "focus": [
+   "ui-animation",
+   "general"
+  ],
+  "install": "claude plugin marketplace add zeikar/iki && claude plugin install iki@iki",
+  "install_by": {
+   "codex": "codex plugin marketplace add zeikar/iki && codex plugin add iki@iki",
+   "any-mcp-client": "npx -y @ikijs/mcp"
+  },
+  "license": "MIT",
+  "price": "free",
+  "stars": 200,
+  "installs": null,
+  "last_update": "2027-01-01",
+  "archived": false,
+  "size": "3 skills, 1 MCP server",
+  "notability": "~200 stars; an open alternative to Live2D whose rigging an agent can drive, with a free browser editor.",
+  "summary": {
+   "vi": "Biến một tranh nhân vật nhìn thẳng thành nhân vật 2D biết chớp mắt, nhìn quanh, nói, quay đầu và tóc đung đưa, chạy trên trang web. Có sẵn hình tách lớp thì gắn khớp ngay trong trình duyệt, không cần AI. Còn ở bản đầu, định dạng tệp có thể đổi.",
+   "en": "Turns one front-facing character picture into a 2D character that blinks, looks around, talks and turns its head, with hair that sways, for web pages. Art already in layers can be rigged in the browser with no AI. Early version: the file format may still change."
+  },
+  "evidence": [
+   "https://github.com/zeikar/iki",
+   "https://api.github.com/repos/zeikar/iki",
+   "https://zeikar.dev/iki/"
+  ],
+  "checked": "2027-01-02",
+  "cautions": [
+   "runs-code"
+  ],
+  "heads_up": {
+   "vi": "Cần Node 22 và Chrome. Nếu bạn đồng ý cho Gemini tách lớp, tranh được gửi tới Google, khoảng 0,40 USD mỗi lần bằng khóa của bạn. Nhân vật toàn thân bắt buộc có bước này.",
+   "en": "Needs Node 22 and Chrome. If you let Gemini split the layers, the picture goes to Google, about US$0.40 a request on your key, or free by hand in its app. Full bodies need this step."
+  }
  }
 ]

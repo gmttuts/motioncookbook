@@ -716,6 +716,13 @@
   "credit": "github.com/ibelick/skills",
   "fetched": "2026-12-19"
  },
+ "iki": {
+  "file": "iki.webp",
+  "source": "github-og",
+  "from": "https://repository-images.githubusercontent.com/1259448068/4c5927f9-08b1-46c7-94f7-4224389c8c33",
+  "credit": "github.com/zeikar/iki",
+  "fetched": "2026-12-31"
+ },
  "imaginative-prompting-opus-5-6-tests": {
   "file": "imaginative-prompting-opus-5-6-tests.webp",
   "source": "site-og",
