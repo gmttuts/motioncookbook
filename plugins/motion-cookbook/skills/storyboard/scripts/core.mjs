@@ -272,9 +272,11 @@ export function box(subs) { // true bounds of curves
 export const shift = (subs, dx, dy, k = 1) => subs.map(s => ({ closed: s.closed, pts: s.pts.map(p => p.map((v, i) => r2((v + (i % 2 ? dy : dx)) * k))) }));
 export const toPath = p => p.kind === 'path' ? p.subs : parsePath(p.kind === 'ellipse' ? ellPath(p.x, p.y, p.rx, p.ry) : rectPath(p.x, p.y, p.w, p.h, p.r));
 export const rotateSubs = (subs, deg, x = 0, y = 0) => bend(subs, around(deg, x, y));
-export function put(b, dir, name, text) { const d = path.join(b.dir, 'out', dir); fs.mkdirSync(d, { recursive: true }); const f = path.join(d, name); fs.writeFileSync(f, text); return path.relative(process.cwd(), f); }
+// a sketch or a look that goes to a design app gets its own folder (b.tag), so that it never covers the storyboard's
+export const outDir = (b, name) => path.join(b.dir, 'out', b.tag ? `${name}-${b.tag}` : name);
+export function put(b, dir, name, text) { const d = outDir(b, dir); fs.mkdirSync(d, { recursive: true }); const f = path.join(d, name); fs.writeFileSync(f, text); return path.relative(process.cwd(), f); }
 
 // a new folder for each hand-over of code, so that work done in an earlier one stays
 export function freshDir(b, name) { let n = `${name}-round-${b.round}`, i = 2; while (fs.existsSync(path.join(b.dir, 'out', n))) n = `${name}-round-${b.round}-${i++}`; return n; }
 // the numbered drawings of an earlier round, made by these scripts
-export function sweep(b, name) { const d = path.join(b.dir, 'out', name); if (fs.existsSync(d)) for (const f of fs.readdirSync(d)) if (/^\d\d+-[a-z0-9-]+\.svg$/.test(f)) fs.unlinkSync(path.join(d, f)); }
+export function sweep(b, name) { const d = outDir(b, name); if (fs.existsSync(d)) for (const f of fs.readdirSync(d)) if (/^\d\d+-[a-z0-9-]+\.svg$/.test(f)) fs.unlinkSync(path.join(d, f)); }

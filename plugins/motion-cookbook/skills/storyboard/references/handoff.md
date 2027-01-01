@@ -1,27 +1,38 @@
 # Handing over
 
-Hand over an approved board (`"stage": "brand"`, no errors in `check`), or a copy for Figma or Illustrator while it is still being decided (next part). A grey board can go too when someone asks for exactly that: add `--grey`.
+Hand over an approved board (`"stage": "brand"`, no errors in `check`), or copy a sketch, a look or the storyboard into a design app right after its yes (next part). A worked-out grey board can go too: add `--grey`.
 
-All commands: `node <skill>/scripts/storyboard.mjs <target> board.json`. Results go to `out/`. **After every hand-over, compare each scene with the large frames of the board, `out/board-….frames.png`.** "It ran without an error" is not a check: a centred word once stood half outside its frame while the app reported no problem.
+All commands: `node <skill>/scripts/storyboard.mjs <target> board.json`. Results go to `out/`. **After every hand-over, compare each scene with the large frames of the board, `out/board-….frames.png`; a sketch or look with `out/styles.png` or `out/looks.png`.** "It ran without an error" is not a check: a centred word once stood half outside its frame while the app reported no problem.
 
 Say what does not travel: movement, music and voice are described, not made. Gradients, shadows and blur are not on the board.
 
-## A copy while the design is still open
+## A copy after every yes: sketch, style frames, storyboard
 
-Asked after the yes to every storyboard, on its own and before any question about motion, in their language:
+Asked after the yes to **each** of the three, before the next step begins, in their language:
 
-> Shall I copy the design to a design app too?
-> 1. **Figma:** one frame per scene, live text, named layers. A new file appears in your account, or give me a link to yours.
+> Go on to the next step, or copy this to a design app first?
+> 1. **Go on.**
 > 2. **Illustrator:** a new document, one artboard per scene, live text. Illustrator opens on your computer.
-> 3. **Both.**
-> 4. **No, go on.**
+> 3. **Figma:** one frame per scene, live text, named layers. A new file appears in your account, or give me a link to yours.
+> 4. **After Effects:** one comp per scene with its layers and its length, and a main comp with the cuts, in the project that is open.
+> 5. **Other:** in your own words, for example "copy it to Figma, then go on", "only scenes 2 and 5", "another app".
 
-Recommend by what they said before: Figma when they design screens or share with a team, Illustrator when they draw or print, none when they only want the film. The answer is also the yes to open that app and to make that new file, nothing more.
+A question card with four places holds 1 to 4; its free field is Other. Several wishes in one answer are done in their order without another stop: copy, compare, give the link, begin the next step. Another app (Sketch, Affinity, Canva, Penpot, PowerPoint): offer the SVG files of each scene, which most of them open, and say what may be lost. Several are fine ("Figma and After Effects"). Not asked in lazy mode, nor for a step that the person left to you; the last message says that it can be done afterwards.
+
+| After the yes to | Command | Folder in `out/` |
+|---|---|---|
+| **Sketch** | `figma`, `ai` or `ae` with `styles.json <number>` (or several numbers, or `all`) | `figma-sketch-2`, `illustrator-sketch-2`, `after-effects-sketch-2` |
+| **Style frames** | the same with `looks.json <number>` | `figma-look-2` and so on |
+| **Storyboard** | the same with `board.json` | `figma`, `illustrator`, `after-effects` |
+
+Sketches arrive in grey, looks in their colours and fonts. A style frame without a length gets 3 s in After Effects.
+
+Recommend by what they said before: Figma when they design screens or share with a team, Illustrator when they draw or print, After Effects when they will animate there themselves, go on when they only want the film. The answer is also the yes to open that app and to make that new file, nothing more.
 
 Then one thing decides what happens next: **only a copy, or will they go on designing there?**
 
 - **Only a copy:** make it, compare, give the link or the path, go on. Put the round into the file name, so nobody takes an old copy for the current design.
-- **They go on there:** `board.json` and the animation wait. When they say they are finished, bring the changes home first: in Figma, read the frames again with the connector (texts, places, sizes, colours by layer name) and take a picture of each; from Illustrator, ask for an SVG or PNG of each artboard, or read the document with their yes. Change `board.json`, draw, show what you took over and what it forced, and take a new yes to the storyboard. There is no command that does this by itself, as there is for the canvas on Claude: check scene by scene against the pictures.
+- **They go on there:** the file of that stage and every later step wait (with `motion-process`: `copy <step> --to figma --until "they finish" --said "..."`). When they say they are finished, bring the changes home first: in Figma, read the frames again with the connector (texts, places, sizes, colours by layer name) and take a picture of each; from Illustrator, ask for an SVG or PNG of each artboard, or read the document with their yes; from After Effects, a still of each comp. Change `styles.json`, `looks.json` or `board.json`, draw, show what you took over and what it forced, and take a new yes to that step. There is no command that does this by itself, as there is for the canvas on Claude: check scene by scene against the pictures.
 
 An app or connector is missing: say so, offer the files in `out/frames/` (SVG) to drag in, and go on.
 
@@ -29,7 +40,7 @@ An app or connector is missing: say so, offer the files in `out/frames/` (SVG) t
 
 **With a Figma connector** (tools to create a file, upload assets and run plugin code):
 
-1. Ask which file: a new one, or a link to theirs. A new one appears in their account: say so, with its name.
+1. A new file, unless they gave a link to theirs; ask only when they never chose Figma. A new one appears in their account: say so, with its name.
 2. `figma board.json` writes one SVG per scene and `finish.js`.
 3. Ask the connector for one upload address per scene (`upload_assets`, `count` = number of scenes) and save its answer in a file, then `figma board.json --send answer.json`. The frames go straight to Figma.
 4. Run the text of `out/figma/finish.js` once with the connector's code tool. It turns the import into live text, rectangles, circles, pictures and paths with their names, and writes the notes below each frame. Frames of an earlier round stay; the new ones stand beside them.
@@ -46,7 +57,7 @@ HTML frames arrive as one picture each. If somebody wants to design on in Figma,
 
 Tested in After Effects 2027. Text colours per line need version 24.3 or newer.
 
-1. **Ask first**: they may have work open. The script adds a folder to the project that is open and changes nothing else, but it is their project. Offer to do it, or to let them run it.
+1. **Ask first**, unless they just chose After Effects at the copy question: that is the yes. They may have work open. The script adds a folder to the project that is open and changes nothing else, but it is their project. Offer to do it, or to let them run it.
 2. `ae board.json` writes `out/after-effects/storyboard-ae.jsx`.
 3. They run it: *File > Scripts > Run Script File*. Or, on a Mac, after their yes: `osascript -e 'tell application "Adobe After Effects 2027" to DoScriptFile "/full/path/storyboard-ae.jsx"'`. Do not save, close or change anything else of theirs.
 4. Read `report.txt` beside the script: scenes, their start and end, and problems (missing fonts, pictures). If scripts may not write files, a window shows the same text; the setting is *Settings > Scripting & Expressions*.
@@ -62,7 +73,7 @@ HTML frames arrive as one flat picture each: good as a template to trace, not to
 
 Tested in Illustrator 2027.
 
-1. **Ask first**, as above. The script makes a **new** document and touches no other.
+1. **Ask first**, as above, unless they just chose Illustrator at the copy question. The script makes a **new** document and touches no other.
 2. `ai board.json` writes `out/illustrator/storyboard-ai.jsx`.
 3. They run it: *File > Scripts > Other Script*. Or, after their yes, on a Mac: `osascript -e 'tell application "Adobe Illustrator" to do javascript (read POSIX file "/full/path/storyboard-ai.jsx" as «class utf8»)'`.
 4. The answer names artboards, objects and problems. The file is saved in `out/illustrator/`, with a new number if one exists.

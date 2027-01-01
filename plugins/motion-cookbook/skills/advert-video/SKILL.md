@@ -10,22 +10,21 @@ Nobody asked to see an advert. It has one job: to leave one picture and one name
 
 Read `references/craft.md` before designing. `references/study.md` says where the rules come from and what they cannot tell you.
 
-## Step by step, or straight to a draft
+## Step by step is the standard
 
 Unless the request already says which, ask this in your first message:
 
-1. **Step by step:** brief, script, sketch, style frames, storyboard, animation, sound. Each is approved before the next, and the person may bring any of them.
-2. **The short way:** the same in four stops: brief with script, sketch with style frames, storyboard, film.
-3. **Straight to a draft:** the parts below, with only their own questions.
-4. **Lazy mode:** Claude makes every choice, with free means only. All steps are still made and kept, so that they can look at the script, the sketch or the storyboard afterwards and change any of it.
+1. **Full, step by step (recommended):** brief, script, sketch, style frames, storyboard, animation, sound. Each is approved before the next, and the person may bring any of them.
+2. **Lean:** they approve brief and script, then the sketch; style frames and storyboard are made and kept by Claude, then they see the film.
+3. **Lazy mode:** Claude makes every choice, with free means only. All steps are still made and kept, so that they can look at the script, the sketch or the storyboard afterwards and change any of it.
 
-Recommend step by step from 15 s on, the short way for 6 s. "Quick" means 2, "a draft" means 3, "lazy", "you decide" or "no questions" means 4. **For 1, 2 and 4 the `motion-process` skill leads from here on** (type `advert`): go to its step 1 without asking for the way again. The directions of part 1 below are offered there, as part of the brief, and its questions replace the ones in this file.
+**Recommend only 1, for every film, short ones too**. Take 2 or 3 only when they choose it in words about the way of working ("lean", "only brief, script and sketch", "lazy", "you decide everything"). A short film, a near date, a full request or "go ahead" chooses nothing: ask, and without an answer it is 1. A fourth way is not in the list and never your idea: a **draft** without sketch, style frames or storyboard, by the parts below, when they ask for exactly that. **For 1, 2 and 3 the `motion-process` skill leads from here on** (type `advert`): go to its step 1 without asking for the way again. The directions of part 1 below are offered there, as part of the brief, and its questions replace the ones in this file.
 
-If `motion-process` is not installed, offer only 3 and go on.
+If `motion-process` is not installed, say so and give the command: `npx skills add gmttuts/motioncookbook --skill motion-process --skill storyboard`. If they go on without it, the processes still hold: in 1 stop for a yes after brief, script, sketch, style frames and storyboard, all shown before anything moves, in 2 after brief and script and after the sketch, and in both after the film.
 
 **Does a scene need somebody** (a person, mascot, animal, hands, a thing with legs)? Load the `2d-animation` skill for that scene: it asks which kind of character and where the drawing comes from, and makes it act. This film keeps leading. Use a character only when it causes something in the picture. Not installed: say so, and draw at most a hand or a simple object.
 
-**When a `process.json` lies in the project folder, way 1, 2 or 4 is under way.** Run the process script's `status`, then use this skill for its rules, not for its questions: choice and claims list (parts 1 and 2) are the brief; words, terms and prices (part 5) are the script; one picture (part 3) is the sketch. What is approved is not asked, offered or rewritten again. Times, words, order and pictures come from the approved `board.json`; here you decide how they move. A rule of this skill that an approved step breaks is named once, with a proposal; the person decides.
+**When a `process.json` lies in the project folder, one of the three is under way.** Run the process script's `status`, then use this skill for its rules, not for its questions: choice and claims list (parts 1 and 2) are the brief; words, terms and prices (part 5) are the script; one picture (part 3) is the sketch. What is approved is not asked, offered or rewritten again. Times, words, order and pictures come from the approved `board.json`; here you decide how they move. A rule of this skill that an approved step breaks is named once, with a proposal; the person decides.
 
 ## 1. Look, let the person choose
 

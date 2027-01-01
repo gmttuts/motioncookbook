@@ -1,6 +1,6 @@
 // Illustrator: one script that makes a NEW document with one artboard and one named layer per scene.
 import fs from 'node:fs'; import path from 'node:path';
-import { shapes, font, psName, put, asset, colour, pad, box, toPath, walk } from '../core.mjs';
+import { shapes, font, psName, put, outDir, asset, colour, pad, box, toPath, walk } from '../core.mjs';
 const rgb = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16));
 const JSX = `
 function run(){
@@ -35,8 +35,8 @@ export default function (b) {
     if (p.kind === 'text') return { k: 't', ...o, x: p.x, y: p.y, d: p.rot, ps: psName(font(b, p.font), p.weight), z: p.size, h: p.leading, t: p.track, a: p.align, l: p.lines.map(l => l.t), fc: p.lines.map(l => rgb(l.fill)) };
     if (p.kind === 'image') { const k = (p.fit === 'contain' ? Math.min : Math.max)(p.w / p.iw, p.h / p.ih); return { k: 'i', ...o, x: p.x, y: p.y, w: p.w, h: p.h, r: p.r, d: p.rot, iw: p.iw * k, ih: p.ih * k, f: asset(b, p.src) }; }
     return { k: 'g', ...o, l: p.children.map(conv), ...(p.clip ? { clip: p.clip.map(s => ({ c: s.closed, p: s.pts })) } : {}) }; };
-  const dir = path.join(b.dir, 'out', 'illustrator'); fs.mkdirSync(dir, { recursive: true }); let v = 1; const name = () => path.join(dir, `${b.brand.replace(/[^\p{L}\p{N}]+/gu, '-')}-storyboard-round-${b.round}${v > 1 ? '-' + v : ''}.ai`); while (fs.existsSync(name())) v++;
+  const dir = outDir(b, 'illustrator'); fs.mkdirSync(dir, { recursive: true }); let v = 1; const name = () => path.join(dir, `${b.brand.replace(/[^\p{L}\p{N}]+/gu, '-')}-${b.tag || `storyboard-round-${b.round}`}${v > 1 ? '-' + v : ''}.ai`); while (fs.existsSync(name())) v++;
   const D = { w: W, h: H, gap, cols, out: name(), s: b.scenes.map(s => ({ n: `${pad(s.no)} ${s.name}`, l: [{ k: 'r', n: 'Background', o: 1, f: rgb(colour(b, 'bg')), x: 0, y: 0, w: W, h: H, r: 0 }, ...shapes(b, s).map(conv)] })) };
   const f = put(b, 'illustrator', 'storyboard-ai.jsx', `// ${b.brand}: storyboard, round ${b.round}. In Illustrator: File > Scripts > Other Script. Makes a new document and saves it.\nvar D=${js(D)};${JSX}`);
-  return [`AI       ${f}`, 'Next     ask before touching Illustrator, then references/handoff.md, part 3'];
+  return [`AI       ${f}`, 'Next     ask before touching Illustrator, unless they chose it just now, then references/handoff.md, part 3'];
 }

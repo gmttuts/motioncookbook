@@ -16,18 +16,17 @@ Read `references/acting.md` before designing. `references/study.md` says where t
 
 Then that film leads: its look, times, words and storyboard hold. Do only this: part 2 (who, and where the drawing comes from) if it is still open, one line on **what the character causes** in each scene, and parts 4 to 6. Ask nothing that film has already settled. Hand back a scene that is a function of time, in the film's own size, colours and frame rate.
 
-## Step by step, or straight to a draft
+## Step by step is the standard
 
 For a film of its own, unless the request already says which, ask this in your first message:
 
-1. **Step by step:** brief, script, sketch, style frames, storyboard, animation, sound. Each is approved before the next, and the person may bring any of them.
-2. **The short way:** the same in four stops: brief with script, sketch with style frames, storyboard, film.
-3. **Straight to a draft:** the parts below, with only their own questions.
-4. **Lazy mode:** Claude makes every choice, with free means only. All steps are still made and kept.
+1. **Full, step by step (recommended):** brief, script, sketch, style frames, storyboard, animation, sound. Each is approved before the next, and the person may bring any of them.
+2. **Lean:** they approve brief and script, then the sketch; style frames and storyboard are made and kept by Claude, then they see the film.
+3. **Lazy mode:** Claude makes every choice, with free means only. All steps are still made and kept.
 
-Recommend step by step, with the most time for the character sheet. "Quick" means 2, "a draft" means 3, "lazy", "you decide" or "no questions" means 4. **For 1, 2 and 4 the `motion-process` skill leads from here on** (type `animation`): go to its step 1 without asking for the way again. If it is not installed, offer only 3 and go on.
+**Recommend only 1, for every film, short ones too**, with the most time for the character sheet. Take 2 or 3 only when they choose it in words about the way of working ("lean", "only brief, script and sketch", "lazy", "you decide everything"). A short film, a near date, a full request or "go ahead" chooses nothing: ask, and without an answer it is 1. A fourth way is not in the list and never your idea: a **draft** without sketch, style frames or storyboard, by the parts below, when they ask for exactly that. **For 1, 2 and 3 the `motion-process` skill leads from here on** (type `animation`): go to its step 1 without asking for the way again. If it is not installed, say so and give the command: `npx skills add gmttuts/motioncookbook --skill motion-process --skill storyboard`. If they go on without it, the processes still hold: in 1 stop for a yes after brief, script, sketch, style frames and storyboard, all shown before anything moves, in 2 after brief and script and after the sketch, and in both after the film.
 
-**When a `process.json` lies in the project folder, way 1, 2 or 4 is under way.** Run the process script's `status`, then use this skill for its rules, not for its questions: part 1 is the brief, part 2 belongs to brief and style frames, part 3 is script and sketch, parts 4 to 6 the animation. What is approved is not asked again.
+**When a `process.json` lies in the project folder, one of the three is under way.** Run the process script's `status`, then use this skill for its rules, not for its questions: part 1 is the brief, part 2 belongs to brief and style frames, part 3 is script and sketch, parts 4 to 6 the animation. What is approved is not asked again.
 
 ## 1. What kind of film?
 

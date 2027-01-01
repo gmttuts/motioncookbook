@@ -31,6 +31,7 @@ jobs:
       - run: node tools/prompt-library.mjs
       - run: node tools/film-skills.mjs --check
       - run: node tools/safety.test.mjs
+      - run: node tools/process.test.mjs # a step of the film process is never left out without the person's words
       - run: node tools/safety.mjs # prompt injection and harmful instructions; every linked repository needs a safety record
 
   build:

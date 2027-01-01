@@ -1,5 +1,7 @@
 # Lazy mode: you decide, they look afterwards
 
+**In the lean way** brief, script and sketch are theirs and approved; this page then holds for everything after the sketch.
+
 The person wants a good film without being asked. You take every decision a studio would bring to them, with free means only, and leave a trail that they can walk back.
 
 ## Start
@@ -41,7 +43,7 @@ Take the first that fits; the film decides, not the list.
 | Style frames | Three looks of the same two to four scenes of the sketch, with no `ALIKE` between them, from different groups of `looks.md`, or inside the group they named (with a person choosing five are recommended; here three show the range) | They named a number; a brand with strict rules: two |
 | Pictures | The brand's own first, then real screens built in HTML, then a look that needs no pictures | No service, whatever it costs. Never clip art in place of a missing photograph: choose another look |
 | Animatic | Skipped | |
-| Copy to Figma or Illustrator | No. Offer it at the end | |
+| Copy to Illustrator, Figma or After Effects | No. Offer it at the end | Lean: asked after the sketch |
 | Animated with | HyperFrames. If it cannot run: one web page that moves, and say that there is no video file | A Remotion project is there already |
 | Music | The first kind from `music.md`, a track from a free library **that needs no credit** (Mixkit, HoliznaCC0) | Nothing may be downloaded: quiet notes made in code, and two links |
 | Effects | Made by you, on what is seen, in the key of the track | |

@@ -18,14 +18,24 @@ Speak the person's language in messages and on the board (`"ui"`: `vi` or `en`).
 |---|---|---|
 | 1 | Look at what there is | |
 | 2 | Ask the basics in one message | type, length, language, frame, voice |
-| 3 | Draw five ways of telling it, or as many as they want | the way |
-| 4 | Grey board | notes, as many rounds as it takes, then "approved" |
-| 5 | Where the pictures come from, five looks or as many as they want, then the board in the chosen one | the source of the pictures; the look; then notes, then "approved" |
-| 6 | Hand over | where it goes |
+| 3 | **Sketch:** five ways of telling it, or as many as they want, every scene in grey | the three answers, then the copy question |
+| 4 | The chosen sketch worked out: lines, times, cuts | notes, if something changed |
+| 5a | **Style frames:** where the pictures come from, then five looks or as many as they want | the source of the pictures; the three answers, then the copy question |
+| 5b | **Storyboard:** every scene in the chosen look | the three answers, then the copy question |
+| 6 | Hand over, or go on to the film | where it goes |
+
+**The same four parts at every picture step, sketch, style frames and storyboard. None is left out, and each step has its own yes:**
+
+1. **Show** it as pictures, recommend one with a reason.
+2. **Three answers:** *1. approve, or choose a number · 2. tell me what to change · 3. **edit it yourself**, I open it in Claude's Design.* In Vietnamese: *1. Duyệt, hoặc chọn một số · 2. Nói tôi sửa gì · 3. **Tự sửa trực tiếp**, tôi mở trong Design của Claude.* And always **Other** · **Khác**: their own words. Details in part 4.
+3. **Wait for the yes.** Notes and edits come home first, then it is shown again.
+4. **After the yes, the copy question:** *Go on to the next step, or copy this to a design app first?* **Go on · Illustrator · Figma · After Effects · Other** (several are fine). In Vietnamese: *Làm bước tiếp theo luôn, hay chép sang Illustrator, Figma hoặc After Effects trước? Hoặc khác, bạn nói theo ý mình.* A yes that already says it ("good, go on") is not asked again. How: `references/handoff.md`, "A copy after every yes".
+
+**Other often holds several wishes in a row**: "number 2, copy it to Figma, then go on" · "duyệt số 2, chép sang Figma rồi qua bước tiếp theo". Do all of them in their order, without asking in between: take the yes, make the copy, give the link, begin the next step with its own questions. Repeat the order in one line before you start. Only what really is unclear is asked. "Mix 2 and 4", "another app" or "only scene 3" are good answers too: say what is possible and do it.
 
 **Lazy mode** ("lazy", "you decide", "don't ask me anything") removes every stop. **With `motion-process` installed, its page on lazy mode (`lazy.md`) leads**: ways of telling and looks are still drawn and compared, you choose, and everything is kept to be looked at later. This skill alone: no stops at 2, 3 and 4; choose, and list what you chose at the top of the reply, the ones that could be wrong first. The real look is still shown before anything is handed over. If they also said "and then export", go on to code and plan files, but still draw and look at both rounds, show them with the result, and say that nobody has approved them yet; missing pictures are then drawn as shapes and listed.
 
-**When a `process.json` lies in the project folder**, the `motion-process` skill leads: its brief and script are approved, so parts 1 and 2 are done. Take the lines and lengths from `SCRIPT.md`, keep the idea that was chosen there, draw the styles as grey sketches of that one idea, and record each showing and each answer with its script.
+**When a `process.json` lies in the project folder**, the `motion-process` skill leads: its brief and script are approved, so parts 1 and 2 are done. Take the lines and lengths from `SCRIPT.md`, keep the idea that was chosen there, draw the styles as grey sketches of that one idea (or one sketch for each idea they kept), and record each showing and each answer with its script.
 
 ## 1. Look first
 
@@ -71,7 +81,7 @@ node <skill>/scripts/storyboard.mjs styles styles.json
 
 **The choice they get, every time the sketches are shown** (words and rules: "Three answers" below): *1. choose a number · 2. tell me what to change · 3. change it yourself: I open it in Claude's Design.* For 3: `storyboard.mjs claude styles.json`, one row of artboards per sketch. Bring the edits home **before** `take`, or the board is made from the old drawing.
 
-**After the choice** `node <skill>/scripts/storyboard.mjs take styles.json 2` turns option 2 into `board.json`, with all its scenes, lengths and drawings.
+**After the choice comes the copy question** (`figma`, `ai` or `ae` with `styles.json 2`), then `node <skill>/scripts/storyboard.mjs take styles.json 2` turns option 2 into `board.json`, with all its scenes, lengths and drawings.
 
 Ten or more: two sheets of five, and they keep the best two or three for a second look. Asked for one style by name: skip this step. Lazy mode: no questions; 2D unless the idea needs a real thing and this computer can draw it, then draw them, choose, go on. The chosen `"means"` goes into `board.json` and stays.
 
@@ -105,7 +115,7 @@ Tell the person in a few lines: what the film is in one sentence, what you are u
 2. **Tell you what to change**, by number of scene or option.
 3. **Change the design themselves:** *I open it in Claude's Design; you retype, move, resize, recolour, delete or add, and say "done".* In Vietnamese: *Bạn tự sửa: tôi mở trong Design của Claude, bạn sửa chữ, vị trí, cỡ, màu, thời lượng rồi báo "xong".*
 
-With buttons or a question card, the third is a button of its own ("Edit it myself" · "Tự sửa").
+With buttons or a question card, the third is a button of its own ("Edit it myself" · "Tự sửa"), and there is always a free field for **Other**; if the card has none, or in plain text, write it as the last line: *Khác: bạn nói theo ý mình, ví dụ "duyệt số 2, chép sang Figma rồi làm tiếp"*. The copy question is never on this card: it comes after the yes.
 
 | Stage | Command | On the canvas |
 |---|---|---|
@@ -141,7 +151,7 @@ Only a clear yes moves the board on.
 
 **Then the look, on two to four scenes taken from the approved sketch.** **Always ask how many looks**, also when the number of sketches was asked before: **3 · 5 (Recommended) · 10 · Other** (lazy mode: three, no question). Read `references/visual.md` (what makes a frame look like a real film) and choose from the 70 in `references/looks.md`, from different groups. With the film skill for this kind installed (launch-video, saas-explainer, knowledge-explainer, showreel, logo-animation, brand-motion, advert-video, title-sequence, 2d-animation), read what its `craft.md` says about the look first. Draw the same scenes of the approved grey board (a full one, one with words, the end) in each look.
 
-**Anything that must be believed is built, not drawn:** screens, papers, products and light as HTML frames (`"kind": "html"`, end of `visual.md`), or as pictures; paper, heavy letters and other matter in a small real 3D scene (`references/real-space.md`: stills of it are the board). Plain vector layers are for the grey round, for logos, and for looks that are drawn on purpose. `looks.json` names the board and gives each option its own colours, fonts and, where the drawing differs, its own frames (`references/board-format.md`, "Styles and looks"); `storyboard.mjs styles looks.json` puts them side by side. **After `styles looks.json` read what it says about likeness.** `ALIKE`: two options are one drawing in two coats; draw one again before anybody sees the sheet. Looks differ in something a stranger would name, such as a real screen very near, a dark room, a photograph, print, only type; another colour is not another look. Recommend one and offer the three answers of part 4: choose, tell me, or **change it yourself in Claude's Design** (`storyboard.mjs claude looks.json`). Wait. Edits come home before the board is drawn in that look; a changed colour, place or word of a look holds for every scene of the board.
+**Anything that must be believed is built, not drawn:** screens, papers, products and light as HTML frames (`"kind": "html"`, end of `visual.md`), or as pictures; paper, heavy letters and other matter in a small real 3D scene (`references/real-space.md`: stills of it are the board). Plain vector layers are for the grey round, for logos, and for looks that are drawn on purpose. `looks.json` names the board and gives each option its own colours, fonts and, where the drawing differs, its own frames (`references/board-format.md`, "Styles and looks"); `storyboard.mjs styles looks.json` puts them side by side. **After `styles looks.json` read what it says about likeness.** `ALIKE`: two options are one drawing in two coats; draw one again before anybody sees the sheet. Looks differ in something a stranger would name, such as a real screen very near, a dark room, a photograph, print, only type; another colour is not another look. Recommend one and offer the three answers of part 4: choose, tell me, or **change it yourself in Claude's Design** (`storyboard.mjs claude looks.json`). Wait. **After their choice the copy question** (`figma`, `ai` or `ae` with `looks.json <n>`). Edits come home before the board is drawn in that look; a changed colour, place or word of a look holds for every scene of the board: carry it into `board.json` yourself, the command changes only `looks.json`.
 
 Then run `round`, set `"stage": "brand"`, fill `theme` and `fonts` with the brand's real values, and draw the pictures. The layout and the times that were approved stay. If the real picture forces a change, show it as a change.
 
@@ -151,7 +161,7 @@ Never put in a picture found somewhere, and never let a drawn screen look like a
 
 Draw, look, show, offer the three answers (approve, tell me, change it yourself in Claude's Design), wait, as in part 4. The two rounds are separate: a yes to the grey board is not a yes to this one.
 
-**After the yes, and before anything about motion, ask every time, as a question of its own:** *Shall I copy the design to Figma or Illustrator too?* Four answers: **Figma**, **Illustrator**, **both**, **no, go on**. Make the copy, then go on. Skip the question only when they have already answered it for this film. `references/handoff.md`, "A copy while the design is still open", has the words and what to do when they change things there. The same question fits the two or three looks and the grey board when they ask to work on them in an app.
+**After the yes, and before anything about motion, the copy question** once more, for the whole storyboard: **Go on · Illustrator · Figma · After Effects.** An answer at the sketch or the style frames does not count for this step: it is another picture. Make the copy, then go on. `references/handoff.md`, "A copy after every yes", has the words and what to do when they change things there.
 
 ## 6. Hand over
 

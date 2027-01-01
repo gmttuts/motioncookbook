@@ -81,6 +81,18 @@ export async function styles(b) {
   const file = path.join(out, path.basename(b.file, '.json') + '.html'); fs.writeFileSync(file, page(b, `${b.brand}: ${b.title || U.pick}`, [...css].join(''), body)); return file;
 }
 
+// One option of styles.json or looks.json as a small board of its own, to be copied into a design app.
+export function pick(b, no) {
+  const o = b.options[no - 1]; if (!o) fail(`There is no option ${no} in ${path.basename(b.file)}: it has ${b.options.length}.`);
+  const from = b.board ? load(path.resolve(b.dir, b.board)) : null, base = from || b; let t = 0;
+  const scenes = o.frames.map((f, i) => {
+    const s = structuredClone(typeof f === 'string' ? from?.scenes.find(x => x.id === f) : f); if (!s) fail(`Option "${o.name}": no scene "${f}"${from ? ` in ${b.board}` : ''}`);
+    const d = +s.duration || 3, x = { ...s, no: i + 1, id: String(s.id || `s${i + 1}`).toLowerCase().replace(/[^a-z0-9-]+/g, '-'), name: s.name || s.see || `${i + 1}`, duration: d, start: Math.round(t * 1000) / 1000 }; t += d; x.end = Math.round(t * 1000) / 1000; return x;
+  });
+  const { options, ...film } = b;
+  return { ...film, style: o.name, stage: b.sketch ? 'grey' : 'brand', theme: { ...base.theme, ...b.theme, ...o.theme }, fonts: { ...base.fonts, ...b.fonts, ...o.fonts }, scenes, duration: Math.round(t * 1000) / 1000, total: Math.round(t * 1000) / 1000, tag: `${b.sketch ? 'sketch' : 'look'}-${no}` };
+}
+
 // The chosen sketch becomes the board: the same scenes, lengths and drawings, to be refined, then finished in the chosen look.
 export function take(b, no, to = 'board.json') {
   const o = b.options?.[no - 1], out = path.join(b.dir, to); if (!o) fail(`There is no option ${no} in ${path.basename(b.file)}: it has ${b.options?.length || 0}.`); if (fs.existsSync(out)) fail(`${to} is there already. Keep it with "round", or give another name.`);

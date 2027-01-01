@@ -1,6 +1,6 @@
 {
   "name": "motion-cookbook",
-  "version": "0.9.1",
+  "version": "0.9.2",
   "description": "Eleven skills for making films: a studio process with an approval at each step, storyboards, and nine kinds of film (launch video, SaaS explainer, knowledge explainer, showreel, logo animation, brand motion, advert, titles, 2D character animation) written from a study of 6,295 released films, plus tested HyperFrames motion templates with Vietnamese and English demos and a read-only MCP (search_entries, get_entry).",
   "author": {
     "name": "Motion Cookbook",

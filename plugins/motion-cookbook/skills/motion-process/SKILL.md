@@ -1,6 +1,6 @@
 ---
 name: motion-process
-description: Take a motion or animation film through a studio's whole process, one approved step at a time - brief, script, sketch, style frames, storyboard, animation with sound, final files. Use when someone wants to make a film step by step, asks for the full process or workflow of a motion design studio, wants to approve each stage, asks for lazy mode (Claude makes every choice with free means and keeps all steps for review), works for a client, brings a brief or a script and wants a film from it, or wants to go from storyboard to video. Works for launch films, software explainers, knowledge films, showreels, logo animations, brand films, adverts, and titles and openers, animated with HyperFrames, Remotion, After Effects, plain web code or another tool. For only a storyboard use storyboard; for a quick draft without stops use the film skill itself.
+description: Take a motion or animation film through a studio's whole process, one approved step at a time - brief, script, sketch, style frames, storyboard, animation with sound, final files. Use when someone wants to make a film step by step, asks for the full process or workflow of a motion design studio, wants to approve each stage, asks for lazy mode (Claude makes every choice with free means and keeps all steps for review), works for a client, brings a brief or a script and wants a film from it, or wants to go from storyboard to video. Works for launch films, software explainers, knowledge films, showreels, logo animations, brand films, adverts, and titles and openers, animated with HyperFrames, Remotion, After Effects, plain web code or another tool. For only a storyboard use storyboard.
 license: Apache-2.0
 ---
 
@@ -30,6 +30,12 @@ It needs the `storyboard` skill for steps 3 to 5 and one film skill for the craf
 - **Every step starts with who does it**: "Do you have one, or shall I write it?" Their words stay as they are. What you add to fit a form, such as pictures and seconds beside their lines, is marked as yours. Problems are named, with a proposal; nothing is rewritten in silence.
 - **Every step ends with one question**: approved, or what should change? Then stop. Only a clear yes in their own words closes a step. "Nice" about one frame is not a yes, and neither are silence or a yes to an earlier step.
 - **Show, then ask about that step only.** At the sketch nobody discusses colour, at the style frames nobody discusses the lines. Notes for a later step are written down and kept for it.
+- **You never leave out a step.** Only they can, in words about that step. You think sketch, style frames or storyboard are not needed because the film is short, the look is known, they are in a hurry or liked a test? Then ask: *Leave out style frames and storyboard and animate now, or do every step?* Their answer goes into `skip look board --said "..."`.
+- **One answer closes one step.** "Number 3 is good" chooses a sketch; it does not approve the look, the storyboard or the film.
+- **"All three", "make mockups of them", "try every idea" widens the step you are in, it does not jump ahead.** After the ideas it means three grey sketches with every scene, not three films. Their wish closes the script with all ideas open: `approve script --file all --said "..."`; one sketch is drawn for each idea, nobody asks how many, and they choose the idea at the sketch.
+- **Nothing moves before the storyboard has its yes.** They ask for movement or music earlier: say which steps that jumps over and ask whether to do them first. A test of movement they asked for is a test: it is shown beside its step, never instead of it, and never becomes the finished film. The same holds for the short grey movements that show a logo idea or a character: they belong to the sketch (or the character sheet), stand beside its pictures, and close nothing else.
+- **A new idea starts again at the brief, in the same way of working.** Ideas change quickly; the steps do not.
+- **Every stop begins with where they are:** *Step 3/7 · Sketch. After your yes: style frames.* `show` prints the line.
 - **Two rounds are usual, more are fine.** At the third round on one step, offer two clear alternatives.
 - **Going back is allowed.** Say what it costs: which later steps have to be looked at again.
 - **What they already have comes first, not in its turn.** They arrive with a script or a sketch: check it, write the earlier steps from it, and show both in one message (`show script SCRIPT.md --brought "I have a script"`, then `approve brief script`). Nobody is asked twice.
@@ -45,7 +51,7 @@ node <skill>/scripts/process.mjs change script --said "line 3 is too long"
 node <skill>/scripts/process.mjs status                          # also after a pause, or in a new session
 ```
 
-It refuses a step whose earlier ones are open or whose approved work was changed since, and refuses to approve what changed after it was shown. Never write an approval that the person did not give: `--said` holds their words.
+It refuses a step whose earlier ones are open or whose approved work was changed since, refuses to approve what changed after it was shown, to leave out a step without their words, and to close two steps with one old answer. A refusal is the reason to ask them, not something to work around. After a pause, a new session or a shortened conversation run `status` before anything else: it says what comes next. Never write an approval that the person did not give: `--said` holds their words.
 
 ## The first message
 
@@ -55,19 +61,23 @@ Look at what they gave you first: the link, the files, the logo. Then, in one me
 
 1. two lines on what you found;
 2. which kind of film it is, and why, if they did not say;
-3. the way, unless they or a film skill have settled it: **step by step** (every step its own yes; recommended for a client, a new brand or a film over 15 s), or the **short way** (four stops: brief with script, sketch with style frames, storyboard, finished film with sound; good for a logo, a 6-second advert, a small job). "Quick" means the short way;
+3. then the way, as a question of its own, unless they or a film skill have settled it: **full** (*làm kĩ, duyệt từng bước*; every step its own yes; **the standard, recommended for every kind and length**), **lean** (*làm tinh gọn, duyệt brief, kịch bản và sketch*; they approve brief and script together, then one sketch, then see the film), or **lazy mode** (*Claude tự quyết*) below. In this order; name the steps they will approve in each; never mark lean or lazy as recommended and never describe full as slow. Take lean or lazy mode only when they choose it in words about the way of working, and give those words to `start --way short --said "..."`. "Quickly, please", a short film or a near date is not a choice: ask;
 4. "Do you have a brief, or shall I write it from this?", with the questions of step 1 that are still open.
 
 Speak their language. The language of the film is a separate question.
 
-The third way is **lazy mode**: you decide everything, with free means only, and they look at the result and at every step afterwards. "Lazy", "you decide", "no questions", "just make it" mean this one.
+After their answer repeat the way in one line with the stops you will make: *Full, then: I wait for your yes after the brief, script, sketch, style frames, storyboard and film.*
+
+**Lean** is full up to the sketch and lazy after it. Brief and script are shown and approved, together if they like. The sketch is step 3 as written below, with its two questions, and gets its own yes: a wrong idea costs minutes here and the whole film later. Everything after the sketch is chosen as `references/lazy.md` says, with what they answered already; style frames and storyboard are still made, looked at hard and filed with `keep`, then `skip animatic --why "straight to animation"`; tool, music and effects are chosen too. Nobody is stopped for them. Say it once, with the sketches: *after your choice I use only free things, and that includes downloading one free music track.* With the film they get one line: *looks and storyboard are kept: say if you want to see or change one.* `start --type launch --way short --said "..."`.
+
+The third way is **lazy mode**: you decide everything, with free means only, and they look at the result and at every step afterwards. "Lazy", "you decide everything", "no questions" mean this one. "You choose" about one question, "feel free" or "go ahead" answer that question only.
 
 ## Lazy mode
 
 The person hands you every choice. **It saves them the questions, not the work:** brief, script, sketch, style frames, storyboard, film with sound and final files are all made, in this order and as carefully as with approvals, and kept so that they can look at any of them later. Read `references/lazy.md` first: what you may decide, the standard choices, the check before each step is closed, what still needs the person, and the last message.
 
 ```bash
-node <skill>/scripts/process.mjs start --type launch --way lazy --ui en
+node <skill>/scripts/process.mjs start --type launch --way lazy --said "lazy, you decide" --ui en
 node <skill>/scripts/process.mjs keep look out/looks.png --why "B: ..." --aside "A: ... · C: ..."   # after every step
 node <skill>/scripts/process.mjs review                                                             # REVIEW.html, at the end
 ```
@@ -107,7 +117,7 @@ Films without lines have another second step: a logo its idea, a showreel its ru
 
 ## 3. Sketch
 
-The idea was chosen in step 2 and is not asked again. **Ask two things in one message, before anything is drawn:**
+The idea was chosen in step 2 and is not asked again (unless they kept several: then each sketch is one idea). **Ask two things in one message, before anything is drawn:**
 
 - ***2D, 3D or mixed?*** **2D · 3D · Mixed · You suggest**. Look at the computer first (`storyboard.mjs machine`), recommend one for this film with a reason, and say what each needs here. Table and words: storyboard skill, `means.md` in its references.
 - ***How many sketches?*** **3 · 5 (Recommended) · 10 · Other**, their own number.
@@ -118,11 +128,26 @@ Then: *How should it be shown?* Show that many ways with their eyes, not in word
 
 **The ways must also begin, join and end differently.** When the film skill of this kind is installed, its `moments.md` (for a logo `resolves.md`) names the default of the kind and many other ways with their causes. No two sketches share an ending, and none is the default.
 
-**Each way shows the whole film**, every scene with its length and one line on what is seen, not three samples. The chosen one becomes the board (`storyboard.mjs take styles.json <n>`) and is worked out: storyboard skill, part 4. Ask by scene number: *Keep going with this sketch, or change something?* 
+**Each way shows the whole film**, every scene with its length and one line on what is seen, not three samples. The chosen one becomes the board (`storyboard.mjs take styles.json <n>`) and is worked out: storyboard skill, part 4. Ask by scene number: *Keep going with this sketch, or change something?* They named a number and nothing in that sketch changed since: that is the yes to step 3 and to nothing more. The worked-out board is not shown apart; when order, times or words had to change against the sketch they chose, name it at the next stop, in the lean way in one line before you go on. 
 
-**Three answers at the sketches, the style frames and the storyboard, every time one of them is shown:** *1. approve, or choose a number · 2. tell me what to change · 3. **change the design yourself**, I open it in Claude's Design.* With buttons, the third is one of them. When they choose it: open it, give the link, wait for their "done", bring their edits home, then go on. Rules: storyboard skill, "Three answers" in part 4; how: its `claude-canvas.md`.
+**Three answers at the sketches, the style frames and the storyboard, every time one of them is shown:** *1. approve, or choose a number · 2. tell me what to change · 3. **change the design yourself**, I open it in Claude's Design · **Other**, in your own words.* With buttons, the third is one of them, and the free field is Other. It needs Claude with artifacts on claude.ai; with another assistant, or without those tools, offer instead notes by scene number or a copy in Figma. When they choose it: open it, give the link, wait for their "done", bring their edits home, then go on. Rules: storyboard skill, "Three answers" in part 4; how: its `claude-canvas.md`.
+
+### After the yes: go on, or copy it to a design app first?
+
+**Asked after the yes to the sketch, to the style frames and to the storyboard, each time**, in the full way; in the lean way after the sketch. First the yes, then this question, then the next step:
+
+***Go on to the next step, or copy this first?*** **Go on · Illustrator · Figma · After Effects · Other** (several are fine). *Làm bước tiếp theo luôn, hay chép sang Illustrator, Figma hoặc After Effects trước? Hoặc khác, bạn nói theo ý mình.*
+
+- Their yes says it already ("good, go on", "duyệt, chép qua Figma"): do that, do not ask.
+- **Other holds wishes in a row**, such as "copy it to Figma, then the next step" · "chép sang Figma rồi qua bước tiếp theo": repeat the order in one line, then do it all without another stop: `approve`, `copy --to figma`, the copy, its link, and the questions of the next step.
+- Say what each gives, that a new Figma file appears in their account, and that Illustrator or After Effects has to be open on their computer. This answer is also the yes to open that app, nothing more.
+- Record it: `copy sketch --to figma --said "..."`, or `--to none`. The script refuses the next step until this is answered.
+- **Only a copy**, or will they go on designing there? If they go on: `--until "they finish"`; everything later waits, their changes come home and the step gets a new yes.
+- Commands, and how changes come back: storyboard skill, `handoff.md`, "A copy after every yes".
 
 ## 4. Style frames
+
+**Always made, also when the look seems clear:** a known brand, a character they already have or a page to follow still leaves light, depth, type and ground open. Then the looks stay close to it; they are not left out.
 
 Ask first: ***How many looks shall I draw?*** **3 · 5 (Recommended) · 10 · Other**: their own number, or a look they already have in mind. One is enough only when the brand's rules leave no room. Ten: draw them in two groups of five, so that comparing stays easy, and let them keep the two or three best.
 
@@ -134,7 +159,7 @@ Take **two to four scenes from the approved sketch**: a full one, one with words
 
 `looks.json` for the storyboard skill's `styles` command: `"board": "board.json"`, and per option `name`, `why`, its own `theme` and `fonts`, and `frames`: a scene's id to reuse it, or new `layers`.
 
-For each: what it is, why it suits them, what it costs in the animation ("needs real photos", "slowest to animate"). Recommend one, and give the three answers of step 3; for *change it yourself*, `storyboard.mjs claude looks.json`. Mixing two is a normal answer: draw the mix once and show it.
+For each: what it is, why it suits them, what it costs in the animation ("needs real photos", "slowest to animate"). Recommend one, and give the three answers of step 3; for *change it yourself*, `storyboard.mjs claude looks.json`. Mixing two is a normal answer: draw the mix once and show it. **After the yes: go on, or copy it first?** as at the sketch.
 
 Pictures that are still missing after the choice: make one sample first, then the rest at step 5.
 
@@ -144,7 +169,7 @@ Pictures that are still missing after the choice: make one sample first, then th
 
 Storyboard skill, part 5: **the approved sketch, scene by scene, refined and drawn in the chosen look**, with its time, movement, line, sound and cut. All pictures are made now, from the source chosen at step 4. The order and the times of the sketch stay. Where the look forces a change, say so.
 
-Give the three answers of step 3 again: approve, tell me, or **change it yourself in Claude's Design**, where words, places, colours and times can be changed by hand.
+Give the three answers of step 3 again: approve, tell me, or **change it yourself in Claude's Design**, where words, places, colours and times can be changed by hand. **After the yes: go on, or copy it first?** as at the sketch.
 
 Say that **the button on the page plays the board at its real speed**: this is the moment to notice a scene that is too short. After this yes, words, order, times and look are fixed; the animation decides only how things move.
 
@@ -156,13 +181,9 @@ A logo has no cuts to test: say nothing, the script has closed this step. For ev
 - **They want it:** the board as a film with its real cuts, a draft of the voice, and music or a click at its tempo; nothing moves yet. From the code hand-over of the storyboard skill, rendered as a draft.
 - **Say honestly when it is worth more:** the animation is drawn by hand in After Effects, or each shot costs money in a video model. Then a late change of timing is dear.
 
-### Copy the design to Figma or Illustrator: ask before the animation
-
-After the yes to the storyboard, and **before anything about motion or sound**, a question of its own: ***Shall I copy the design to a design app too?*** **Figma** · **Illustrator** · **both** · **no, go on.** Never put it on the same card as the question about the animation tool: first the answer, then the copy, then step 6. Say what each gives (frames or artboards per scene, live text, named layers), that a new Figma file appears in their account, and that Illustrator has to be open on their computer. If they say yes, ask or read from their answer: *only a copy, or will you go on designing there?* How, and how changes made there come back: storyboard skill, part 5 and `handoff.md`. Finish it while the storyboard is fresh, then go on to motion. If they go on designing there, the animation waits for them.
-
 ## 6. Animation and sound
 
-The question about copying the design is answered and the copy is made. Run `ready film`. Ask: *What shall it be animated with?* Recommend one from `references/animate.md`:
+The copy question after the storyboard is answered and the copy is made. It is never on the same card as the questions of this step. Run `ready film`. Ask: *What shall it be animated with?* Recommend one from `references/animate.md`:
 
 1. **HyperFrames:** code, from HTML, a video file.
 2. **Remotion:** code, from React; companies of four or more need a licence.

@@ -3,11 +3,11 @@
 import fs from 'node:fs'; import path from 'node:path'; import crypto from 'node:crypto';
 const STEPS = ['brief', 'script', 'sketch', 'look', 'board', 'animatic', 'film', 'final'];
 const TYPES = ['launch', 'saas', 'knowledge', 'showreel', 'logo', 'brand', 'advert', 'title', 'animation'];
-// Short way: the steps of one group may be shown and approved together.
-const GROUPS = { full: STEPS.map(s => [s]), short: [['brief', 'script'], ['sketch', 'look'], ['board'], ['animatic'], ['film', 'final']], lazy: STEPS.map(s => [s]) };
+// Lean (short): brief and script are approved, together if they like, then the sketch; Claude makes and keeps look and board itself and shows the film.
+const GROUPS = { full: STEPS.map(s => [s]), short: [['brief', 'script'], ['sketch'], ['look'], ['board'], ['animatic'], ['film', 'final']], lazy: STEPS.map(s => [s]) };
 const NAME = {
   en: { brief: 'Brief', script: 'Script', sketch: 'Sketch', look: 'Style frames', board: 'Storyboard', animatic: 'Animatic', film: 'Animation and sound', final: 'Final files' },
-  vi: { brief: 'Brief', script: 'Kịch bản', sketch: 'Phác thảo', look: 'Khung phong cách', board: 'Storyboard', animatic: 'Animatic', film: 'Chuyển động và âm thanh', final: 'Tệp cuối' }
+  vi: { brief: 'Brief', script: 'Kịch bản', sketch: 'Phác thảo (sketch)', look: 'Khung phong cách (style frame)', board: 'Storyboard', animatic: 'Animatic', film: 'Chuyển động và âm thanh', final: 'Tệp cuối' }
 };
 const STATE = {
   en: { open: 'not started', shown: 'waiting for you', changing: 'being changed', approved: 'approved', skipped: 'skipped', assumed: 'not approved: no questions wanted' },
@@ -15,21 +15,43 @@ const STATE = {
 };
 const NO = { brief: '1', script: '2', sketch: '3', look: '4', board: '5', animatic: '5b', film: '6', final: '7' };
 const HELP = `node process.mjs <command>, run in the project folder
-  start --type ${TYPES.join('|')} [--way full|short|lazy] [--ui en|vi]
+  start --type ${TYPES.join('|')} [--ui en|vi]      step by step: the standard
+  start --type ... --way short|lazy --said "their words"   only when they chose that way themselves
+  way full|short|lazy --said "their words"   they want to work differently from now on
   status                             where the film stands, and what no longer matches an approval
   ready <step>                       exit 1 if an earlier step is open, or approved work was changed since
   show <step> <file> [file ...]      keep this version, then show it to the person
   show <step> <file> --brought "their words"   something they already have, before the earlier steps are closed
-  approve <step> [step] --said "their words" [--file the version they chose]
+  approve <step> [step] --said "their words" [--file the version they chose, or all: every idea goes on to the sketch]
+  copy sketch|look|board --to none|illustrator|figma|aftereffects[,...] --said "their words" [--until "they finish there"]
+                                     after every yes to a picture step: go on, or a copy for a design app first
+  home <step> --said "their words"   they have finished in the app and nothing changed (changed: show the step again)
   change <step> --said "their words"
-  skip <step> --why "..."            the person does not want this step
-  assume <step> --why "..."          only when they asked for no questions
-  keep <step> <file> [file ...] --why "what you chose and why" [--aside "what you set aside"]   lazy mode: file the step, go on without a stop
+  skip <step> [step] --said "their words"   they said themselves that they do not want this step; your own reason is not enough
+  skip animatic --why "..."          the only step you may leave out yourself
+  assume <step> --why "..."          lazy mode only
+  keep <step> <file> [file ...] --why "what you chose and why" [--aside "what you set aside"]   lazy, and look and board of the lean way: file the step, go on without a stop
   review                             writes REVIEW.html: every step with its files, choices and reasons
   reopen <step> --why "..."          go back; every later approval is looked at again
   redo <what> --said "their words"    after the finished film: script | sketch | look | board | motion | music | voice | effects | files
   time SCRIPT.md --lang en|vi [--speed 3]   speaking time of each line against its seconds; --speed when the real voice was measured
 steps: ${STEPS.join(', ')}`;
+// Said again after every command, so that it is still there when a long conversation was shortened.
+const DO = {
+  brief: 'Now: one page, show it, wait.', script: 'Now: lines with seconds, show them, wait.',
+  sketch: 'Now: ask 2D, 3D or mixed and how many sketches; draw every scene in grey as pictures; show, wait. Nothing finished, nothing moving.',
+  look: 'Now: ask how many looks and where the pictures come from; draw the same two to four scenes in each look; show, wait. No film yet.',
+  board: 'Now: every scene of the sketch in the chosen look, with times; show, wait. No film before this yes.',
+  animatic: 'Now: offer it, recommend leaving it out.', film: 'Now: ask for the tool and the sound, then animate the approved board; show, wait.', final: 'Now: export, check, show, ask what to change.'
+};
+const OWN = ['look', 'board', 'animatic'], chosen = (p, s) => p.way === 'lazy' || (p.way === 'short' && OWN.includes(s)); // steps that Claude closes itself
+// After the yes to a picture step that the person approves: go on, or copy it into a design app first.
+const PIC = ['sketch', 'look', 'board'];
+function ask(p, s) { const x = [...STEPS.slice(0, STEPS.indexOf(s))].reverse().find(x => PIC.includes(x) && p.steps[x].state !== 'skipped'); return x && p.steps[x].state === 'approved' && !chosen(p, x) && (!p.steps[x].copy || p.steps[x].copy.until) ? x : null; }
+function question(p, x, next) {
+  const c = p.steps[x].copy, N = NAME[p.ui], vi = p.ui === 'vi'; if (c?.until) return `${x} is with them in ${c.to}: wait until they say it is finished, bring the changes home, show ${x} again or run: home ${x} --said "..."`;
+  return `Ask now, before any other question: "${vi ? `${N[x]} đã duyệt. Làm tiếp ${N[next]}, hay chép sang Illustrator, Figma hoặc After Effects trước? Hoặc khác, bạn nói theo ý mình.` : `${N[x]} approved. Go on to ${N[next]}, or copy it to Illustrator, Figma or After Effects first? Or something else, in your own words.`}" Then: copy ${x} --to none|illustrator|figma|aftereffects --said "..."`;
+}
 const die = m => { console.error('ERROR  ' + m); process.exit(1); };
 const [cmd, ...raw] = process.argv.slice(2), opt = {}, args = [];
 for (let i = 0; i < raw.length; i++) { if (!raw[i].startsWith('--')) { args.push(raw[i]); continue; } const k = raw[i].slice(2), v = raw[++i]; if (v === undefined || v.startsWith('--') || !v.trim()) die(`--${k} needs a value`); opt[k] = v; }
@@ -58,22 +80,26 @@ if (cmd === 'start') {
   if (fs.existsSync(F)) die(`${F} is here already. Use status.`);
   if (!TYPES.includes(opt.type)) die(`--type ${TYPES.join('|')}`);
   if (opt.way && !GROUPS[opt.way]) die('--way full|short|lazy');
+  if (opt.way && opt.way !== 'full' && !opt.said) die(`The standard is step by step. --way ${opt.way} only when they chose it: give their words with --said. Not sure? Ask them.`);
   const p = { type: opt.type, way: opt.way || 'full', ui: opt.ui === 'vi' ? 'vi' : 'en', steps: Object.fromEntries(STEPS.map(s => [s, { state: 'open', version: 0 }])), log: [] };
   if (p.type === 'logo') Object.assign(p.steps.animatic, { state: 'skipped', text: p.ui === 'vi' ? 'logo không có cắt cảnh để thử nhịp' : 'a logo has no cuts to test', at: now() });
-  save(p, 'start', '', `${p.type}, ${p.way}`); status(p); process.exit(0);
+  save(p, 'start', '', `${p.type}, ${p.way}${opt.said ? `: ${opt.said}` : ''}`); status(p); process.exit(0);
 }
 if (!fs.existsSync(F)) die(`No ${F} here. Run start in the project folder first.`);
 const p = read(F); if (!p.steps || !GROUPS[p.way]) die(`${F} is damaged.`);
 const step = s => STEPS.includes(s) ? s : die(`Unknown step "${s || ''}". ${STEPS.join(', ')}`), S = s => p.steps[s];
 const closed = s => ['approved', 'skipped', 'assumed'].includes(S(s).state), group = s => GROUPS[p.way].findIndex(g => g.includes(s));
 const before = s => STEPS.slice(0, STEPS.indexOf(s)).filter(x => !closed(x) && !(group(x) === group(s) && S(x).state === 'shown'));
+// One answer closes one step. The same sentence again is nearly always an old yes used twice; short ones ("ok, go on") may repeat.
+const once = (text, list) => { const t = plain(text); if (t.split(' ').length < 5 || opt.again) return; const l = p.log.find(l => ['approved', 'skipped'].includes(l.what) && plain(l.text) === t && !list.some(s => s !== l.step && group(s) === group(l.step))); if (l) die(`These words closed ${l.step} already. One answer closes one step: show ${list.join(', ')} and ask. If they really said the same again: --again "when".`); };
 const need = (k, what) => opt[k]?.trim() || die(`Give --${k} "${what}"`);
 
 function save(p, what, st, text) {
   p.log.push({ at: now(), what, step: st, text }); fs.writeFileSync(F, JSON.stringify(p, null, 1));
-  const N = NAME[p.ui], vi = p.ui === 'vi', T = { ...STATE[p.ui], ...(p.way === 'lazy' && { assumed: vi ? 'Claude chọn, bạn xem lại được' : 'chosen by Claude, open to you' }) }, c = s => String(s || '').replace(/\|/g, '/').replace(/\n+/g, ' ');
+  const N = NAME[p.ui], vi = p.ui === 'vi', T = { ...STATE[p.ui], ...(p.way !== 'full' && { assumed: vi ? 'Claude chọn, bạn xem lại được' : 'chosen by Claude, open to you' }) }, c = s => String(s || '').replace(/\|/g, '/').replace(/\n+/g, ' ');
   fs.writeFileSync('APPROVALS.md', `# ${vi ? 'Các bước và lời duyệt' : 'Steps and approvals'}\n\n| | ${vi ? 'Bước | Tình trạng | Bản | Lời của bạn hoặc lý do | Lúc' : 'Step | State | Version | Your words, or the reason | When'} |\n|---|---|---|---|---|---|\n${STEPS.map(s => { const x = p.steps[s]; return `| ${NO[s]} | ${N[s]} | ${T[x.state]} | ${x.version || ''} | ${c(x.text)} | ${x.at || ''} |`; }).join('\n')}\n\n## ${vi ? 'Nhật ký' : 'Log'}\n\n${p.log.map(l => `- ${l.at} · ${l.what}${l.step ? ' · ' + N[l.step] : ''}${l.text ? ' · ' + c(l.text) : ''}`).join('\n')}\n`);
 }
+function place(s, p) { const vi = p.ui === 'vi', N = NAME[p.ui], n = STEPS.slice(STEPS.indexOf(s) + 1).find(x => x !== 'animatic' && !chosen(p, x) && !['approved', 'skipped', 'assumed'].includes(p.steps[x].state)); return `${vi ? 'Bước' : 'Step'} ${NO[s]}/7 · ${N[s]}.${n ? ` ${vi ? 'Bạn duyệt xong mới tới' : 'After your yes'}: ${N[n]}.` : ''}`; }
 const set = (s, state, text) => { Object.assign(S(s), { state, text, at: now() }); };
 // ---------- does the work still match what was approved?
 // only the layers of the round the file is in; a frame written in HTML gives its text without tags
@@ -91,7 +117,7 @@ function diff(a, b) {
 }
 function drift() {
   const out = [];
-  for (const s of STEPS) for (const f of S(s).state === 'approved' || (p.way === 'lazy' && S(s).state === 'assumed') ? S(s).files || [] : []) {
+  for (const s of STEPS) for (const f of S(s).state === 'approved' || (chosen(p, s) && S(s).state === 'assumed') ? S(s).files || [] : []) {
     if (!fs.existsSync(f.file)) { out.push([s, `${f.file} is gone`, 1]); continue; }
     if (hash(f.file) === f.hash) continue;
     const isBoard = path.basename(f.file).startsWith('board') && f.file.endsWith('.json');
@@ -102,9 +128,9 @@ function drift() {
     out.push([s, `${f.file} was changed after ${S(s).state === 'approved' ? 'the approval' : 'it was kept'}`, 1]);
   }
   // spoken lines on the board that nobody approved in the script
-  const sc = (S('script').files || []).find(f => /\.(md|txt)$/.test(f.file)), bd = [...(S('board').files || []), ...(S('sketch').files || [])].find(f => /board.*\.json$/.test(f.file));
-  if (sc && bd && S('script').state === 'approved' && S('board').state !== 'approved' && fs.existsSync(bd.file)) {
-    const all = new Set((/\.md$/.test(sc.file) && table(sc.kept).length ? table(sc.kept).flat() : [fs.readFileSync(sc.kept, 'utf8')]).flatMap(sentences));
+  const sc = (S('script').files || []).filter(f => /\.(md|txt)$/.test(f.file)), bd = [...(S('board').files || []), ...(S('sketch').files || [])].find(f => /board.*\.json$/.test(f.file));
+  if (sc.length && bd && S('script').state === 'approved' && S('board').state !== 'approved' && fs.existsSync(bd.file)) {
+    const all = new Set(sc.flatMap(f => /\.md$/.test(f.file) && table(f.kept).length ? table(f.kept).flat() : [fs.readFileSync(f.kept, 'utf8')]).flatMap(sentences));
     scenes(bd.file).filter(x => x.say && !sentences(x.say).every(y => all.has(y))).forEach(x => out.push(['script', `${x.id}: this line is not in the approved script: "${x.say}"`]));
   }
   return out;
@@ -112,31 +138,52 @@ function drift() {
 function status(p) {
   const N = NAME[p.ui]; let next = null;
   for (const s of STEPS) { const x = p.steps[s]; if (!next && !['approved', 'skipped', 'assumed'].includes(x.state)) next = s; console.log(`${NO[s].padEnd(2)} ${s.padEnd(9)} ${x.state.padEnd(9)} ${x.version ? 'v' + x.version : '  '}  ${x.text ? '"' + x.text + '"' : ''}`); }
-  console.log(next ? `next: ${next} (${N[next]}), ${p.way} way, ${p.type}` : 'every step is closed'); return next;
+  const q = next && p.steps[next].state === 'open' && ask(p, next);
+  console.log(next ? `next: ${next} (${N[next]}), ${p.way} way, ${p.type}` : 'every step is closed'); if (next && p.way !== 'lazy') console.log(`${p.way === 'full' ? 'Step by step: every step is shown and gets its own yes.' : 'Lean: brief and script get their yes, then the sketch gets its own; style frames and storyboard you make and choose yourself, both, as pictures; then they see the film.'} ${q ? question(p, q, chosen(p, next) ? 'film' : next === 'animatic' ? 'film' : next) : p.steps[next].state === 'shown' ? 'Shown already: wait for their answer.' : chosen(p, next) ? `Now: make ${next}, choose by references/lazy.md, file it with keep, go on without a stop.` : p.way === 'short' && next === 'film' ? 'Now: choose tool, music and effects by references/lazy.md, animate the board, sound included; show, wait.' : DO[next]}${chosen(p, next) || q ? '' : `\nBegin your message with: ${place(next, p)}`}`); return next;
 }
 
 if (cmd === 'status') { status(p); const d = drift(); d.forEach(([s, t]) => console.log(`CHANGED  ${s}: ${t}`)); if (d.length) console.log('Tell the person what changed and why, or put it back. An approval holds only for what was shown.'); process.exit(0); }
 // Work that was changed behind an approval stops every later step; differences the person will see on the next board are only named.
-const gate = s => { const o = before(s); if (o.length) die(`Not yet: ${o.map(x => `${x} is ${S(x).state}`).join(', ')}.`); const d = drift().filter(([x]) => STEPS.indexOf(x) < STEPS.indexOf(s)); d.forEach(([x, t]) => console.log(`CHANGED  ${x}: ${t}`)); if (d.some(x => x[2])) die(p.way === 'lazy' ? 'A kept file was changed. Keep that step again, or put it back (approvals/ has it).' : 'An approved file was changed. Put it back (approvals/ has it), or reopen that step and show it again.'); return d.length; };
+const gate = s => { const o = before(s); if (o.length) die(`Not yet: ${o.map(x => `${x} is ${S(x).state}`).join(', ')}.`); const q = !S(s).version && ask(p, s); if (q) die(`Not yet. ${question(p, q, chosen(p, s) ? 'film' : s)}`); const d = drift().filter(([x]) => STEPS.indexOf(x) < STEPS.indexOf(s)); d.forEach(([x, t]) => console.log(`CHANGED  ${x}: ${t}`)); if (d.some(x => x[2])) die(d.some(([x, , y]) => y && S(x).state === 'assumed') ? 'A kept file was changed. Keep that step again, or put it back (approvals/ has it).' : 'An approved file was changed. Put it back (approvals/ has it), or reopen that step and show it again.'); return d.length; };
 if (cmd === 'ready') { console.log(gate(step(args[0])) ? 'ready, but tell the person what changed' : 'ready'); process.exit(0); }
 if (cmd === 'show' || cmd === 'keep') {
-  const s = step(args[0]), files = args.slice(1), lazy = cmd === 'keep'; if (lazy && p.way !== 'lazy') die('keep is for lazy mode only: this person approves the steps. Use show.'); const why = lazy && need('why', 'what you chose and why'); if (opt.brought) { if (s === 'film' || s === 'final') die('A film needs its earlier steps.'); } else gate(s);
+  const s = step(args[0]), files = args.slice(1), lazy = cmd === 'keep'; if (lazy && !chosen(p, s)) die(`keep is for steps that they left to you: this person approves ${s}. Use show.`); const why = lazy && need('why', 'what you chose and why'); if (opt.brought) { if (s === 'film' || s === 'final') die('A film needs its earlier steps.'); } else gate(s);
   if (!files.length) die('Name the files that the person will see.'); files.forEach(f => fs.existsSync(f) && fs.statSync(f).isFile() || die(`No file ${f}`));
   if (closed(s) && !(lazy && S(s).state === 'assumed')) die(`${s} is ${S(s).state}. Use reopen first.`);
+  if (['sketch', 'look', 'board'].includes(s) && !files.some(f => /\.(png|jpe?g|webp|gif|svg|html?|pdf|json)$/i.test(f))) die(`${NAME.en[s]}: show its scenes as pictures (a sheet, a page, the board). A moving film or a text is not this step and does not replace it.`);
   const v = S(s).version + 1, dir = path.join('approvals', `${NO[s]}-${s}-v${v}`); fs.mkdirSync(dir, { recursive: true });
-  S(s).version = v; S(s).brought = opt.brought || undefined; S(s).files = files.map((f, i) => { const big = fs.statSync(f).size > 2e7, twice = files.some((g, j) => j < i && path.basename(g) === path.basename(f)), kept = path.join(dir, (twice ? i + 1 + '-' : '') + path.basename(f)); if (!big) fs.copyFileSync(f, kept); return { file: f, hash: hash(f), kept: big ? f : kept }; });
+  S(s).version = v; S(s).copy = undefined; S(s).brought = opt.brought || undefined; S(s).files = files.map((f, i) => { const big = fs.statSync(f).size > 2e7, twice = files.some((g, j) => j < i && path.basename(g) === path.basename(f)), kept = path.join(dir, (twice ? i + 1 + '-' : '') + path.basename(f)); if (!big) fs.copyFileSync(f, kept); return { file: f, hash: hash(f), kept: big ? f : kept }; });
   if (lazy) { S(s).aside = opt.aside; set(s, 'assumed', why); save(p, 'kept', s, `v${v}: ${files.join(', ')}. ${why}`); STEPS.slice(STEPS.indexOf(s) + 1).filter(x => S(x).state === 'assumed' && S(x).files).forEach(x => console.log(`look at ${x} again: ${s} is new. Still right: leave it. Changed: keep it again.`)); console.log(`kept ${dir}. Go on.`); process.exit(0); }
-  set(s, 'shown', ''); save(p, 'shown', s, `v${v}: ${files.join(', ')}`); console.log(`kept ${dir}. Show it, ask, and wait.`); if (['sketch', 'look', 'board'].includes(s)) console.log('Give three answers: approve or choose · tell me what to change · change the design yourself (opens in Claude\'s Design: storyboard skill, claude-canvas.md).'); process.exit(0);
+  set(s, 'shown', ''); save(p, 'shown', s, `v${v}: ${files.join(', ')}`); console.log(`kept ${dir}. Show it, ask, and wait.\nBegin your message with: ${place(s, p)}`); if (PIC.includes(s)) console.log(p.ui === 'vi' ? 'Give all three answers, every time: 1. Duyệt, hoặc chọn một số · 2. Nói tôi sửa gì · 3. Tự sửa trực tiếp: tôi mở trong Design của Claude (storyboard skill, claude-canvas.md) · Khác: bạn nói theo ý mình, ví dụ "duyệt số 2, chép sang Figma rồi làm tiếp".' : 'Give all three answers, every time: 1. Approve, or choose a number · 2. Tell me what to change · 3. Edit it yourself: I open it in Claude\'s Design (storyboard skill, claude-canvas.md) · Other: in your own words, such as "number 2, copy it to Figma, then go on".'); process.exit(0);
 }
 if (cmd === 'approve') {
   const text = need('said', 'the person’s own words'); if (!args.length) step('');
   const list = args.map(step); if (list.some((s, i) => i && group(s) !== group(list[0]) && !S(s).brought)) die('These steps have their own approvals. One at a time.');
-  for (const s of list) { if (S(s).state !== 'shown' && !(p.way === 'lazy' && S(s).state === 'assumed' && S(s).files)) die(`${s} is ${S(s).state}: only what was shown can be approved.`); for (const f of S(s).files) if (!fs.existsSync(f.file) || hash(f.file) !== f.hash) die(`${f.file} changed since it was shown. Show it again.`); }
+  if (p.way !== 'lazy') once(text, list);
+  for (const s of list) { if (S(s).state !== 'shown' && !(chosen(p, s) && S(s).state === 'assumed' && S(s).files)) die(`${s} is ${S(s).state}: only what was shown can be approved.`); for (const f of S(s).files) if (!fs.existsSync(f.file) || hash(f.file) !== f.hash) die(`${f.file} changed since it was shown. Show it again.`); }
   for (const s of list) { const o = before(s).filter(x => !list.includes(x)); if (o.length) die(`Not yet: ${o.map(x => `${x} is ${S(x).state}`).join(', ')}.`); }
-  if (list.includes('script')) { const t = S('script').files.filter(f => /\.(md|txt)$/.test(f.file)); if (t.length > 1) { const pick = t.find(f => f.file === opt.file) || die(`Which version did they choose? --file ${t.map(f => f.file).join(' or --file ')}`); S('script').files = [pick]; } }
+  if (list.includes('script')) { const t = S('script').files.filter(f => /\.(md|txt)$/.test(f.file)); if (t.length > 1 && opt.file !== 'all') { const pick = t.find(f => f.file === opt.file) || die(`Which version did they choose? --file ${t.map(f => f.file).join(' or --file ')}, or --file all: they want to see every idea as a sketch before they choose`); S('script').files = [pick]; } }
   list.forEach(s => { set(s, 'approved', text); save(p, 'approved', s, text); }); status(p); if (list.includes('final')) console.log('Now ask: keep it as it is, or change a part? Script, sketch, look, storyboard, motion, music, voice, effects, or another shape (SKILL.md, part 7; redo <what>).'); process.exit(0);
 }
+if (cmd === 'copy') {
+  const s = step(args[0]), t = need('said', 'their words'), to = need('to', 'none, illustrator, figma, aftereffects').split(',').map(x => x.trim()); if (!PIC.includes(s)) die('copy is for sketch, look and board.');
+  if (to.some(x => !['none', 'illustrator', 'figma', 'aftereffects'].includes(x))) die('--to none, or one or more of illustrator,figma,aftereffects'); if (S(s).state !== 'approved') die(`${s} is ${S(s).state}: copy what has its yes.`);
+  S(s).copy = { to: to.join(', '), ...(opt.until ? { until: opt.until } : {}) }; save(p, 'copy', s, `${to.join(', ')}: ${t}`); if (to[0] !== 'none') console.log(`Make the copy now: storyboard skill, handoff.md. ${{ sketch: 'figma|ai|ae styles.json <number>', look: 'figma|ai|ae looks.json <number>', board: 'figma|ai|ae board.json' }[s]}. Look at it, give the link or the path.`); status(p); process.exit(0);
+}
+if (cmd === 'home') { const s = step(args[0]), t = need('said', 'their words'); if (!S(s).copy?.until) die(`${s} is not with them.`); delete S(s).copy.until; save(p, 'home', s, t); status(p); process.exit(0); }
 if (cmd === 'change') { const s = step(args[0]), t = need('said', 'their note'); if (S(s).state !== 'shown') die(`${s} is ${S(s).state}. Use reopen for a closed step.`); set(s, 'changing', t); STEPS.slice(STEPS.indexOf(s) + 1).filter(x => S(x).state === 'shown').forEach(x => { set(x, 'changing', `${s} is being changed`); console.log(`show ${x} again afterwards`); }); save(p, 'change', s, t); const n = p.log.filter(l => l.what === 'change' && l.step === s).length; console.log(n > 2 ? `round ${n} on this step: offer two clear alternatives instead of another small change` : `round ${n}`); process.exit(0); }
+if (cmd === 'way') {
+  const w = args[0], t = need('said', 'their words'); if (!GROUPS[w]) die('way full|short|lazy'); if (w === p.way) die(`It is ${w} already.`);
+  p.way = w; save(p, 'way', '', `${w}: ${t}`); status(p); process.exit(0);
+}
+if (cmd === 'skip' && !(args.length === 1 && args[0] === 'animatic') && p.way !== 'lazy') {
+  const list = args.map(step); if (!list.length) step('');
+  if (!opt.said) die(`${list.join(', ')}: only the person can leave out a step. Ask: "${p.ui === 'vi' ? `Bỏ qua ${list.map(s => NAME.vi[s]).join(', ')} và đi tiếp luôn, hay làm đủ từng bước?` : `Leave out ${list.map(s => NAME.en[s]).join(', ')} and go on, or do every step?`}" Then --said with their answer.`);
+  once(opt.said, list);
+  for (const s of list) { if (closed(s)) die(`${s} is ${S(s).state} already. Use reopen first.`); const o = before(s); if (o.length) die(`Not yet: ${o.join(', ')}.`); set(s, 'skipped', opt.said); save(p, 'skipped', s, opt.said); }
+  status(p); process.exit(0);
+}
+if (cmd === 'assume' && p.way !== 'lazy') die('assume is for lazy mode only. Show it and wait, or in the lean way make it and keep it.');
 if (cmd === 'skip' || cmd === 'assume') { const s = step(args[0]), t = need('why', 'the reason'), o = before(s); if (closed(s)) die(`${s} is ${S(s).state} already. Use reopen first.`); if (o.length) die(`Not yet: ${o.join(', ')}.`); set(s, cmd === 'skip' ? 'skipped' : 'assumed', t); save(p, cmd === 'skip' ? 'skipped' : 'assumed', s, t); status(p); process.exit(0); }
 // after the finished film they may change any part: only what hangs on that part is made again
 const AGAIN = { script: ['script', 'board', 'film', 'final'], sketch: ['sketch', 'board', 'film', 'final'], look: ['look', 'board', 'film', 'final'], board: ['board', 'film', 'final'], motion: ['film', 'final'], music: ['film', 'final'], voice: ['film', 'final'], effects: ['film', 'final'], files: ['final'] };

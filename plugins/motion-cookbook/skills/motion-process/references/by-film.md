@@ -2,17 +2,19 @@
 
 The order is always the same. What a step holds changes.
 
-| Film | 2 Script is | 3 Sketch: they choose between | 4 Style frames of | Usual way |
-|---|---|---|---|---|
-| **Launch** | What carries the film from first scene to last, three to choose from; then the lines | Ways to show it: one large surface, very near, one place that stays, and more from the stock | The product large, one line of words, the end | Step by step |
-| **Software explainer** | The task, step by step, one line each; what the product does unseen | Ways to give the mechanism a body | One screen as it will be rebuilt, the mechanism, the end | Step by step |
-| **Knowledge film** | Question, turn, answer; each fact with its source | Ways to draw the cause | The world of the film, a chart or diagram, a face or object | Step by step |
-| **Brand film** | What leads: a sentence, the mark, people or work; then the lines | Ways to show that idea | The mark in use, words, a picture | Step by step |
-| **Advert** | One picture, one name, one thing to do; price and terms word for word | Pictures that stay in the head | The product, the offer with its terms, the end | 15 s and longer step by step; 6 s short |
-| **Title, opener** | Names in order, as they must be written; what must stay secret | Ways of telling | The title itself, a card with names, one empty frame | Step by step |
-| **Showreel** | The running order: clip, seconds used, what they did on it | Ways to join the clips | Labels, name card, end card | Short |
-| **2D animation** | Who wants what, and what gets in the way; what we see, not what they feel | Ways of telling, in poses: before, act, reaction | The character sheet: three unlike kinds in the same pose, then one worked out; one ground | Step by step; a gag short |
-| **Logo animation** | The idea in one sentence with one verb; three to choose from | Six to ten states of the one move | Ground, light, material. Often one: the logo is already designed | Short |
+| Film | 2 Script is | 3 Sketch: they choose between | 4 Style frames of |
+|---|---|---|---|
+| **Launch** | What carries the film from first scene to last, three to choose from; then the lines | Ways to show it: one large surface, very near, one place that stays, and more from the stock | The product large, one line of words, the end |
+| **Software explainer** | The task, step by step, one line each; what the product does unseen | Ways to give the mechanism a body | One screen as it will be rebuilt, the mechanism, the end |
+| **Knowledge film** | Question, turn, answer; each fact with its source | Ways to draw the cause | The world of the film, a chart or diagram, a face or object |
+| **Brand film** | What leads: a sentence, the mark, people or work; then the lines | Ways to show that idea | The mark in use, words, a picture |
+| **Advert** | One picture, one name, one thing to do; price and terms word for word | Pictures that stay in the head | The product, the offer with its terms, the end |
+| **Title, opener** | Names in order, as they must be written; what must stay secret | Ways of telling | The title itself, a card with names, one empty frame |
+| **Showreel** | The running order: clip, seconds used, what they did on it | Ways to join the clips | Labels, name card, end card |
+| **2D animation** | Who wants what, and what gets in the way; what we see, not what they feel | Ways of telling, in poses: before, act, reaction | The character sheet: three unlike kinds in the same pose, then one worked out; one ground |
+| **Logo animation** | The idea in one sentence with one verb; three to choose from | Six to ten states of the one move | Ground, light, material: the logo is designed, these are not. Shown and approved like any other |
+
+**The way is step by step for all nine**, short films too: a logo has the same steps, only smaller. Another way only when they chose it.
 
 ## What is different
 
