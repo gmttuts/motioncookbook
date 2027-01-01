@@ -8,7 +8,7 @@ license: Apache-2.0
 
 Nobody asked to see an advert. It has one job: to leave one picture and one name in someone's head, or to get one thing done today. Everything else in the frame works against that.
 
-Read `references/craft.md` before designing. `references/study.md` says where the rules come from and what they cannot tell you.
+Read `references/craft.md` before designing. `references/study.md` says where the rules come from and what they cannot tell you. **Before the first scene moves read `references/movement.md`** (curves, frames, weight, camera, how an interface answers; code in `scripts/moves.js`, check with `scripts/pace.mjs`), and **before you choose letters `references/type.md`** (which face, which pair, tested Vietnamese faces, sizes and edges).
 
 ## Step by step is the standard
 

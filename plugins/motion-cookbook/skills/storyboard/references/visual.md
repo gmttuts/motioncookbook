@@ -45,7 +45,7 @@ Heights as share of the frame height; px for 1080.
 | Everything else in the screen | as it falls; it is texture | – |
 
 - **At least 2.5 times** between one size and the next. Two sizes and one weight are enough for most films.
-- Large words tight: tracking -0.03 to -0.05, line height 0.95 to 1.05; Vietnamese line height 1.15 to 1.25, tracking -0.02.
+- Large words tight: tracking -0.03 to -0.05, line height 0.95 to 1.05; Vietnamese 1.15 to 1.2, capitals with marks 1.25, tracking -0.02. Which face, which pair, tested Vietnamese faces: `references/type.md`.
 - Weight 450 to 600. Bold only for posters. Medium grey for the half of a sentence that is not the point.
 - One word in the accent colour, a different face, a highlight or a circle drawn around it: one of these, once a scene.
 - Break the line where a speaker would breathe. At most two lines, seldom more than six words.
@@ -63,7 +63,7 @@ Heights as share of the frame height; px for 1080.
 1. Choose **one part**: the field, the button, the row, the card. 55 % of the strong launch films show parts, 5 % whole windows; the weak ones 22 % and 32 %.
 2. Build it in HTML from the real product: labels, order, radius, spacing, states (hover, selected, typing). Ask for screenshots if you cannot see it.
 3. **Write believable content**: a name, a price that is not round, a date, a half-typed sentence, somebody's comment. Such sample content is allowed on a screen that is marked as an illustration, and you tell the person which of it you made up; claims about the brand (users, results, customers, prices of the product itself) are never made up. One story through the whole film.
-4. Enlarge until the main words are 50 to 110 px. Let neighbours run out of the frame: they say there is more.
+4. Enlarge until the words of the part that matters are 50 to 110 px (the film's own line is 90 to 160). Let neighbours run out of the frame: they say there is more.
 5. Give it a height: lifted card over the page, page over the ground.
 6. Around it at most one helper: a cursor 90 to 140 px, a name tag, a selection frame, a glow while something is thinking.
 7. The whole window once, for a second.

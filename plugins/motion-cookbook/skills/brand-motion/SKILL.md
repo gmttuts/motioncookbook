@@ -8,7 +8,7 @@ license: Apache-2.0
 
 A brand film makes people know, believe or feel one thing about the one who made it. If another company's name could be dropped in without changing anything else, the film is not about this brand yet.
 
-Read `references/craft.md` before designing. `references/study.md` says where the rules come from and what they cannot tell you.
+Read `references/craft.md` before designing. `references/study.md` says where the rules come from and what they cannot tell you. **Before the first scene moves read `references/movement.md`** (curves, frames, weight, camera, how an interface answers; code in `scripts/moves.js`, check with `scripts/pace.mjs`), and **before you choose letters `references/type.md`** (which face, which pair, tested Vietnamese faces, sizes and edges).
 
 ## Step by step is the standard
 

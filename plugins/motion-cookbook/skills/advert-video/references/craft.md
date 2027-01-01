@@ -44,7 +44,7 @@ Show a part, not a shrunken window. Rebuild the part as live elements at 1.6 to 
 ## 4. Words
 
 - One thought per card. If the picture already says it, delete the words.
-- Set the main line between 60 and 120 px high at 1080p; anything that must be read, 28 px or more. A claim of a few words that stands alone on the frame, with no interface, diagram or label beside it, can go to 170 to 230 px *(from use)*.
+- Set the line of the scene 90 to 160 px high at 1080p, 72 or more when a voice says it too; anything that must be read, 28 px or more. A claim of a few words that stands alone on the frame can go to 170 to 230 px *(from use)*. Which letters, which pairs, room for Vietnamese marks, contrast and edges: `references/type.md`.
 - Over a moving picture, calm the picture first, then bring the line: fade what lies behind the words into the ground colour, or clear it away, before the first word lands, and let it come back after the last one leaves. A shadow under the letters is not enough. *(from use)*
 - Build a sentence from two halves: ink for the first, grey or the accent for the second. One accent per film.
 - A list is one line with one word that changes, not five bullets: "Bring code to the canvas from **a frame / a web page / a repository**". (Figma)
@@ -61,10 +61,10 @@ One set of data runs through the whole film: the same customer, order, date and 
 
 ## 6. Time
 
-- Movement carries: 0.35 to 0.7 s for parts, up to 1.2 s for a camera move across a surface. Out fast, in softly.
+- **How things move is its own subject: `references/movement.md`**, before the first scene is animated. It has the curves, the frames for each kind of move, weight, the camera and the small reactions of an interface; `scripts/moves.js` has them as code, `scripts/pace.mjs` shows where a film is flat.
 - After a move, stop. The hold is where people read; let one small thing live in it (a caret, a progress line), not the whole picture.
 - Vary shot length on purpose: two or three quick, one long.
-- Actions of the cursor take their real time: arrive, wait 0.15 s, press, and the answer comes on the next frames.
+- Actions of the cursor take their real time: arrive, wait 0.4 s before the first press of the film and 0.15 s before later ones, press, and the answer comes on the next frames.
 
 ## 7. Sound
 
@@ -72,7 +72,7 @@ Mark sound on actions, not on every entrance: the press, the arrival, the turn t
 
 How to get there, when the film has music *(from use)*:
 
-1. Choose the track before the shot list is final. Its tempo sets the grid: at 120 beats a minute and 30 fps, one beat is 15 frames. Put the turns of the film on the first beat of a bar. With a voice, the voice sets the time instead: `references/voice.md`.
+1. **Who sets the time?** A voice, when there is one: `references/voice.md`. The music, when the film is cut to it (a showreel, a title sequence, a brand film without words, or because the person wants it on the beat): then the track comes before the storyboard. In every other film the story does: the track is chosen for the approved storyboard, before the first render, and cuts move by up to 4 frames to meet a beat. At 120 beats a minute and 30 fps one beat is 15 frames; the turns of the film go on the first beat of a bar.
 2. Look for a track that comes in versions with and without drums. Open without, bring the drums in with the main turn.
 3. One short silence, about half a second, just before that turn. Use it once.
 4. Place each effect so that its loudest moment falls one frame after the picture. **Ask where the effects come from:** made in code, SFX Kit (free, finished sounds), the person's own files or another library, or none. Only when they choose SFX Kit: `references/sfx.md`. For a movement that repeats, take turns between several sounds.
@@ -97,7 +97,7 @@ These were common in the lowest-rated films, or repeated from film to film until
 - One giant word per cut that only names what motion is: MOTION, RHYTHM, TIMING.
 - Invented dashboards, invented customers, invented numbers.
 - Fading to black before the last line has been read.
-- Screens made of outlines and grey bars, flat clip-art objects, everything middle-sized on white: it looks like a cartoon of a product. Real words and numbers, two to four times their size, cut by the edge, with light and depth. With the `storyboard` skill installed, its `visual.md` says how such frames are built, and its `looks.md` holds 70 looks to choose from.
+- Screens made of outlines and grey bars, flat clip-art objects, everything middle-sized on white: it looks like a cartoon of a product. Real words and numbers, two to four times their size, cut by the edge, with light and depth. With the `storyboard` skill installed, its `visual.md` says how such frames are built, and its `looks.md` holds a large stock of looks to choose from.
 
 ## 10. A space full of pictures *(from use)*
 

@@ -1,0 +1,7 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><title>One orange, drawn four ways</title><style>body{margin:0;background:#161a26}canvas{display:block;width:100vw;aspect-ratio:16/9}</style><canvas id="c" width="1920" height="1080"></canvas>
+<script src="../../scripts/character.js"></script><script src="../draw.js"></script><script src="shop.js"></script><script src="cat.js"></script><script src="road.js"></script><script src="carp.js"></script><script src="end.js"></script><script src="film.js"></script><script>
+const cv = document.getElementById("c"), x = cv.getContext("2d", { willReadFrequently: true });
+window.draw = (t) => { x.setTransform(1.5, 0, 0, 1.5, 0, 0); x.save(); FILM(x, t); x.restore(); };
+window.shot = (f, n, type = "image/jpeg") => { draw(f / 60); return cv.toDataURL(type, .93); }; document.fonts.load('800 60px "Be Vietnam Pro"').finally(() => { window.ready = true; if (!location.search.includes("play")) draw(1); });
+if (location.search.includes("play")) { const t0 = performance.now(), go = (n) => { draw(((n - t0) / 1000) % LEN); requestAnimationFrame(go); }; requestAnimationFrame(go); }
+</script></html>

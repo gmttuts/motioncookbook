@@ -4,7 +4,7 @@ import fs from 'node:fs'; import path from 'node:path'; import { fileURLToPath }
 import { load, fail, pad } from './core.mjs';
 const HELP = `node storyboard.mjs <command> <file>
   styles  styles.json   page with 3, 5, 10 or more options to choose from: sketches with every scene, or looks
-  looks   [kind] --n 5 --brand "Name"   proposes looks that are far apart; --page <folder> shows all 170 as pictures
+  looks   [kind] --n 5 --brand "Name"   proposes looks that are far apart (always add --about "the subject"); --page <folder> shows all 170 as pictures
   take    styles.json <n>  the chosen sketch becomes board.json, all scenes of it
   check   board.json    times, spoken lines, readability, missing pictures
   draw    board.json    check, then out/board-<stage>-round-<n>.html and .png and out/frames/*.svg
@@ -16,8 +16,10 @@ const HELP = `node storyboard.mjs <command> <file>
   pictures pictures.json  plan (prices) | make --said "…" | prompts | add <id> <file> --from "…" | use <id> <version>
   claude  <file>        styles.json, looks.json or board.json as an editable canvas on claude.ai; --back <files> brings edits home
   figma | ae | ai   styles.json <n> or looks.json <n>   copy the chosen sketch or look; several numbers or "all" are fine
-  figma | ae | ai | hyperframes | remotion | plan   board.json    hand over an approved board`;
+                        HTML frames become live layers; --flat keeps each as one picture; svg writes the same layers as files
+  figma | ae | ai | svg | hyperframes | remotion | plan   board.json    hand over an approved board`;
 const [cmd, file, ...rest] = process.argv.slice(2);
+if ([cmd, file].some(x => x === '--help' || x === '-h')) { console.log(HELP); process.exit(0); }
 if (cmd === 'looks') { (await import('./looks.mjs')).run(process.argv.slice(3)); process.exit(0); }
 if (cmd === 'services') { (await import('./pictures.mjs')).services(); process.exit(0); }
 if (cmd === 'machine') { await (await import('./machine.mjs')).machine(); process.exit(0); }
@@ -46,17 +48,17 @@ if (cmd === 'round') {
   if (fs.existsSync(keep)) fail(`${show(keep)} is there already: "round" in board.json was not raised.`);
   const raw = JSON.parse(fs.readFileSync(b.file, 'utf8')); fs.writeFileSync(keep, JSON.stringify(stamp(b, structuredClone(raw), path.join(dir, `round-${b.round}`)), null, 1)); raw.round = b.round + 1; raw.scenes.forEach(s => delete s.note); fs.writeFileSync(b.file, JSON.stringify(raw, null, 1)); console.log(`kept ${show(keep)}, now round ${raw.round}`); process.exit(0);
 }
-const EX = { claude: 'claude', figma: 'figma', ae: 'aftereffects', ai: 'illustrator', hyperframes: 'hyperframes', remotion: 'remotion', plan: 'plan' }[cmd];
+const EX = { claude: 'claude', figma: 'figma', ae: 'aftereffects', ai: 'illustrator', svg: 'svg', hyperframes: 'hyperframes', remotion: 'remotion', plan: 'plan' }[cmd];
 if (!EX) { console.log(HELP); process.exit(1); }
-if (b.options && ['figma', 'ae', 'ai'].includes(cmd)) { // a copy of the chosen sketch or look, before the film goes on
+if (b.options && ['figma', 'ae', 'ai', 'svg'].includes(cmd)) { // a copy of the chosen sketch or look, before the film goes on
   const { pick } = await import('./board.mjs'), mod = await import(`./export/${EX}.mjs`), at = rest.findIndex(x => x.startsWith('--')), own = at < 0 ? rest : rest.slice(0, at), more = at < 0 ? [] : rest.slice(at), nos = own[0] === 'all' ? b.options.map((_, i) => i + 1) : own.map(Number);
   if (!nos.length || nos.some(n => !Number.isInteger(n))) fail(`Which one? ${b.options.map((o, i) => `${i + 1} "${o.name}"`).join(', ')}. Give the number they chose, several, or "all".`);
-  if (more.length && nos.length > 1) fail('With --send: one option at a time.');
+  if (more.includes('--send') && nos.length > 1) fail('With --send: one option at a time.');
   for (const n of nos) { const x = pick(b, n); await bake([[x, x.scenes]]); for (const l of await mod.default(x, more)) console.log(l); }
   process.exit(0);
 }
 if (cmd !== 'claude' && b.stage !== 'brand' && !rest.includes('--grey')) fail('This board is still grey. Hand over the approved board in its real look, or add --grey if the person wants the grey one.');
-if (b.options && cmd !== 'claude') fail('This file holds options, not a board: "take" the chosen one first. Only "claude", "figma", "ae" and "ai" work with options.');
+if (b.options && cmd !== 'claude') fail('This file holds options, not a board: "take" the chosen one first. Only "claude", "figma", "ae", "ai" and "svg" work with options.');
 if (!rest.includes('--back') && !b.options && report(check(b))) fail('Not handed over: fix the errors first.');
 const m = await import(`./export/${EX}.mjs`); for (const l of await m.default(b, rest)) console.log(l);
 if (['hyperframes', 'remotion', 'plan'].includes(cmd)) { // frames in HTML go along as source, so that their parts can move

@@ -4,7 +4,7 @@ Licences were read on the makers' own pages on 30 December 2026. They change: lo
 
 ## Ask first
 
-**When:** after the storyboard is approved and copied, right after the question about the animation tool, and before the first video is rendered. The first video they see has its sound.
+**When:** after the storyboard is approved and copied, right after the question about the animation tool, and before the first video is rendered. The first video they see has its sound. **Earlier, before the storyboard, for a film that is cut to music:** a showreel, a title sequence, a brand film without words, or any film they want on the beat. There the music sets the lengths of the scenes.
 
 Three things are asked, because each may come from somewhere else: **voice, music, effects**. Leave out what is settled (the voice usually is, since the brief), and what the film does not need.
 

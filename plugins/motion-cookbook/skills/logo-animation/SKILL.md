@@ -8,7 +8,7 @@ license: Apache-2.0
 
 A logo animation is one idea that ends as the logo. If another company's logo could take its place and the movement would still make sense, there is no idea yet.
 
-**Read `references/motion.md` first: it says how the best studios move a logo, and it is what keeps a film from looking flat. Then `references/resolves.md`: thirty-four ways to become the finished logo.** Then parts 1, 2, 6, 9 and 11 of `references/craft.md`; the other parts are about longer films. `references/study.md` says where the rules come from and what they cannot tell you.
+**Read `references/motion.md` first: it says how the best studios move a logo, and it is what keeps a film from looking flat. Then `references/resolves.md`: thirty-four ways to become the finished logo.** Then parts 1, 2, 6, 9 and 11 of `references/craft.md`; the other parts are about longer films. `references/study.md` says where the rules come from and what they cannot tell you. For a camera, weight and letters: `references/movement.md` and `references/type.md`.
 
 ## Step by step is the standard
 

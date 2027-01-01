@@ -1,4 +1,4 @@
-# The kit: `scripts/character.js`
+# The kit: `scripts/character.js` and `examples/draw.js`
 
 A plain script for the canvas, no library. After loading it, everything is in `window.CHAR`. Pixels, x to the right, y down. **Every function depends only on what you give it**, so any frame can be drawn alone. For SVG or React use the same numbers and write them into attributes; `limbPath` gives the outline as points.
 
@@ -24,9 +24,30 @@ A plain script for the canvas, no library. After loading it, everything is in `w
 4. Legs: `ik(hip, foot, …)` with the feet of `W`.
 5. Arms: free, they swing with `W.arms`; when they hold something, the hand's target **is the point of the thing**.
 6. Draw far arm, far leg, near leg, body, head, near arm. Far parts darker.
-7. Stop: mix the steps into two standing feet over 0.4 s, lifting one foot after the other.
+7. Stop: `stand()` sets one foot down after the other, the one in the air first. Then `settle()` lets belly, hair and strap swing out. A figure that ends on one leg was forgotten here.
 
-Pull something: put the thing's end where the hand is, not the hand where the thing is. Lean forward 0.5, shorten the step, lower the hips by 10 %. In `examples/four-kinds/scenes.js` the function `chart` does it.
+**Leap:** one number for the height, taken away from hips, body, arms **and** feet. Crouch 5 pictures, legs long, toes leave last and point down, land soft.
+
+**Hold something:** the hand's target is a point of the thing, and `hold()` must reach it. Look at `DRAW.misses` after a render; when it has a line, lower the hips, lean, or step closer. Three moments, never together: the hand closes, the arm goes straight, the thing moves. Face: effort, not a smile. `chart` in `examples/four-kinds/scenes.js` tows with a strap over the shoulder, `pull` in `examples/one-orange/shop.js` lifts a stuck shutter.
+
+## The second half: `examples/draw.js`
+
+Load it after `character.js`; everything is in `window.DRAW`. Also without a library and without memory. Copy it into the project.
+
+| Function | Gives |
+|---|---|
+| `stroke(c, points, {w, press, bend, dry, seed})` | A line as a filled shape. `press`: widths along the way as parts of `w`, `[.2, 1, .7, .05]`. `bend`: wider where it turns. `dry`: last part in which the brush runs out. Another `seed` every two or three pictures makes it boil |
+| `settle(t, t0, {amp, swings, rest, late})` | What is added to a part after the body stopped at `t0`. Exactly 0 after `rest` seconds. Each part gets its own `late` |
+| `stand(W, t, t0, [x0, x1], {ground, ankle})` | The feet of `walk()` come to stand, one after the other |
+| `spine(hip, length, lean, bend, turn)` | One line of action from hip to neck. `off(u, d)` is a point beside it: build the outline of the body from such points. `turn` moves the shoulders against the hips |
+| `arc(a, b, p, k)` | The way of a hand on a curve; `k` .1 to .3, the sign chooses the side. It must not pass through the face |
+| `hold(shoulder, target, l1, l2, side, give, name)` | `ik()` for a hand that holds: the shoulder gives way a little; if that is not enough, `DRAW.misses` says by how much |
+| `clearBrow(face)` | For faces of lines: brow and lid never cross |
+| `curve(points)`, `rough(outline)` | A smooth outline from a few points, `[x, y, 1]` is a corner; then the small faults of a hand |
+| `paint(c, points, colour, [[points, colour, border]])` | A flat shape with masses of shade inside, their border torn by a dry brush |
+| `tile(c, colour, cover, kind)` | Streaks `brush`, grains `speck` or fibres `paper` as a fill. Set `DRAW.zoom` to the zoom of the camera, and the grain keeps its size |
+
+Two arms never do the same at the same time: 15 % of height and 2 to 3 pictures apart.
 
 ## The face: `scripts/face.js`
 
@@ -46,4 +67,4 @@ Load it after `character.js`; everything is in `window.FACE`.
 
 Over 1,400 pairs of neighbouring moments, walking and running, on flat and rising ground: a standing foot moved by at most 1 px. Bones keep their length; a target out of reach is not reached. The same time gives the same pose.
 
-**Not in the kit:** turning in space, cloth, crowds, drawing styles. A turn is best made as a quick change of view behind a blink or a smear of two frames. For many joints, meshes or a ready file use Rive, Spine or Lottie.
+**Not in the kit:** turning in space, cloth, crowds. Four ways of drawing are in `examples/one-orange/`, to learn from and not to copy. A turn is best made as a quick change of view behind a blink or a smear of two frames. For many joints, meshes or a ready file use Rive, Spine or Lottie.

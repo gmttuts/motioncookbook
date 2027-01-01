@@ -7,10 +7,10 @@ import { fileURLToPath } from "node:url";
 
 const P = resolve(dirname(fileURLToPath(import.meta.url)), "../plugins/motion-cookbook/skills/motion-process/scripts/process.mjs");
 let bad = 0, n = 0;
-const project = () => {
+const project = (real = false) => {
   const d = mkdtempSync(join(tmpdir(), "mc-process-"));
   for (const f of ["BRIEF.md", "SCRIPT.md", "sketch.png", "look.png", "board.png", "test.mp4", "film.mp4"]) writeFileSync(join(d, f), f);
-  return { d, run: (...a) => { const r = spawnSync("node", [P, ...a], { cwd: d, encoding: "utf8" }); return { ok: r.status === 0, out: r.stdout + r.stderr }; }, end: () => rmSync(d, { recursive: true }) };
+  return { d, run: (...a) => { const r = spawnSync("node", [P, ...a], { cwd: d, encoding: "utf8", env: { ...process.env, PROCESS_TEST: real ? "" : "1" } }); return { ok: r.status === 0, out: r.stdout + r.stderr }; }, end: () => rmSync(d, { recursive: true }) };
 };
 const want = (name, r, ok, has) => { n++; if (r.ok !== ok || (has && !r.out.includes(has))) { bad++; console.log(`✗ ${name}\n${r.out}`); } };
 
@@ -93,6 +93,16 @@ const want = (name, r, ok, has) => { n++; if (r.ok !== ok || (has && !r.out.incl
   want("lazy keeps", run("keep", "brief", "BRIEF.md", "--why", "one page"), true);
   want("lazy skips", run("skip", "script", "--why", "no lines"), true);
   end();
+}
+{ // words that are no approval
+  const { run, end } = project(); run("start", "--type", "launch"); run("show", "brief", "BRIEF.md");
+  want("a remark", run("approve", "brief", "--said", "tôi đang xem"), false, "does not say yes");
+  want("a no", run("approve", "brief", "--said", "chưa được, sửa dòng 2"), false, "does not say yes");
+  want("a question", run("approve", "brief", "--said", "bản này dài bao nhiêu giây?"), false, "question");
+  want("a reason is written down", run("approve", "brief", "--said", "👍", "--because", "a thumb up under the brief"), true, "a thumb up under the brief");
+  end();
+  const b = project(true); b.run("start", "--type", "launch"); b.run("show", "brief", "BRIEF.md");
+  want("approved seconds after it was shown", b.run("approve", "brief", "--said", "ok"), false, "Nobody has seen it yet"); b.end();
 }
 console.log(`process test: ${n} cases, ${bad} wrong`);
 process.exit(bad ? 1 : 0);

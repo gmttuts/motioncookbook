@@ -50,7 +50,7 @@ The whole film, moving, without detail. For each scene, read `move` and `cut.how
 
 1. **The approved frame is the resting picture.** Build how things arrive, how long they rest, and how the scene leaves.
 2. **One thing leads.** The rest follows 2 to 6 frames later or stays still.
-3. **Fast in, slow out** for arrivals (an ease-out of 0.4 to 0.8 s), an ease-in for leaving. Nothing starts and stops at an even speed, except what runs on: a belt, a clock.
+3. **Every move has a shape and a weight.** Read `references/movement.md` before the first scene: which curve, how many frames, who follows, what the camera does, how an interface answers. Copy the curves from `scripts/moves.js`, and do not take the tool's default. Begin with the two hardest joins of the film in plain grey, 1 to 2 s each.
 4. **A picture from a photo or a model moves as layers**: ground and cut-out object apart. If it came as one flat picture: a thing with clear edges on a calm ground can be cut out here, `python3 <skill>/scripts/cutout.py photo.jpg cut.json out/` (the head of the file shows how; needs Python with numpy). It fills the ground behind the thing and proves that the parts put together are the photograph again. That is how a photographed door opens and a lamp jumps. Otherwise ask for the object with a transparent ground (storyboard skill, `pictures.md`), or keep to a slow move of the camera.
 5. **The cut is made of movement.** What causes it has the same place, size, direction and speed on both sides. Look at the frame before, at and after each one.
 6. **Words** are complete early and rest long enough to read (the times of the board count from when they stand).

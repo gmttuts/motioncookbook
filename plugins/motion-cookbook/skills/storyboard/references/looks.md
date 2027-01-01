@@ -3,12 +3,13 @@
 **Do not read all of this and take what comes to mind first: that is how every film ended up as cut paper, ink line or flat shapes.** Let the script propose, then look at the pictures:
 
 ```bash
-node <skill>/scripts/storyboard.mjs looks launch --n 5 --brand "Name"     # kinds: launch software knowledge showreel logo brand advert title
+node <skill>/scripts/storyboard.mjs looks launch --n 5 --brand "Name"     # kinds: launch software knowledge showreel logo brand advert title animation
+#   --about "subject in a few words" (always)  --has photo,footage  --tone trust|play  --place vietnam  --means 2d|3d|mix  --made H,V  --not 30,31  --keep 17  --again 1
 node <skill>/scripts/storyboard.mjs looks --page <folder>                 # all 170 as pictures, for the person: filter, click, copy the numbers
 ```
 
 - `looks` takes them from different groups and as far apart as possible in colour and in how the frame is filled. `--means 2d|3d`, `--made H,V` (only what can be made without pictures or 3D), `--not 30,31` (seen already, or used in an earlier film for this brand), `--keep 17` (the person named it), `--again 2` (other proposals). Swap one when the brand gives a reason, and say the reason.
-- **Look at the sample of each before you draw:** `assets/looks/<number>.jpg`. Its source, where there is one, is in `examples/looks/<number>-….html`: a working frame with the real means (halftone, dither, thread, lead, perforation, lens). Start from those means, never from its picture: the samples all tell one invented café, "Mai, 6:00". Numbers 30, 49 to 56, 58, 59 and 146 to 160 come from `examples/looks/matter.py`. 65 and 67 need filmed people and have no sample.
+- **Look at the sample of each before you draw:** `assets/looks/<number>.jpg`. Its source, where there is one, is in `examples/looks/<number>-….html`: a working frame with the real means (halftone, dither, thread, lead, perforation, lens). Start from those means, never from its picture: the samples all tell one invented café, "Mai, 6:00". Numbers 30, 49 to 59, 123, 143, 145 and 146 to 160 come from `examples/looks/matter.py`. 65 and 67 need filmed people and have no sample.
 - The person wants to choose alone, or says "show me more styles": make the page and give them the file.
 
 **Two looks are two films, not one drawing in two coats.** Same scene, same words, same facts; but each look puts them on the frame in its own way. Between any two options on a sheet **at least four of these seven** must differ:
@@ -29,7 +30,7 @@ Kinds: **L** launch · **S** software explainer · **K** knowledge · **R** show
 Made with: **H** HTML frames · **V** vector layers · **P** needs pictures · **F** needs footage · **3** needs 3D (three.js or Blender) · **I** drawing, by a person or an image service. When a look needs something that is not there, say so on the sheet (`"needs"`). 2D, 3D or mixed was chosen at the sketch (`means.md`): for 2D leave out the looks marked only **3**.
 **One look from the story itself.** Before you settle, ask which object, paper or place of this story could be the frame: for a market app the face of the scale, for a cinema the seat plan, for a clinic the appointment card. It belongs to this brand alone and often wins. Use the nearest number of the stock for its means.
 
-Letters: free faces as a place to begin. **Many display faces lack Vietnamese:** set `ớ ữ ặ Đ ễ` first; a letter that falls back to another face ruins the look (the script names such letters). The example sources ask for faces by name; where one is not installed, put the file beside the frame with `@font-face`.
+Letters: free faces as a place to begin. **A face with ° has no Vietnamese letters** (`ơ ư ạ ế` …): for a Vietnamese film take its partner from `references/type.md`, which also says how to choose and pair. Others: set `ớ ữ ặ Đ ễ` first; a letter that falls back to another face ruins the look (the script names such letters). The example sources ask for faces by name; where one is not installed, put the file beside the frame with `@font-face`.
 
 ## 1. The product, real
 
@@ -138,27 +139,30 @@ Letters: free faces as a place to begin. **Many display faces lack Vietnamese:**
 
 
 
+
+
+
 ## 7. Times and movements
 
 Each belongs to its years. Take its way of building a frame, not a famous work of it, and give the brand a reason to be there.
 
 | # | Look | How it is built | For | Made with | Letters |
 |---|---|---|---|---|---|
-| 71 | **Workshop geometry** · Bauhaus | Circle, bar and triangle in red, blue, yellow on warm white; type set at 90°; one diagonal carries the eye | B K T G | V H | geometric sans, lower case (Jost) |
+| 71 | **Workshop geometry** · Bauhaus | Circle, bar and triangle in red, blue, yellow on warm white; type set at 90°; one diagonal carries the eye | B K T G | V H | geometric sans, lower case (Lexend Deca) |
 | 72 | **Red wedge** · Chéo đỏ đen | One steep diagonal, photo in black dots, two inks on raw paper, capitals marching along the slope | A R B T | H P | heavy condensed capitals (Anton, Oswald) |
-| 73 | **Gold fan** · Art Deco | Strict mirror symmetry, fans and steps in thin gold on black or bottle green, tall thin capitals | T G A L | V | tall fine capitals (Poiret One, Limelight) |
-| 74 | **Whiplash line** · Art Nouveau | One long plant line frames the page and becomes the steam; muted olive, rose, ochre; lettering grows from the frame | B A T K | V I | soft display serif (Luminari, Federo) |
-| 75 | **Atomic fifties** · Thập niên 1950 | Kidney shapes, starbursts, fills that miss their outlines, teal, mustard and coral on cream | A B T K | V | loose script with a plain sans (Lobster, Jost) |
+| 73 | **Gold fan** · Art Deco | Strict mirror symmetry, fans and steps in thin gold on black or bottle green, tall thin capitals | T G A L | V | tall fine capitals (Poiret One°, Limelight°) |
+| 74 | **Whiplash line** · Art Nouveau | One long plant line frames the page and becomes the steam; muted olive, rose, ochre; lettering grows from the frame | B A T K | V I | soft display serif (Luminari, Federo°) |
+| 75 | **Atomic fifties** · Thập niên 1950 | Kidney shapes, starbursts, fills that miss their outlines, teal, mustard and coral on cream | A B T K | V | loose script with a plain sans (Lobster, Montserrat) |
 | 76 | **Record sleeve** · Bìa đĩa nhạc | One dark photo in a single tone, a huge word cut by the edge, small text in one strict row, much air | B T R L | H P | tight heavy grotesque (Archivo, Inter Tight) |
 | 77 | **Melting letters** · Thập niên 1960 ảo giác | Letters swell until they fill a shape; two colours that fight (red on green, orange on violet); rings outside | T A R B | V | fat flowing lettering, drawn (Shrikhand as base) |
-| 78 | **Running stripes** · Sọc thập niên 1970 | Four warm stripes run in from the edge, turn in round corners and end as the thing; brown, orange, cream | A L B T R | V | round heavy lower case (Baloo 2, Rubik) |
-| 79 | **Eighties playroom** · Memphis | Laminate patterns, squiggles and steps in mint, pink and black; nothing lines up, and it is exact | B R A L | V | wide plain sans (Syne, Unbounded) |
-| 80 | **Airbrushed dusk** · Chrome 1980 | Chrome letters with a horizon inside them, grid floor, one star glint, magenta to navy sky | L T R A | H V | wide bold italic (Saira, Michroma) |
-| 81 | **Photocopied and torn** · Photocopy, xé dán | Black toner at too much contrast, torn strips, tape, one fluorescent ink, letters of mixed size | R A T B | H P | typewriter and cut letters (Special Elite, Anton) |
-| 82 | **Acid flyer** · Tờ rơi nhạc acid | Warped checkerboard, liquid metal signs, acid green on black, type bent like a lens | R T A G | H V | wide extended sans (Unbounded, Syne) |
-| 83 | **Silver bubble** · Y2K | Pale silver-blue, soft plastic capsules, thin technical lines and small crosses, lens reflections | L B R G | H 3 | rounded wide techno (Orbitron, Michroma) |
+| 78 | **Running stripes** · Sọc thập niên 1970 | Four warm stripes run in from the edge, turn in round corners and end as the thing; brown, orange, cream | A L B T R | V | round heavy lower case (Baloo 2, Rubik°) |
+| 79 | **Eighties playroom** · Memphis | Laminate patterns, squiggles and steps in mint, pink and black; nothing lines up, and it is exact | B R A L | V | wide plain sans (Syne°, Unbounded) |
+| 80 | **Airbrushed dusk** · Chrome 1980 | Chrome letters with a horizon inside them, grid floor, one star glint, magenta to navy sky | L T R A | H V | wide bold italic (Saira, Michroma°) |
+| 81 | **Photocopied and torn** · Photocopy, xé dán | Black toner at too much contrast, torn strips, tape, one fluorescent ink, letters of mixed size | R A T B | H P | typewriter and cut letters (Special Elite°, Anton) |
+| 82 | **Acid flyer** · Tờ rơi nhạc acid | Warped checkerboard, liquid metal signs, acid green on black, type bent like a lens | R T A G | H V | wide extended sans (Unbounded, Syne°) |
+| 83 | **Silver bubble** · Y2K | Pale silver-blue, soft plastic capsules, thin technical lines and small crosses, lens reflections | L B R G | H 3 | rounded wide techno (Orbitron°, Michroma°) |
 | 84 | **Glossy sky** · Thời Aero 2000 | Clear sky, grass, water drops, glass buttons with a bright upper half; optimistic and very clean | L A S K | H | humanist sans (Open Sans, Nunito Sans) |
-| 85 | **Cut-out encyclopaedia** · Sách tri thức thập niên 1990 | Photographs cut out on white with a soft shadow, large serif head, thin pointers and short captions all around | K S L B | H P | book serif with small sans (Fraunces, Source Sans 3) |
+| 85 | **Cut-out encyclopaedia** · Sách tri thức thập niên 1990 | Photographs cut out on white with a soft shadow, large serif head, thin pointers and short captions all around | K S L B | H P | book serif with small sans (Newsreader, Source Sans 3) |
 | 86 | **Raw boxes** · Khối thô | Thick black borders, hard shadows without blur, loud flat fills, default-looking type very large | L S R B | H | plain grotesque, heavy (Space Grotesk, Archivo) |
 
 ## 8. Printed things
@@ -167,20 +171,20 @@ Everyday print that people can read without learning. The format itself tells pa
 
 | # | Look | How it is built | For | Made with | Letters |
 |---|---|---|---|---|---|
-| 87 | **Matchbox label** · Nhãn hộp diêm | One emblem in a double frame, two or three inks that do not quite meet, tiny capitals all the way round | B G A T | V | small wood-type capitals (Bungee, Rye) |
-| 88 | **Sheet of stamps** · Tờ tem | Perforated edges, one engraved-looking picture, denominations; the sheet repeats and one stamp tears away | B K T L | H V | small fine serif and figures (Cormorant, Jost) |
-| 89 | **Security print** · Hoa văn tiền giấy | Woven fine-line rosettes in two pale inks, numbers in the corners, micro text; the picture is made of lines | L K T G | V H | engraved capitals (Cinzel) |
-| 90 | **Assembly sheet** · Tờ hướng dẫn lắp ráp | Even black outlines on white, step numbers, arrows, a small figure without words; one part in colour | S K L | V | plain bold numbers (Inter, Jost) |
+| 87 | **Matchbox label** · Nhãn hộp diêm | One emblem in a double frame, two or three inks that do not quite meet, tiny capitals all the way round | B G A T | V | small wood-type capitals (Bungee, Rye°) |
+| 88 | **Sheet of stamps** · Tờ tem | Perforated edges, one engraved-looking picture, denominations; the sheet repeats and one stamp tears away | B K T L | H V | small fine serif and figures (Cormorant, Barlow) |
+| 89 | **Security print** · Hoa văn tiền giấy | Woven fine-line rosettes in two pale inks, numbers in the corners, micro text; the picture is made of lines | L K T G | V H | engraved capitals (Cinzel°) |
+| 90 | **Assembly sheet** · Tờ hướng dẫn lắp ráp | Even black outlines on white, step numbers, arrows, a small figure without words; one part in colour | S K L | V | plain bold numbers (Inter, Lexend Deca) |
 | 91 | **Comic page** · Trang truyện tranh | Panels of uneven size, black outlines, dots in the shadows, one sound word that breaks the frame | A K T L | V I | comic capitals (Bangers) |
 | 92 | **Speed and screentone** · Manga trắng đen | Black and white only, lines racing to one point, grey from dots, a close eye or hand, vertical type | A T L K | V I | brush capitals, vertical (Phudu, Bangers) |
 | 93 | **Field-guide plate** · Bảng vẽ khoa học | Ink line with pale washes on cream, figure numbers in italics, every part shown from root to fruit | K B A T | V I | old-style italic (EB Garamond, Cormorant) |
-| 94 | **Card with two halves** · Lá bài | Ornate frame, a figure mirrored top to bottom, numeral and name; cards flip, fan and answer each other | T B G A | V | engraved capitals with a numeral (Cinzel, Cormorant) |
+| 94 | **Card with two halves** · Lá bài | Ornate frame, a figure mirrored top to bottom, numeral and name; cards flip, fan and answer each other | T B G A | V | engraved capitals with a numeral (Cinzel°, Cormorant) |
 | 95 | **Colour chips** · Thẻ màu | White-footed swatches with a name and a code; the chips are the message, and the story is which one is taken | B L S A | H | small neutral grotesque (Inter, Helvetica-like) |
 | 96 | **Market leaflet** · Tờ rơi siêu thị | Yellow, red and cut-out goods packed edge to edge, star bursts with huge prices; loud on purpose | A L | H P | fat condensed italics (Anton, Kanit) |
 | 97 | **Stencil and spray** · Khuôn sơn xịt | Letters with bridges, mist at the edges, runs and overspray on concrete or plywood | A T R G | H P | stencil capitals (Saira Stencil One) |
-| 98 | **Rubber stamps** · Con dấu | Round and square stamps in one or two inks, uneven pressure, turned a little; each scene is another stamp on the same paper | K S L T | V H | typewriter and capitals (Courier Prime, Barlow Condensed) |
+| 98 | **Rubber stamps** · Con dấu | Round and square stamps in one or two inks, uneven pressure, turned a little; each scene is another stamp on the same paper | K S L T | V H | typewriter and capitals (Courier Prime°, Barlow Condensed) |
 | 99 | **Written as music** · Bản nhạc | Staves run through the frame; notes become the things; rhythm of the film can be read before it is heard | B T G K | V | engraved italic (Cormorant, Bodoni) |
-| 100 | **Puzzle page** · Trang câu đố | Crossword, word search or maze in which the message is found; the viewer solves it a second before the film does | K L A T | H V | newspaper sans and hand-written answers (Caveat) |
+| 100 | **Puzzle page** · Trang câu đố | Crossword, word search or maze in which the message is found; the viewer solves it a second before the film does | K L A T | H V | newspaper sans and hand-written answers (Caveat°) |
 
 ## 9. Crafts of a place
 
@@ -189,14 +193,14 @@ Only when the brand, the subject or the people come from there, or know the craf
 | # | Look | How it is built | For | Made with | Letters |
 |---|---|---|---|---|---|
 | 101 | **Village woodblock** · Tranh khắc gỗ dân gian | One block for each colour, black line last, shell-white glitter in the paper, warm flat red, yellow, green; figures fill the sheet | A K B T | V I | sturdy serif or hand-cut capitals |
-| 102 | **Lacquer** · Sơn mài | Deep black-brown and cinnabar, gold leaf that is rubbed through, eggshell for white; slow light over a polished face | T B G A | V 3 | slim serif in gold (Cormorant, Cinzel) |
-| 103 | **Cement floor tiles** · Gạch bông | Four-colour tile, turned four ways until a carpet appears; the message is one tile that is different | B G L A | V H | slab or plain capitals on a plain tile (Josefin Slab) |
+| 102 | **Lacquer** · Sơn mài | Deep black-brown and cinnabar, gold leaf that is rubbed through, eggshell for white; slow light over a polished face | T B G A | V 3 | slim serif in gold (Cormorant, Cinzel°) |
+| 103 | **Cement floor tiles** · Gạch bông | Four-colour tile, turned four ways until a carpet appears; the message is one tile that is different | B G L A | V H | slab or plain capitals on a plain tile (Josefin Slab°) |
 | 104 | **Hand-painted shop sign** · Biển hiệu vẽ tay | Enamel paint, letters with a drop shade and a highlight, scrolls at the corners, a picture of the goods, sun-faded | A L B T | V I | lettered script and block with shade (Lobster, Sigmar) |
 | 105 | **Painted public poster** · Áp phích màu bột | Flat gouache planes, two or three skin and sky tones, low viewpoint, strong diagonal light, short capitals at the foot | A T K B | I V | plain heavy capitals (Be Vietnam Pro, Phudu) |
 | 106 | **Shadow theatre** · Rối bóng | Cut black figures with pierced ornaments behind a lit cloth; rods stay visible; warm light falls off to the sides | K T A B | V I | few words, or a light serif |
 | 107 | **Ink wash** · Thủy mặc | Most of the sheet is empty; three strengths of black ink, soft wet edges, one red seal; the camera drifts sideways | T B A K | I V | brush script, small, upright |
 | 108 | **Floating-world print** · Tranh khắc gỗ sóng nước | Prussian blue faded by hand into paper, even dark outline, big foreground cut by the edge, small far mountain | A T B K | V I | vertical title strip (any sturdy serif) |
-| 109 | **Star lattice** · Hoa văn sao hình học | One star and its neighbours from straight lines crossing; gold line on turquoise and ink blue; grows from the middle | B G T K | V | fine humanist capitals (Cinzel) |
+| 109 | **Star lattice** · Hoa văn sao hình học | One star and its neighbours from straight lines crossing; gold line on turquoise and ink blue; grows from the middle | B G T K | V | fine humanist capitals (Cinzel°) |
 | 110 | **Cut tissue bunting** · Cờ giấy cắt | Rows of bright tissue sheets with pierced pictures on strings against the sky; they flap one after another | A B T K | V | rounded cut-out capitals |
 | 111 | **Wax and indigo** · Chàm và sáp ong | White line left by wax on deep blue cloth, fine cracks, bands of small signs; repeats like a textile | B T A K | V I | letters as a woven band, few words |
 | 112 | **Blue on white glaze** · Gốm men lam | Cobalt brush on glazed white, strong and pale in one stroke, rim bands, much white; light slides over the curve | B A T K | V 3 | fine serif, cobalt |
@@ -211,7 +215,7 @@ Only when the brand, the subject or the people come from there, or know the craf
 |---|---|---|---|---|---|
 | 117 | **Split-flap board** · Bảng lật sân ga | Rows of letters that fall into place; white and one yellow on black; sound and message arrive together | L T A K | H V | condensed grotesque capitals (Barlow Condensed) |
 | 118 | **Lamp matrix** · Bảng đèn LED | Round lamps in a grid, two or three strengths of one or two colours, words run through; the unlit lamps stay visible | L A T K | H V | 5 × 7 dot letters |
-| 119 | **One bit** · Đen trắng một bit | Only black and white pixels; greys from dither patterns; windows, cursors and pictures share the same grain | L T R K | H | pixel face (VT323, Pixelify Sans) |
+| 119 | **One bit** · Đen trắng một bit | Only black and white pixels; greys from dither patterns; windows, cursors and pictures share the same grain | L T R K | H | pixel face (VT323, Pixelify Sans°) |
 | 120 | **Picture of characters** · Ảnh bằng ký tự | A moving picture made of letters and signs; density gives light; the words of the film are hidden in it | L T R K | H | monospaced (JetBrains Mono, Space Mono) |
 | 121 | **Vector scope** · Màn hình vẽ nét | Glowing green or white lines drawn by a beam, dots where it turns, a trail; objects only as wires | L T G K | V H | single-line letters |
 | 122 | **Heat camera** · Ảnh nhiệt | False colours from violet to white by temperature; measuring cross and scale; shows what the eye cannot | K S A L | H P | narrow technical sans (Barlow Condensed) |
@@ -219,7 +223,7 @@ Only when the brand, the subject or the people come from there, or know the craf
 | 124 | **Home tape** · Băng quay gia đình | Soft picture, colours that bleed to the side, date in the corner, tracking noise at the foot; memories and jokes | T A B L | H F | on-screen device letters (VT323) |
 | 125 | **Weather map** · Bản đồ thời tiết | Fronts, pressure lines, symbols and a moving band over a calm map; an everyday format says something else | K A L T | V H | broadcast sans, heavy figures |
 | 126 | **Contour map** · Đường đồng mức | Height lines on paper tint, one marked route, grid letters at the edge; the message is a place or a climb | K T L B | V H | small humanist italic, spaced capitals |
-| 127 | **Line map** · Sơ đồ tuyến | Thick lines at 45 and 90 degrees, white stations, one line lights up; steps of a service as a journey | S L K | V | clear signage sans (Inter, Jost) |
+| 127 | **Line map** · Sơ đồ tuyến | Thick lines at 45 and 90 degrees, white stations, one line lights up; steps of a service as a journey | S L K | V | clear signage sans (Inter, Be Vietnam Pro) |
 | 128 | **Star chart** · Bản đồ sao | Night blue, fine rings and degrees, dots joined into a figure that does not exist yet; quiet wonder | T K B L | V H | small engraved capitals, italics for names |
 | 129 | **Instrument panel** · Bảng đồng hồ | Dials, needles and lamps on a dark panel, or one dial as large as the frame; change is a needle that moves | L A K S | V H 3 | technical capitals (Saira, Barlow) |
 | 130 | **Broken signal** · Tín hiệu vỡ | The picture tears in blocks, colours split, rows slip; one clean word holds still in the middle; for a fault or a change | T L A R | H P | one heavy neutral sans |
@@ -248,7 +252,7 @@ One picture is enough for most of these, because the treatment does the work.
 | 139 | **Sun print** · In nắng cyanotype | White shapes on Prussian blue, brushed edges, leaves and lace laid on paper; soft where they were not flat | B K T A | P V | script or small serif in white |
 | 140 | **Two coloured lamps** · Hai đèn màu | One object, hard light in two opposite colours from two sides, black between; colour changes on the beat | A R L T | P 3 H | wide or condensed heavy sans |
 | 141 | **Double exposure** · Hai lần phơi | A second picture lives inside a silhouette; place inside person, morning inside cup; soft, few words | T B A K | P F | light serif |
-| 142 | **Instant prints** · Ảnh lấy liền | White-framed square prints with handwriting, slightly faded, laid on top of each other; pictures develop | A B T R | P H | handwriting (Caveat, Patrick Hand) |
+| 142 | **Instant prints** · Ảnh lấy liền | White-framed square prints with handwriting, slightly faded, laid on top of each other; pictures develop | A B T R | P H | handwriting (Caveat°, Patrick Hand) |
 | 143 | **On the scanner** · Đặt lên máy quét | Real things pressed on glass: even light from below, black behind, sharp near and dark further; dust stays | B A T K | P | tiny mono label, or hand tags |
 | 144 | **Laid out in order** · Bày đồ ngay ngắn | Seen straight down, every part parallel with equal gaps on one colour; things arrive one by one and then act | K L A S | P 3 V | small caps or none |
 | 145 | **City out of focus** · Đèn phố nhòe | One sharp thing near, behind it lamps melted into discs of colour; rain on the glass if it helps | T A L B | P F H | thin to medium sans, or neon-like script |
@@ -284,7 +288,7 @@ All need a small 3D scene: `examples/looks/matter.py` draws every one of them in
 | 163 | **Cut-out letters** · Chữ cắt từ báo | Every letter from another paper, colour and face, glued unevenly; funny, rude or threatening, seldom neutral | A T R B | H P | mix of five or more faces |
 | 164 | **One brush stroke** · Một nét bút lớn | The word is written once, as tall as the frame, with dry ends and drops; nothing else happens | T B A G | I V | real hand lettering; never a brush font at this size |
 | 165 | **Sliced letters** · Chữ bị cắt lớp | Big letters cut in bands that slide against each other and come back; the gap tells the story | R L B T | H V | heavy grotesque, one colour |
-| 166 | **Typed page** · Trang đánh máy | Uneven black letters on real paper, corrections with x, hole punches, pencil notes; slow, literary, secret | T K B A | H P | typewriter (Cousine, Special Elite) |
+| 166 | **Typed page** · Trang đánh máy | Uneven black letters on real paper, corrections with x, hole punches, pencil notes; slow, literary, secret | T K B A | H P | typewriter (Cousine, Special Elite°) |
 | 167 | **Letters with weight** · Chữ có trọng lượng | Letters fall, bounce and lie in a heap at the foot; what is left standing can be read | A R L B | H 3 V | round or very heavy faces |
 | 168 | **Echo in depth** · Tiếng vọng của chữ | The same word again and again behind itself, smaller or shifted, so that it makes a tunnel, a stair or a trail | R T L B | V H | bold outline or solid, one face |
 | 169 | **Words in the shape** · Chữ xếp thành hình | Running text takes the outline of the thing it speaks about; reads far away as picture, near as sentence | K B T A | V H | even text face, one size |

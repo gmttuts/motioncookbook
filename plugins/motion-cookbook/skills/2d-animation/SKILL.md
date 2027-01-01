@@ -50,7 +50,7 @@ Then open `references/directions.md` and read the section of the chosen kind.
 
 **Always ask both. Never decide the kind of character alone:** people's taste differs here more than anywhere, and a figure that looks like clip art spoils a good film.
 
-1. **Which kind of character?** Choose three from **three different groups** of `references/kinds.md` (eighteen kinds, from a dot with eyes to painted figures), each with one line on why it fits this subject. Show them as drawings in the same pose and the same colours, moving when you can. `examples/four-kinds/` shows four that are already built.
+1. **Which kind of character?** Choose three from **three different groups** of `references/kinds.md` (eighteen kinds, from a dot with eyes to painted figures), each with one line on why it fits this subject. Show them as drawings in the same pose and the same colours, moving when you can. `examples/one-orange/` and `examples/four-kinds/` show some that are already built.
 2. **Where does the drawing come from?**
 
 | Source | Know |
@@ -63,6 +63,8 @@ Then open `references/directions.md` and read the section of the chosen kind.
 
 Ready drawings, rigs and tools with their licences: `references/sources.md`. Ask also: how old, how lively, what it must never do, and whether it belongs to somebody. **Never imitate a known character, a living artist's hand or a real person** without the right to it.
 
+**Design the form before the face:** one large mass, one odd trait that has a job, four or five colours from the place, one material. `references/staging.md` says how a figure stops looking like clip art.
+
 **The sheet, before any scene:** front or side, three-quarter if needed, six faces from `references/faces.md` (calm, the main feeling, its opposite, thinking, surprise, effort), five mouths if it speaks, both hands open and closed, size beside a thing from the film, at most five colours, **shared with the ground**. Test it as a black silhouette at 80 px: who is it, and what is it doing?
 
 ## 3. The story in causes
@@ -70,6 +72,10 @@ Ready drawings, rigs and tools with their licences: `references/sources.md`. Ask
 Write one line: **"… wants …, but …, so …"**. Then a list of causes: what the figure does, and what in the picture changes *because of it*. A scene in which it only stands beside something is cut or gets a cause.
 
 **Read `references/moments.md`** and offer three ideas that share no opening, no join and no ending. "The figure stands in the middle of the frame, waves, and a text comes up beside it" is the default of this kind and not one of the three. Skip the stop if the person asked for no questions.
+
+**Movement is the same craft as in every film:** read `references/movement.md` (how fast, how it lands, what leads) before the first pose, and `references/type.md` before choosing letters, above all with Vietnamese words.
+
+**Then stage it, with `references/staging.md`:** for every scene the place, the hour and the one light; three planes; a wide, a middle and a near size; what the eye follows over each cut. A figure in front of an empty ground is not a scene yet.
 
 ## 4. Act
 
@@ -86,7 +92,7 @@ The rules with numbers are in `references/acting.md`. The six that decide most:
 
 ## 5. Build
 
-`scripts/character.js` is a small kit without any library: bones that reach a point, steps that do not slide, on any ground, a run, leaps with squash and stretch, poses in which the parts follow one another, blinking, a mouth from a voice, twelve drawings a second. `scripts/face.js` adds thirty expressions that pass from eyes to brows to mouth, and `scripts/speech.mjs` turns a recorded voice and its words into mouth shapes, for Vietnamese and English. `references/kit.md` explains them, `examples/faces/` shows somebody speaking and somebody listening. **Draw the body yourself for this character**: the kit has no figure in it, and the four in `examples/` are examples, not the house style.
+`scripts/character.js` is a small kit without any library: bones that reach a point, steps that do not slide, on any ground, a run, leaps with squash and stretch, poses in which the parts follow one another, blinking, a mouth from a voice, twelve drawings a second. `scripts/face.js` adds thirty expressions that pass from eyes to brows to mouth, and `scripts/speech.mjs` turns a recorded voice and its words into mouth shapes, for Vietnamese and English. `examples/draw.js` is the second half: lines with the pressure of a hand, paint with a dry edge, a line of action for the body, arcs for hands, an arm that says when it cannot reach, and a proper rest at the end. `references/kit.md` explains them. `examples/one-orange/` is a whole film in four ways of drawing, `examples/faces/` shows somebody speaking and somebody listening. **Draw the body yourself for this character**: the kit has no figure in it, and those in `examples/` are examples, not the house style.
 
 - Everything is a function of time. No state from one frame to the next, or the render breaks.
 - **Big shapes, few lines.** In the strong films people are seldom seen whole and small in the middle: they are cropped, fill the frame, or are shown as a hand, a face, a pair of shoes. Change the size of the shot at least once in ten seconds.
@@ -103,8 +109,8 @@ node scripts/measure.mjs draft.mp4 --type animation --sheet frames.jpg
 ```
 
 1. **Silhouette.** Fill the figure with black in the ten most important pictures. Is each action still clear?
-2. **Feet.** Step through one walk frame by frame at the ground line. Nothing may slide, sink or float.
-3. **Joints.** Knees bend forwards, elbows backwards. No limb reaches further than it is long.
+2. **Feet.** Step through one walk frame by frame at the ground line. Nothing may slide, sink or float. In a leap hips, legs and feet rise together; after the last step both feet stand.
+3. **Joints.** Knees bend forwards, elbows backwards. No limb reaches further than it is long: `DRAW.misses` is empty, and every hand lies on what it holds.
 4. **Without the figure.** Take it out. If the film still works, it was decoration: go back to part 3.
 5. **Without sound**, then ask one person what happened. They should tell the story, not describe the picture.
 6. **Read the numbers.** They show the middle half of 132 character films in 2D rated 3 or better: what is usual, not what is good.

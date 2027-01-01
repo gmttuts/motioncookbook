@@ -1,4 +1,4 @@
-// Movement for logos as plain functions of time: no library, no clock, the same picture for the same t.
+// Movement as plain functions of time: no library, no clock, the same picture for the same t.
 // Works in HyperFrames, Remotion, canvas, three.js or an SVG loop. Copy what you use, or load the file: globalThis.MOVES / module.exports.
 // Times are in frames or seconds, as long as you do not mix them. Every p is 0..1 and is clamped.
 (() => {
@@ -24,6 +24,19 @@
   const chance = (i, seed = 1) => { let x = Math.imul((i + 1) ^ (seed * 0x9e3779b1), 0x85ebca6b); x ^= x >>> 13; x = Math.imul(x, 0xc2b2ae35); return ((x ^ (x >>> 16)) >>> 0) / 4294967296; };
   // Motion blur by hand: the moments inside one frame to draw and average. shutter 0.5 is film.
   const moments = (t, frame, n = 8, shutter = .5) => Array.from({ length: n }, (_, i) => t + frame * shutter * ((i + .5) / n - .5));
-  const MOVES = { clamp, mix, span, burst, arrive, leave, throwTo, land, follow, ripple, beat, drawing, chance, moments };
+  // ---- weight, camera and interface: references/movement.md says when ----
+  // Nothing holds it: it gains speed until it hits, then it is still. p is 0..1 of the fall.
+  const fall = (p) => { p = clamp(p); return p * p; };
+  // Scale that seems to move evenly: by ratio, not by sum. zoom(1, 4, burst(p))
+  const zoom = (a, b, p) => a * (b / a) ** p;
+  // How far a layer goes when the camera goes by cam: near 1.4, the subject 1, far 0.7, sky 0.2.
+  const depth = (cam, layer = 1) => -cam * layer;
+  // Delay of a part by its distance from the cause: the nearest first, all within `within` frames.
+  const wave = (distance, farthest, within = 13) => within * Math.sqrt(clamp(distance / Math.max(1e-6, farthest)));
+  // A button: 3 frames down, 8 back. f = frames since the press began; returns a scale.
+  const press = (f, { down = 3, up = 8, by = .035 } = {}) => 1 - by * (f <= 0 ? 0 : f < down ? arrive(f / down) : 1 - arrive((f - down) / up));
+  // How many letters stand there after f frames of typing by a person: irregular, a breath after each word, quick from the fourth word on.
+  const typed = (text, f, { letter = 2.5, breath = 6, quick = 3, slowWords = 3, seed = 7 } = {}) => { let t = 0, w = 0, n = 0; for (const c of text) { const k = w >= slowWords ? 1 / quick : 1; t += letter * (.6 + .8 * chance(n, seed)) * k; if (c === " ") { t += breath * (.7 + .6 * chance(n, seed + 1)) * k; w++; } if (t > f) break; n++; } return n; };
+  const MOVES = { clamp, mix, span, burst, arrive, leave, throwTo, land, follow, ripple, beat, drawing, chance, moments, fall, zoom, depth, wave, press, typed };
   if (typeof module !== "undefined" && module.exports) module.exports = MOVES; else globalThis.MOVES = MOVES;
 })();

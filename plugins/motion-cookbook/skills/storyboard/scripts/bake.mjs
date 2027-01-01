@@ -21,7 +21,7 @@ export async function bake(sets) {
     const dir = path.join(b.dir, 'out', 'html'), go = (l, s) => {
       (l.layers || []).forEach(k => go(k, s)); if (l.kind !== 'html' || l.stage === 'grey') return;
       const [W, H] = b.size, w = Math.round(l.w || W), h = Math.round(l.h || H), clear = !(w === W && h === H), page = pageOf(b, l), kids = fs.existsSync(asset(b, l.src)) ? [...page.matchAll(/(?:src=|url\()["']?(?!data:|https?:|file:)([^"')\s>]+)/g)].map(m => { const f = path.resolve(path.dirname(asset(b, l.src)), m[1]); return fs.existsSync(f) ? fs.statSync(f).mtimeMs : 0; }) : [];
-      const id = crypto.createHash('sha1').update('3' + page + w + h + kids).digest('hex').slice(0, 10), out = path.join(dir, `${path.basename(l.src, '.html')}-${id}.${clear ? 'png' : 'jpg'}`);
+      const id = crypto.createHash('sha1').update('4' + page + w + h + kids).digest('hex').slice(0, 10), out = path.join(dir, `${path.basename(l.src, '.html')}-${id}.${clear ? 'png' : 'jpg'}`);
       Object.assign(l, { kind: 'image', html: l.src, src: out, x: l.x || 0, y: l.y || 0, w, h });
       if (seen[out]) { seen[out].at.push([s, l]); return; } fs.mkdirSync(dir, { recursive: true });
       const note = out.replace(/\.\w+$/, '.json'), j = seen[out] = { out, w, h, clear, scale: clear ? 2 : 1, page: out.replace(/\.\w+$/, '.page.html'), note, at: [[s, l]], H };
@@ -37,6 +37,11 @@ export async function bake(sets) {
     if (m.broken.length) warn.push(['ERROR', s.no, `${l.html}: picture not found: ${m.broken.join(', ')}`]);
     if (m.fonts.length) W(`font not loaded: ${m.fonts.join(', ')}`);
     if (m.missing?.length) W(`letters this face does not have, drawn in another one: ${m.missing.join('; ')}. Take a face that has them (or the font is not installed here).`);
+    const k = m.marks || {};
+    if (k.lost?.length) warn.push(['ERROR', s.no, `${l.html}: a mark is cut off, the word reads as another one: ${k.lost.join(', ')}. A letter's body may be cropped, never its marks.`]);
+    if (k.touch?.length) W(`marks touch the next line: ${k.touch.join('; ')}. Open the lines (capitals with marks need 1.2 or more) or shift one line sideways.`);
+    if (k.over?.length) W(`words lie on words: ${k.over.join('; ')}.`);
+    if (k.edge?.length) W(`large words are cut by an edge: ${k.edge.join(', ')}. On purpose: data-crop on the element. Else move them or make them smaller.`);
     if (m.over) W('something makes the page larger than the frame: crop with overflow on the scene.');
     if (m.bars >= 3) W(`${m.bars} empty bars stand where words should be. Write the real words: bars are what makes a screen look like a drawing.`);
     if (!m.quiet && m.text.length && top < 40 * j.H / 1080) W(`the largest words are ${top} px high: nothing here can be read in passing.`);

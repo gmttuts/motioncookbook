@@ -2,7 +2,7 @@
 
 Something new, for people who do not know it yet. After it they can say what it is and why they would want it.
 
-**Lengths to offer:** 25, 40 or 60 s. A new feature in a known product 25–45 s, a teaser 8–20 s, an event 15–40 s.
+**Lengths to offer:** 25, 40 or 60 s; 15 or 20 when it is for a feed: then one thing it does, at most six scenes, and no list of features. A new feature in a known product 25–45 s, a teaser 8–20 s, an event 15–40 s.
 
 **Ask besides the basics, only if you cannot find out:** is it out already, or from when? May everything be shown? An idea that is not built yet says so in the film, in readable words, and never claims users, savings or "now available".
 

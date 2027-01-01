@@ -8,7 +8,7 @@ license: Apache-2.0
 
 An explainer has done its job when the viewer, without having seen the product, can say in their own words what it is, what it does for them or how it works, whichever the film set out to explain. It is short: most run between one and one and a half minutes, few pass two. The usual failure is a recording of a whole screen from beginning to end: everything is shown and nothing is explained.
 
-Read `references/craft.md` before designing scenes. `references/study.md` says where the rules come from and what they cannot tell you.
+Read `references/craft.md` before designing scenes. `references/study.md` says where the rules come from and what they cannot tell you. **Before the first scene moves read `references/movement.md`** (curves, frames, weight, camera, how an interface answers; code in `scripts/moves.js`, check with `scripts/pace.mjs`), and **before you choose letters `references/type.md`** (which face, which pair, tested Vietnamese faces, sizes and edges).
 
 ## Step by step is the standard
 
@@ -126,12 +126,12 @@ With voice: write the voice first, record or make it as `references/voice.md` sa
 - **Take away** what the step does not need: sidebars, other rows, tabs. In direction C, when viewers will repeat the steps, keep whatever helps them find the control. Keep the layout, labels and radius true to the product, and say so if the interface is simplified.
 - **The main line stands above or beside the part** and is much larger than the text inside it. Mark the important word with a plate, an underline or the accent colour.
 - **Typing** types what a real person would type. Do not make the viewer wait for all of it: after the first words, speed up.
-- **The cursor** appears only to cause something, arrives with an ease, waits 0.15 s and presses.
+- **The cursor** appears only to cause something, arrives with an ease, waits (0.4 s before the first press, 0.15 s before later ones) and presses.
 - **Waiting** is cut, and shown to be cut: a progress line, a clock, a count of what was checked.
 - **A calm ground.** Light or dark, one colour, no pattern behind text. Change it when the part of the story changes.
 - **One set of data** from the first step to the last. The red bar in the first chart is the same bar that has shrunk in the last one.
-- Main words 60 to 100 px at 1080p, labels that must be read 28 px or more, code 26 px or more and never more than about 12 lines at once.
-- Vietnamese text: a font with full diacritics, line height of 1.25 or more, masks with room above the line. Leave the product's own English labels as they are and explain them in Vietnamese next to them.
+- The line of the scene 90 to 160 px at 1080p (72 or more when a voice says it too), labels that must be read 28 px or more, code 26 px or more and never more than about 12 lines at once.
+- Vietnamese text: a font with full diacritics, line height 1.15 to 1.2 and 1.25 for capitals with marks, masks with room above the line (`references/type.md`). Leave the product's own English labels as they are and explain them in Vietnamese next to them.
 
 Ready scenes from Motion Cookbook for supporting shots: `how-it-works-steps`, `app-ui-phone`, `feature-trio`, `stat-count-up`, `bar-chart-reveal`, `voiceover-explainer-remotion`, `end-card-cta`. Give each the film's own body, data and colours.
 

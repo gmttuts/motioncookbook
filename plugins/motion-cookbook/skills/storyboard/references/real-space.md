@@ -8,8 +8,8 @@ For looks 22, 27, 33 and the whole group "Matter and space" in `looks.md`. Paper
 |---|---|---|
 | **HTML and CSS** (`visual.md`) | Screens, cards, type, glow, a tilted window | Nothing |
 | **`relight`** (`assets/relight.js`) | One photograph in new light: night, lamp, a word thrown on a wall | Nothing |
-| **`stage`** (`assets/real-light.js`) + three.js | Paper, cards, prints, drawers, simple solids on a table or a wall | about half a second a frame on a strong computer; three.js (MIT) is one download: ask |
-| **Blender** without its window | Heavy 3D letters, glass, metal, cloth, things that must look bought and photographed | 5 to 30 s a frame; a large program: only if it is there or they want it |
+| **`stage`** (`assets/real-light.js`) + three.js | Paper, cards, prints, drawers, simple solids on a table or a wall, one simple piece of glass (see "Glass") | about half a second a frame on a strong computer; three.js (MIT) is one download: ask |
+| **Blender** without its window | Heavy 3D letters, metal, real glass, liquid, cloth, hair, things that must look bought and photographed | 5 to 30 s a frame; a large program: only if it is there or they want it |
 | **A picture model** (`pictures.md`) | One still world that need not move much | their account |
 
 ## The order for these looks
@@ -40,10 +40,68 @@ The head of `real-light.js` shows the call. `sheet(THREE, w, h, texture)` gives 
 
 - Letters one by one, depth about half of their width, a small bevel (without it there is no light on the edge), standing on a floor that curves up into the wall in **the same** colour.
 - **Camera level, the lens shifted** up or down instead of tilted: verticals stay upright, and the front faces fit exactly on flat letters in HTML. That makes the cut from 3D to interface invisible.
-- View transform `Standard`, not `AgX` or `Filmic`: the brand's colours arrive as they are.
+- View transform `Standard` here, because flat interface in the brand's colours follows directly (see "Colour").
 - White on a strong colour turns the colour's shade. Give the wall a paler colour for reflected light than for the camera (Light Path node).
 - Cycles, 24 to 64 samples, denoised; motion blur on; a test at a quarter of the size first.
 - Weight is in the timing: fast down, one or two frames of nothing, a small rebound, dust or a shake of the neighbours. No soft landing.
+
+## Glass
+
+| | `stage` with three.js | Blender (Cycles) |
+|---|---|---|
+| A clear or coloured plate, ball or bottle in front of paper | yes: `MeshPhysicalMaterial({ transmission: 1, ior: 1.5, thickness, roughness })` | yes |
+| Glass seen **through** glass | **no: the one behind disappears.** Flat coloured panes that overlap: shapes in HTML with `mix-blend-mode: multiply` | yes |
+| Liquid in a glass, ice, drops, a lens that turns the picture round | no | yes |
+| Coloured shadow and bright spots on the table | no: `castShadow = false`, and a soft tinted picture under it | coloured shadow easily; true bright spots slowly |
+
+- In three.js glass and metal have nothing to mirror until they get a room: a few bright planes in a second scene, then `scene.environment = new THREE.PMREMGenerator(renderer).fromScene(room).texture`.
+- In Cycles glass throws a nearly black shadow unless its material turns transparent for shadow rays: `glass()` in `examples/looks/matter.py`.
+
+## Three set-ups of light
+
+Shares of the key light's brightness on the thing. Change one light at a time and look at a small picture.
+
+| | Key | Fill | Rim | For |
+|---|---|---|---|---|
+| **Soft** | 1, large, from the side and above | 1/2 to 1/3 | 1/2, a thin strip behind | food, packaging, friendly |
+| **Contrast** | 1, half that size, more from the side | 1/8 or none | 1, along both edges | technology, night, trailers |
+| **Window** | 1, hard and low, through bars or leaves | 1/4, cool, from the whole sky | none | places, morning, paper |
+
+**Shiny things show the room, not the lamp.** Put around them: one large soft box whose edge fades, one long thin strip for the running highlight, a **black card** for the dark band that draws the form, and a world that changes from floor to sky. With one flat world colour chrome looks like grey plastic. `card()`, `room()` and `sky()` in `matter.py` do this. Mirrors also show every step of the surface: blow letters up with its `puff()` or `foil()`, not with a coarse remesh.
+
+## Lenses
+
+For a sensor 36 mm wide. Change the distance together with the lens; five shots at 50 mm look like one.
+
+| Lens | What it does | For |
+|---|---|---|
+| 18 to 24 mm | near things huge, far things small, edges stretched | letters as houses, standing inside a room |
+| 28 to 35 mm | the place around the thing stays visible | a street, a table in its room, a travelling camera |
+| 50 mm | quiet | neutral; what you get without deciding |
+| 70 to 100 mm | form without distortion, soft ground | product, portrait of a thing |
+| 100 to 135 mm | flat, layers close together | details, things in a row, lamps as discs |
+
+Blur depends on true size: a cup built one metre high is hardly blurred at f/2.8. Build in true size or open much further.
+
+## Colour: the view transform
+
+- **The brand's colours, interface, flat letters must arrive exactly:** `Standard`. Bright places burn out hard, so keep the light low. `Khronos PBR Neutral` (Blender 4.2 and later) keeps the colours of things nearly as well and saves the highlights: good for products. Light and shade change a surface anyway: compare the finished frame with the brand's colour.
+- **It should look photographed**, with sun, lamps in the picture, night, metal: `AgX`, look `AgX - Medium High Contrast`. Strong colours become paler: choose them stronger, or switch.
+- One transform for the whole film. `matter.py` uses AgX; scenes that need flat colour or white switch with `view('Standard')`.
+
+## You render, we put it together
+
+For people who work in Cinema 4D, Houdini, Blender or Unreal, with Redshift, Octane, Arnold or another renderer. They get the board, a still for every 3D shot and its length in frames. Ask them for:
+
+- **Numbered pictures, not a film:** `s03_cup_v02_0001.png` (scene, thing, version, four digits), no gaps, the film's size and frames a second, ten frames more at both ends.
+- **PNG, 16 bit, sRGB** when it goes straight in. With alpha: straight, not premultiplied, or dark edges appear. **EXR, half float, linear** when light or colour will still change: with the name of the colour space (linear Rec.709, ACEScg) and one PNG of how it should look.
+- **Passes only where they are used:** the shadow apart, so that it can lie on our ground; a mask for what changes colour; depth when words go between things.
+- **The camera**, when flat words must stick to something: position, turn and lens for every frame as FBX, Alembic or USD, with scale and up axis. Or four marked points of the surface for every frame.
+- First one frame, then every tenth one small, then all.
+
+What the skill does with them: checks count, gaps and size, turns EXR into PNG (browsers cannot show EXR), makes a clip as below or keeps PNG where alpha is needed, sets words, interface, sound and timing. Scenes of these programs cannot be opened here; pictures and models can.
+
+**Models.** glTF/GLB is the best way into three.js, and Blender opens it too. Blender also opens FBX (skeletons, simple movement), Alembic (movement of every point: cloth, liquid) and USD (whole scenes). Materials made for one renderer do not come along: expect colour and textures at best. Check scale, up axis and who owns the model.
 
 ## Into the film
 

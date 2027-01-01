@@ -6,7 +6,7 @@ A frame is one moment: the one a person would remember of that scene. Not the fi
 
 - **One subject, large.** It fills a third of the frame or more, or stands alone in much room. If everything is middle-sized, nothing is seen.
 - **Change the size from scene to scene:** very near, the thing at work, the whole.
-- **Words** 60 to 120 px high in a 1080p wide frame, up to 230 when a few stand alone; 80 to 140 in a tall one. Nothing that must be read below 28 px, 40 in a tall frame.
+- **Words** 90 to 160 px high in a 1080p wide frame (72 when a voice says them too), up to 230 when a few stand alone; 80 to 140 in a tall one. Nothing that must be read below 28 px, 40 in a tall frame.
 - **Tall frames:** keep words and the mark out of the top tenth, the bottom fifth and the right eighth, where apps put their buttons: in 1080 × 1920 use y 192 to 1536 and x up to 945; the address and the button of an advert better above y 1250. Stack, never two columns.
 - **What carries the film is in nearly every frame** and can be recognised without colour.
 - Draw what the voice does not say.

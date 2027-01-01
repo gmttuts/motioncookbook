@@ -1,14 +1,15 @@
 // The stock of looks: proposes some that are far apart, or writes all of them as a page of pictures.
-//   storyboard.mjs looks [launch] [--n 5] [--brand "Name"] [--means 2d|3d|mix] [--made H,V] [--not 30,31] [--keep 17] [--group 9] [--again 1]
+//   storyboard.mjs looks [launch] [--n 5] [--brand "Name"] [--about "market, fruit, morning"] [--has photo,footage] [--tone trust|play|any] [--place vietnam]
+//                [--means 2d|3d|mix] [--made H,V] [--not 30,31] [--keep 17] [--group 9] [--again 1]
 //   storyboard.mjs looks --page [folder] [--ui vi]
 import fs from 'node:fs'; import path from 'node:path'; import { fileURLToPath } from 'node:url';
-import { fail } from './core.mjs';
+import { fail } from './core.mjs'; import { PLACE, PLAY, LOUD, TIRED, DRAWN, about as subject } from './looks-sense.mjs';
 const SK = fileURLToPath(new URL('..', import.meta.url)), PIC = path.join(SK, 'assets/looks'), EX = path.join(SK, 'examples/looks');
-const KINDS = { launch: 'L', software: 'S', saas: 'S', knowledge: 'K', showreel: 'R', logo: 'G', brand: 'B', advert: 'A', title: 'T', '2d': '' };
+const KINDS = { launch: 'L', software: 'S', saas: 'S', knowledge: 'K', showreel: 'R', logo: 'G', brand: 'B', advert: 'A', title: 'T', '2d': '', animation: '', character: '' };
 // What comes to mind first and was in every third film: at most one of them in a proposal.
 const HABIT = new Set([15, 30, 31, 39, 46]);
 // What a film of this kind can nearly always carry: the first proposal comes from here, the others may be bolder.
-const SAFE = { L: [1, 2, 3, 4, 6, 14, 131], S: [1, 5, 7, 9, 12, 127, 131, 132], K: [25, 26, 27, 32, 47, 93, 126], R: [6, 17, 68, 137], G: [40, 44, 50, 56, 116, 146, 150], B: [14, 17, 25, 38, 66, 71, 103], A: [4, 14, 40, 49, 140, 144], T: [25, 28, 37, 56, 63, 76, 106, 138] };
+const SAFE = { L: [1, 2, 4, 5, 6, 12, 129, 131, 132], S: [1, 5, 7, 9, 12, 127, 131, 132], K: [25, 26, 27, 32, 47, 93, 126], R: [6, 17, 68, 137, 161], G: [40, 44, 50, 56, 116, 146, 150], B: [14, 17, 25, 38, 66, 71, 103], A: [4, 14, 40, 49, 140, 144], T: [25, 28, 37, 56, 63, 76, 106, 138] };
 export function stock() {
   const out = []; let group = '', g = 0;
   for (const l of fs.readFileSync(path.join(SK, 'references/looks.md'), 'utf8').split('\n')) {
@@ -20,19 +21,23 @@ export function stock() {
 const source = no => fs.existsSync(EX) ? fs.readdirSync(EX).find(f => f.startsWith(String(no).padStart(3, '0') + '-')) : null, pic = no => { const f = path.join(PIC, no + '.jpg'); return fs.existsSync(f) ? f : null; };
 // how far apart two samples are: colours and where light and dark stand, 6 x 4 fields
 function gap(D, a, b) { const x = D[a], y = D[b]; if (!x || !y) return .2; let s = 0; for (let i = 0; i < x.length; i++) s += Math.abs(x[i] - y[i]); return s / x.length / 255; }
-export function propose({ kind = '', n = 5, brand = '', means = '', made = '', not = [], keep = [], group = 0, again = 0 } = {}) {
+export function propose({ kind = '', n = 5, brand = '', means = '', made = '', not = [], keep = [], group = 0, again = 0, about = '', has = '', tone = '', place = '' } = {}) {
   const all = stock(), D = Object.fromEntries(Object.entries(JSON.parse(fs.readFileSync(path.join(PIC, 'data.json'), 'utf8'))).map(([k, v]) => [k, Buffer.from(v, 'base64')])), K = KINDS[kind] ?? kind.toUpperCase();
   if (kind && KINDS[kind] === undefined) fail(`Kind "${kind}"? One of ${Object.keys(KINDS).join(', ')}.`);
   const can = made ? new Set(made.toUpperCase().split(',')) : null, flat = x => x.made.some(m => m !== '3' && m !== 'P' && m !== 'F') || x.made.some(m => m === 'P' || m === 'F');
-  const pool = all.filter(x => (pic(x.no) || can?.has('F')) && (!K || x.kinds.includes(K)) && !not.includes(x.no) && (!group || x.g === group) && (!can || x.made.some(m => can.has(m))) && (means !== '2d' || flat(x)) && (means !== '3d' || x.made.includes('3')));
+  const drawn = K === '' && /^(2d|animation|character)$/.test(kind), own = String(has).toLowerCase(), photo = /photo|picture|ảnh|foot|video/.test(own), film = /foot|video|quay/.test(own), near = subject(`${about} ${brand}`), P = `${place} ${about}`.toLowerCase();
+  tone ||= ['launch', 'software', 'saas'].includes(kind) ? 'work' : 'any'; if (!['trust', 'work', 'play', 'any'].includes(tone)) fail('--tone is trust, work, play or any.');
+  // needs: a photograph or footage nobody has; a craft from elsewhere; a toy for a tool
+  const fits = x => group === x.g || ((photo || can || x.made.some(m => !'PF'.includes(m))) && (film || can || x.made.join('') !== 'F') && (!PLACE[x.no] || PLACE[x.no].split(',').some(p => P.includes(p) || p === 'vietnam' && /việt nam|viet nam/.test(P))) && !(PLAY.has(x.no) && (tone === 'work' || tone === 'trust')) && !(LOUD.has(x.no) && tone === 'trust') && (!drawn || DRAWN.includes(x.no)));
+  const pool = all.filter(x => fits(x) && (pic(x.no) || can?.has('F')) && (!K || x.kinds.includes(K)) && !not.includes(x.no) && (!group || x.g === group) && (!can || x.made.some(m => can.has(m))) && (means !== '2d' || flat(x)) && (means !== '3d' || x.made.includes('3')));
   let a = 2166136261; for (const c of `${brand}|${kind}|${again}`) a = Math.imul(a ^ c.charCodeAt(0), 16777619); const rnd = () => { a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
   const got = keep.map(k => all.find(x => x.no === k) || fail(`There is no look ${k}.`)), luck = new Map(pool.map(x => [x.no, rnd()]));
   while (got.length < n) {
     const left = pool.filter(x => !got.includes(x) && !(HABIT.has(x.no) && got.some(q => HABIT.has(q.no)))); if (!left.length) break;
     const used = {}; got.forEach(q => { used[q.g] = (used[q.g] || 0) + 1; });
-    const score = x => luck.get(x.no) * .42 + Math.min(1, ...got.map(q => gap(D, x.no, q.no))) - (group ? 0 : (used[x.g] || 0) * .5) - (HABIT.has(x.no) ? .04 : 0);
-    const safe = !got.length && !group ? left.filter(x => SAFE[K]?.includes(x.no)) : [];
-    got.push((safe.length ? safe : left).sort((p, q) => score(q) - score(p))[0]);
+    const score = x => luck.get(x.no) * .42 + Math.min(1, ...got.map(q => gap(D, x.no, q.no))) + Math.min(2, near[x.no] || 0) * (got.length < 3 ? .3 : .06) - (TIRED.has(x.no) ? .22 : 0) - (group ? 0 : (used[x.g] || 0) * .5) - (HABIT.has(x.no) ? .04 : 0);
+    const safe = got.length < (n > 4 ? 2 : 1) && !group ? left.filter(x => SAFE[K]?.includes(x.no) && !used[x.g]) : [];
+    const next = (safe.length ? safe : left).sort((p, q) => score(q) - score(p))[0]; next.why = safe.length ? 'safe' : near[next.no] ? 'of the subject' : 'surprise'; got.push(next);
   }
   return got;
 }
@@ -46,7 +51,8 @@ export function run(args) {
   const o = {}, rest = []; for (let i = 0; i < args.length; i++) args[i].startsWith('--') ? o[args[i].slice(2)] = args[i + 1] && !args[i + 1].startsWith('--') ? args[++i] : true : rest.push(args[i]);
   const list = v => typeof v === 'string' ? v.split(',').map(Number) : [];
   if (o.page) { const r = page(o.page === true ? '.' : o.page, o.ui || 'vi'); console.log(`page     ${path.relative(process.cwd(), r.f)}  ${r.n} looks. Give the person this file; they click and send the numbers back.`); return; }
-  const got = propose({ kind: rest[0] || '', n: +o.n || 5, brand: o.brand || '', means: o.means || '', made: o.made || '', not: list(o.not), keep: list(o.keep), group: +o.group || 0, again: +o.again || 0 });
-  for (const x of got) { const s = source(x.no), p = pic(x.no); console.log(`\n${x.no}  ${x.name} · ${x.vi}   [${x.group}]\n    ${x.how}\n    made with ${x.made.join(' ')}${x.made.some(m => m === 'H' || m === 'V') ? '' : x.made.includes('P') ? ' (needs a photograph: have one, make one, or take another look)' : x.made.includes('3') ? ' (needs 3D)' : ''}${x.letters ? `; letters: ${x.letters}` : ''}${p ? `\n    look at  ${p}` : ''}${s ? `\n    means in ${path.join(EX, s)}` : [30, 49, 50, 51, 52, 53, 54, 55, 56, 58, 59].includes(x.no) || x.no >= 146 && x.no <= 160 ? `\n    means in ${path.join(EX, 'matter.py')}` : ''}`); }
+  const got = propose({ kind: rest[0] || '', n: +o.n || 5, brand: o.brand || '', means: o.means || '', made: o.made || '', not: list(o.not), keep: list(o.keep), group: +o.group || 0, again: +o.again || 0, about: o.about || '', has: o.has || '', tone: o.tone || '', place: o.place || '' });
+  for (const x of got) { const s = source(x.no), p = pic(x.no); console.log(`\n${x.no}  ${x.name} · ${x.vi}   [${x.group}]${x.why ? `  ${x.why}` : ''}\n    ${x.how}\n    made with ${x.made.join(' ')}${x.made.some(m => m === 'H' || m === 'V') ? '' : x.made.includes('P') ? ' (lives from a photograph: theirs, or one made for it)' : x.made.includes('3') ? ' (needs 3D)' : ''}${x.letters ? `; letters: ${x.letters}` : ''}${p ? `\n    look at  ${p}` : ''}${s ? `\n    means in ${path.join(EX, s)}` : [30, 49, 50, 51, 52, 53, 54, 55, 56, 58, 59].includes(x.no) || x.no >= 146 && x.no <= 160 ? `\n    means in ${path.join(EX, 'matter.py')}` : ''}`); }
+  if (!o.about && !o.group) console.log('\nNo --about given: the script does not know what the film is about. Say it in a few words ("market stall, fruit, early morning") and run it again.');
   console.log(`\nLook at every sample first. Then ask: which object, paper or place in this story could be the frame itself (a market scale, a seat plan, a receipt)? If there is one, it replaces one of these: that look belongs to this brand alone. Keep what suits the brand, swap what does not (--not, --keep, --again 1). Then build each frame anew for this brand: same scene and words, another composition in every look. Nothing of the sample's café stays.`);
 }

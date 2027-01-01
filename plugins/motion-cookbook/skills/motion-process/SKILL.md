@@ -51,7 +51,7 @@ node <skill>/scripts/process.mjs change script --said "line 3 is too long"
 node <skill>/scripts/process.mjs status                          # also after a pause, or in a new session
 ```
 
-It refuses a step whose earlier ones are open or whose approved work was changed since, refuses to approve what changed after it was shown, to leave out a step without their words, and to close two steps with one old answer. A refusal is the reason to ask them, not something to work around. After a pause, a new session or a shortened conversation run `status` before anything else: it says what comes next. Never write an approval that the person did not give: `--said` holds their words.
+It refuses a step whose earlier ones are open or whose approved work was changed since, refuses to approve what changed after it was shown, to leave out a step without their words, to close two steps with one old answer, to take a question or a remark for a yes, and to approve something seconds after it was shown. A refusal is the reason to ask them, not something to work around. After a pause, a new session or a shortened conversation run `status` before anything else: it says what comes next. Never write an approval that the person did not give: `--said` holds their words.
 
 ## The first message
 
@@ -151,7 +151,7 @@ Then: *How should it be shown?* Show that many ways with their eyes, not in word
 
 Ask first: ***How many looks shall I draw?*** **3 · 5 (Recommended) · 10 · I choose from all 170 myself · Other**: their own number, or a look they already have in mind. For the fourth, `storyboard.mjs looks --page <folder>` of the storyboard skill makes a page of pictures: they click and send the numbers. One is enough only when the brand's rules leave no room. Ten: draw them in two groups of five, so that comparing stays easy, and let them keep the two or three best.
 
-Let `storyboard.mjs looks <kind> --n 5 --brand "Name"` of the storyboard skill propose them from its stock of 170: different groups, far apart, inside what was chosen at the sketch (`--means 2d` or `3d`). Open the sample picture of each, swap what does not suit the brand, and build them as its `visual.md` says: real screens, light, depth, three sizes of type. Then the look part of the film skill for this kind (table in `references/by-film.md`).
+Let `storyboard.mjs looks <kind> --n 5 --brand "Name" --about "the subject in a few words"` of the storyboard skill propose them from its stock of 170: different groups, far apart, inside what was chosen at the sketch (`--means 2d` or `3d`). Open the sample picture of each, swap what does not suit the brand, and build them as its `visual.md` says: real screens, light, depth, three sizes of type. Then the look part of the film skill for this kind (table in `references/by-film.md`).
 
 In the same message, or right after it: ***Where shall the pictures come from?*** Always in this order: **1. the brand's own pictures (Recommended)**, say which there are and in which scene each goes; **2. I draw them** as vector shapes; **3. an image service**, through a connector or their own API key (Higgsfield, OpenAI, Gemini, FLUX and many others), or their own app with my prompts; **Other:** the path of a folder with pictures they have. They may mix; name the price before anything is sent: storyboard skill, `pictures.md` in its references. A look that needs photographs is shown with one real sample, not with a promise.
 
@@ -165,7 +165,7 @@ Pictures that are still missing after the choice: make one sample first, then th
 
 ## 5. Storyboard
 
-**A film cut to music needs its track now**, not at step 6: ask the sound questions of step 6 before this board, run `beats.mjs`, and set the lengths of the scenes from the beats.
+**A film cut to music needs its track now**, not at step 6 (a showreel, a title sequence, a brand film without words, or any film they want on the beat): ask the sound questions of step 6 before this board, run `beats.mjs`, and set the lengths of the scenes from the beats.
 
 Storyboard skill, part 5: **the approved sketch, scene by scene, refined and drawn in the chosen look**, with its time, movement, line, sound and cut. All pictures are made now, from the source chosen at step 4. The order and the times of the sketch stay. Where the look forces a change, say so.
 
@@ -207,7 +207,7 @@ Then, with the film skill's rules for building, and `references/animate.md`:
 2. **First pass**: the whole film, every scene moving, all cuts there, no fine detail. For more than 30 s, or a look you have not animated before, first show only the hardest scene. Look at it yourself.
 3. **Sound on the first pass**, from the source they chose: tempo from the cuts, effects on what is seen, music lower under the voice. **Never send a silent video to be approved**, unless they chose no sound. Then `show film`.
 4. Notes by time or scene number. New lines, scenes or looks are not notes on the movement: say which step they belong to and what going back means.
-5. **Finish**: easing, overlaps, details, the final mix, and the film skill's check. When a movement changes, its sound moves with it. Show it. The yes here closes picture and sound.
+5. **Finish**: overlaps, followers, blur, details, the final mix, and the film skill's check. When a movement changes, its sound moves with it. Show it. The yes here closes picture and sound.
 
 ## 7. Final files
 

@@ -30,12 +30,16 @@ Four pictures make a step: **contact** (legs widest, heel down), **down** (lowes
 | Carrying or pulling | 14–20 | Lean 20–30°, short steps, arms do not swing |
 | Run | 6–8 | Both feet off the ground between steps, lean 10–20°, arms bent |
 
+**The end of a walk** is a step of its own: the foot in the air comes down, the other closes up, the weight settles on one hip. Both feet stand. **A leap** lifts everything: hips, legs and feet.
+
 The feet decide the way: distance = steps × length of the step. Never move a walking figure with a separate curve.
 
 ## Hands
 
 - To take something: the hand opens on the way, arrives a little beyond, closes in 2–3 frames, **then** the arm takes the weight, **then** the thing moves. Three separate moments.
 - The thing belongs to the hand while it is held, and leaves it with the hand's speed when let go.
+- **Never in mirror.** One hand leads, higher and 2 to 3 frames earlier; the other does less or something else.
+- The wrist travels on an arc that swings out 10 to 30 % of the way, and not across the face.
 - To point: whole arm in a curve, a stop, eyes on the thing and not on the finger.
 
 ## Face and eyes
@@ -62,4 +66,4 @@ One acts, the others are nearly still and look at them. Let the reaction come 4�
 
 ## What makes it look cheap
 
-All parts move at once · every move with the same soft start and stop · arms like clock hands · sliding feet · the figure hangs in the middle in front of an empty ground · it waves at the viewer · it smiles without a reason · thin grey shadow under everything · the same walk for a child and an old man.
+All parts move at once · every move with the same soft start and stop · arms like clock hands · sliding feet · the figure hangs in the middle in front of an empty ground · it waves at the viewer · it smiles without a reason, or while it strains · both arms go up in joy · thin grey shadow under everything · the same walk for a child and an old man.

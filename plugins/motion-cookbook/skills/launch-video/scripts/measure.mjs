@@ -42,4 +42,7 @@ console.log(`${file}\n${T.names[type]}: ${t.n} films of the study rated 3 of 5 o
 console.log(["", "this film", "middle half", "median", ""].map((s, i) => s.padEnd([30, 11, 15, 9, 0][i])).join(""));
 for (const k of Object.keys(T.labels)) { const [a, b, c] = t[k], v = m[k]; console.log(T.labels[k].padEnd(30) + fmt(k, v).padEnd(11) + `${fmt(k, a)} to ${fmt(k, c)}`.padEnd(15) + fmt(k, b).padEnd(9) + (v < a ? "below" : v > c ? "above" : "inside")); }
 console.log("\nEach line that says below or above: say why the film does that, or change it.");
+if (type === "title" && m.hold > t.hold[2]) console.log("Typical hold: a card with names or the title stands still to be read, so above is right here.");
+if (!["title", "logo"].includes(type) && m.end > 3.5) console.log(`The last picture stands for ${m.end.toFixed(1)} s: 2 to 3 is enough, 3.5 with an address.`);
+{ let run = 0, at = 0, long = []; d.forEach((v, i) => { if (v < 0.35) { if (!run) at = i; run++; } else { if (run > 30) long.push([at / F, run / F]); run = 0; } }); if (long.length && !["title"].includes(type)) console.log(`Stands still for more than 3 s: ${long.map(([a, l]) => `${a.toFixed(1)} s (${l.toFixed(1)} s long)`).join(", ")}. Fine while a voice explains a picture, dead otherwise.`); }
 if (sheet) { run("ffmpeg", ["-v", "error", "-y", "-i", file, "-vf", `fps=${(24.6 / dur).toFixed(4)}:round=down,scale=480:-2,tile=6x4:padding=6:color=gray`, "-frames:v", "1", "-q:v", "3", sheet]); console.log(`Frames: ${sheet} (left to right, top to bottom)`); }

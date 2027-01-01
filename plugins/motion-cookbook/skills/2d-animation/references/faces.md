@@ -78,7 +78,7 @@ Simple figures: A, C, D, F and X are enough. A dot without a mouth speaks by sma
 
 ## The one who listens
 
-Mostly forgotten, and half of a dialogue. The listener does little: looks at the speaker, blinks at the ends of their phrases, reacts 4 to 8 pictures after the word that matters, nods once and not all the time. In `examples/faces/` the dot does this while the other one speaks.
+Mostly forgotten, and half of a dialogue. The listener does little: looks at the speaker, blinks at the ends of their phrases, reacts 4 to 8 pictures after the word that matters, nods once and not all the time. In `examples/faces/` the orange does this while the other one speaks.
 
 ## Faces that are more than a face
 
@@ -96,4 +96,8 @@ Seen in the study, each good for one moment:
 
 `flat()`, `ink()`, `strokes()` and `pixel()` draw the same numbers. Write one for your own figure: take the numbers, not the drawing. Keep these distances: the eyes sit in the middle of the head or lower for young and cute, higher for grown and serious; near together is comic, far apart is gentle. Move the features more than the head when it turns; that alone gives depth.
 
-A moustache, a mask, a beak: the mouth moves what is on it. Glasses: the brows go above them, or they are lost.
+A moustache, a mask, a beak: the mouth moves what is on it. Glasses, hair, a hat: the brows go above or in front of them, or they are lost.
+
+**Brow and lid must not cross.** In a face of lines a low or slanted brow already is the lid: leave the lid out (`DRAW.clearBrow`). In a painted face the angry brow lies on the lid as one dark mass.
+
+A wide mouth pulls the chin down by 4 to 8 % of the face, and the lips keep their colour open or shut. In `examples/faces/` the speaker shows both.

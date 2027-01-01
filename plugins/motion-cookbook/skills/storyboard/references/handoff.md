@@ -4,7 +4,7 @@ Hand over an approved board (`"stage": "brand"`, no errors in `check`), or copy 
 
 All commands: `node <skill>/scripts/storyboard.mjs <target> board.json`. Results go to `out/`. **After every hand-over, compare each scene with the large frames of the board, `out/board-….frames.png`; a sketch or look with `out/styles.png` or `out/looks.png`.** "It ran without an error" is not a check: a centred word once stood half outside its frame while the app reported no problem.
 
-Say what does not travel: movement, music and voice are described, not made. Gradients, shadows and blur are not on the board.
+Say what does not travel: movement, music and voice are described, not made. Frames written in HTML do travel in parts: see "HTML frames as layers".
 
 ## A copy after every yes: sketch, style frames, storyboard
 
@@ -17,7 +17,7 @@ Asked after the yes to **each** of the three, before the next step begins, in th
 > 4. **After Effects:** one comp per scene with its layers and its length, and a main comp with the cuts, in the project that is open.
 > 5. **Other:** in your own words, for example "copy it to Figma, then go on", "only scenes 2 and 5", "another app".
 
-A question card with four places holds 1 to 4; its free field is Other. Several wishes in one answer are done in their order without another stop: copy, compare, give the link, begin the next step. Another app (Sketch, Affinity, Canva, Penpot, PowerPoint): offer the SVG files of each scene, which most of them open, and say what may be lost. Several are fine ("Figma and After Effects"). Not asked in lazy mode, nor for a step that the person left to you; the last message says that it can be done afterwards.
+A question card with four places holds 1 to 4; its free field is Other. Several wishes in one answer are done in their order without another stop: copy, compare, give the link, begin the next step. Another app (Sketch, Affinity, Canva, Penpot, PowerPoint): `svg board.json` (or `looks.json <number>`) writes one SVG per scene into `out/svg/`, with live layers and its pictures inside; most of them open it. Say what may be lost. Several are fine ("Figma and After Effects"). Not asked in lazy mode, nor for a step that the person left to you; the last message says that it can be done afterwards.
 
 | After the yes to | Command | Folder in `out/` |
 |---|---|---|
@@ -34,7 +34,29 @@ Then one thing decides what happens next: **only a copy, or will they go on desi
 - **Only a copy:** make it, compare, give the link or the path, go on. Put the round into the file name, so nobody takes an old copy for the current design.
 - **They go on there:** the file of that stage and every later step wait (with `motion-process`: `copy <step> --to figma --until "they finish" --said "..."`). When they say they are finished, bring the changes home first: in Figma, read the frames again with the connector (texts, places, sizes, colours by layer name) and take a picture of each; from Illustrator, ask for an SVG or PNG of each artboard, or read the document with their yes; from After Effects, a still of each comp. Change `styles.json`, `looks.json` or `board.json`, draw, show what you took over and what it forced, and take a new yes to that step. There is no command that does this by itself, as there is for the canvas on Claude: check scene by scene against the pictures.
 
-An app or connector is missing: say so, offer the files in `out/frames/` (SVG) to drag in, and go on.
+An app or connector is missing: say so, offer the files of the `svg` command to drag in, and go on.
+
+## HTML frames as layers
+
+`figma`, `ai`, `ae` and `svg` take each HTML frame apart, draw it again from its parts and compare that with the original. Nothing to switch on; the first time takes 1 to 15 seconds a frame.
+
+| Arrives live | Arrives as a transparent picture of that one element, in its place |
+|---|---|
+| Words: typeface, weight, size, colour by word, spacing, line breaks as on screen, turned | Words with a filter, an outline, a picture or gradient inside, on a curve, or stretched |
+| Boxes, circles, lines: colour, corners, border, opacity; photos, cropped as in the frame | Blur, filters, masks, cut shapes, glass, perspective, canvas, WebP pictures, patterns as ground |
+| Drawings (SVG) as paths | Parts of a drawing with a filter, mask or arrow head |
+| Figma and SVG only: gradients and plain shadows | Illustrator and After Effects: gradients and shadows |
+
+Where words had to become a picture, the same words mostly lie on top of it as live text, switched off: switch the text on and the picture off to change them. The original frame comes along too, as "Reference, the original picture", hidden and locked.
+
+Read the lines it prints and pass on what matters:
+
+- `LIVE 01 ask.html: 22 live layers (14 text), 1 picture (filter), 100 % the same`: how many parts, what is a picture and why, how close it is.
+- `FLAT`: as layers it did not look the same (under 96 % of the frame, or under 80 % of its worst part), so it stays one picture. Name the frame and the reason.
+- `FONTS`: typefaces they need on their computer. Without them the words change.
+- `LOOK`: each frame drawn again from its layers. Look at them beside the originals. They show what was sent, not what the app made of it: compare there as well.
+
+`--flat` keeps every HTML frame as one picture: for a copy that is only to be looked at or traced.
 
 ## 1. Figma
 
@@ -49,9 +71,9 @@ An app or connector is missing: say so, offer the files in `out/frames/` (SVG) t
 
 A picture that is used many times is sent once. If the command warns that a scene is over 10 MB, make its pictures smaller first.
 
-**Without a connector:** drag the files from `out/frames/` into Figma. Shapes stay editable; text may lose its spacing and lines may be split. Say so.
+**Without a connector:** run `svg` and drag the files from `out/svg/` into Figma. Shapes stay editable; text may lose its spacing and lines may be split. Say so.
 
-HTML frames arrive as one picture each. If somebody wants to design on in Figma, offer to rebuild those screens there as layers, from the same HTML.
+HTML frames arrive as live layers, with gradients and plain shadows that can be edited.
 
 ## 2. After Effects
 
@@ -67,7 +89,7 @@ They get: a folder with one comp per scene; shapes as shape layers with named pa
 
 Pictures are linked, not copied: keep the project folder where it is.
 
-HTML frames arrive as one flat picture each: good as a template to trace, not to animate in parts. Say so before they choose After Effects; for much interface work, motion with code keeps the parts.
+HTML frames arrive in parts: every block of words is its own text layer, boxes are shape layers, soft things are pictures that can be moved on their own. A box cropped by another one gets a mask. Gradients cannot be set by a script, so they are pictures. A busy frame gives a hundred layers or more; for much interface work, motion with code is still easier.
 
 ## 3. Illustrator
 
@@ -79,7 +101,7 @@ Tested in Illustrator 2027.
 4. The answer names artboards, objects and problems. The file is saved in `out/illustrator/`, with a new number if one exists.
 5. Look at each artboard.
 
-One artboard and one layer per scene, objects named, text live, pictures embedded and cropped by a clipping path. At most 100 artboards. For After Effects from Illustrator, use part 2 instead: it brings times and layers.
+One artboard and one layer per scene, objects named, text live, pictures embedded and cropped by a clipping path. HTML frames arrive in parts; gradients and shadows in them are pictures. At most 100 artboards. For After Effects from Illustrator, use part 2 instead: it brings times and layers.
 
 ## 4. Motion with code
 

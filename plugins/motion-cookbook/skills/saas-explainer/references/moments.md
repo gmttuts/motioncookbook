@@ -93,10 +93,10 @@ Thinnest evidence. 54 of the 68 are coded as ending on the mark, and by eye abou
 2. **Write the join as a sentence:** "A becomes B because …" If the only word is "then", it is a slide change.
 3. **One thing survives every join**: a card, a word, a number, a line, the pointer or the ground. In the joins we looked at closely nearly everything else was allowed to go.
 4. **Times we measured** (from stills, so to about 0.1 s): one part becomes a wall 0.6 s (Browser Use); a change spreads over the wall 0.55 s (Browser Use); five cards from fan to calendar 0.7 s, first one lands after 0.3 s (Quetzal); calendar to chart points 0.5 s, then the line needs 0.8 s (Quetzal); press to first answer 0.5 s (Clave); phone bubble to terminal line 1.2 s, its box changes in 0.3 to 0.4 s of that (One); map point to full envelope 0.8 s (Monid direct mail); carrying over to another program 1.25 s (Anything x Figma). So: **15 to 25 frames at 30 fps for a change, 35 to 40 for a carry.**
-5. **The pointer waits.** 0.4 to 0.8 s over the target before the press (Clave, Figma extension), then the answer comes fast.
+5. **The pointer waits.** 0.4 to 0.8 s over the target before the first press (Clave, Figma extension), so that people find it; later presses 0.15 s. The answer comes fast.
 6. **Slow once, then quick.** The search or sweep that explains the product gets 2 to 3 s (Judgment: 2.6 s over some 250 tiles; MapsData: 1 s count); repeats get a third of it.
 7. **Camera and screen take turns.** While the part acts, the camera stands or drifts; it travels while nothing on screen has to be read.
-8. **Take labels away, keep shapes.** Around the one readable part, text becomes grey bars (Agentation, Claude quick write): the place is recognisable and the eye has nowhere else to go.
+8. **Take labels away, keep shapes.** Around the one readable part, the rest steps back. Two films turn it into grey bars (Agentation, Claude quick write); in our own films that made a real product look like a draft. So: keep the real text at 25 to 35 % strength, out of focus or cut by the edge. Bars only on cards so small that nobody could read them, under about 8 % of the frame's height.
 9. **The colour of the fault is planted early and pays at the end.** Red once, in one meaning; green only when it is mended.
 10. **Name on screen for 2 s or more** (coded median: 2.25 s still at the end of these 68, 1.6 s for all explainers), even when the last picture is not a logo.
 

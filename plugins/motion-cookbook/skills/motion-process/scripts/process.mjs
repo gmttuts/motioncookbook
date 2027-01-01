@@ -60,6 +60,9 @@ const F = 'process.json', hash = f => crypto.createHash('sha1').update(fs.readFi
 const read = f => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch (e) { return die(`Cannot read ${f}: ${e.message}`); } };
 const table = f => { const L = fs.readFileSync(f, 'utf8').split('\n'), rule = l => /^\s*\|[\s:|-]+\|?\s*$/.test(l || ''); return L.filter((l, i) => /^\s*\|/.test(l) && !rule(l) && !rule(L[i + 1])).map(l => l.trim().replace(/^\||\|$/g, '').split('|').map(c => c.trim())); };
 const sentences = t => String(t).split(/(?<=[.!?…])\s+/).map(plain).filter(Boolean);
+// words that say yes, or name a version, in Vietnamese and English
+const YES = /(^|[^\p{L}])(duyệt|ok|oke|okay|okie|ô kê|được|đồng ý|nhất trí|chốt|chọn|lấy|giữ|ưng|ổn|tốt|đẹp|hay|thích|chuẩn|đúng|ừ|vâng|dạ|có|tiếp|làm|đi|dùng|theo|bản|số|phương án|hướng|cả|yes|yep|yeah|sure|approved?|fine|good|great|love|perfect|agreed?|go|next|continue|proceed|take|pick|choose|use|keep|number|option|version|looks?|this one|that one|all|both|first|second|third|[a-k]|\d+)([^\p{L}]|$)/iu;
+const NAY = /(không|chưa|ko|đừng)\s+(được|ổn|thích|đồng ý|ưng|duyệt|đẹp|hay|tốt|lấy|chọn|làm)|^\s*(chưa|không|no|nope)([^\p{L}]|$)|(not|n't)\s+(good|ok|okay|yet|approve|like|right|go)/iu;
 const plain = s => String(s).normalize('NFC').toLowerCase().replace(/(\p{L})['’](?=\p{L})/gu, '$1').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
 
 if (cmd === 'time') {
@@ -72,7 +75,7 @@ if (cmd === 'time') {
   for (const [no, sec, say = '', see = ''] of rows) {
     const s = num(sec, no), t = none(say) ? 0 : words(say) / pace + .33 * (say.split(/[.!?…]+\s+/).filter(Boolean).length - 1), r = none(see) ? 0 : Math.max(words(see) < 3 ? .8 : 1.2, words(see) / (lang === 'vi' ? 4 : 3));
     total += s; const w = [t > s - .2 && t ? `speaking takes ${t.toFixed(1)} s` : '', r > s ? `reading takes ${r.toFixed(1)} s` : ''].filter(Boolean).join(', '); if (w) bad++;
-    console.log(`${w ? 'WARN' : 'ok  '}  ${String(no).padEnd(3)} ${s} s  ${w || (t ? `say ${t.toFixed(1)} s` : 'no spoken line')}`);
+    console.log(`${w ? 'WARN' : 'ok  '}  ${String(no).padEnd(3)} ${s} s  ${w || [t ? `say ${t.toFixed(1)} s` : '', r ? `read ${r.toFixed(1)} s` : ''].filter(Boolean).join(', ') || 'picture only'}`);
   }
   console.log(`total ${Math.round(total * 100) / 100} s, ${bad} line(s) too long`); process.exit(bad ? 1 : 0);
 }
@@ -152,18 +155,22 @@ if (cmd === 'show' || cmd === 'keep') {
   if (closed(s) && !(lazy && S(s).state === 'assumed')) die(`${s} is ${S(s).state}. Use reopen first.`);
   if (['sketch', 'look', 'board'].includes(s) && !files.some(f => /\.(png|jpe?g|webp|gif|svg|html?|pdf|json)$/i.test(f))) die(`${NAME.en[s]}: show its scenes as pictures (a sheet, a page, the board). A moving film or a text is not this step and does not replace it.`);
   const v = S(s).version + 1, dir = path.join('approvals', `${NO[s]}-${s}-v${v}`); fs.mkdirSync(dir, { recursive: true });
-  S(s).version = v; S(s).copy = undefined; S(s).brought = opt.brought || undefined; S(s).files = files.map((f, i) => { const big = fs.statSync(f).size > 2e7, twice = files.some((g, j) => j < i && path.basename(g) === path.basename(f)), kept = path.join(dir, (twice ? i + 1 + '-' : '') + path.basename(f)); if (!big) fs.copyFileSync(f, kept); return { file: f, hash: hash(f), kept: big ? f : kept }; });
+  S(s).version = v; S(s).copy = undefined; S(s).brought = opt.brought || undefined; S(s).files = files.map((f, i) => { const twice = files.some((g, j) => j < i && path.basename(g) === path.basename(f)), kept = path.join(dir, (twice ? i + 1 + '-' : '') + path.basename(f)); fs.copyFileSync(f, kept, fs.constants.COPYFILE_FICLONE); return { file: f, hash: hash(f), kept }; }); // a clone where the disk can do it: films cost no extra room
   if (lazy) { S(s).aside = opt.aside; set(s, 'assumed', why); save(p, 'kept', s, `v${v}: ${files.join(', ')}. ${why}`); STEPS.slice(STEPS.indexOf(s) + 1).filter(x => S(x).state === 'assumed' && S(x).files).forEach(x => console.log(`look at ${x} again: ${s} is new. Still right: leave it. Changed: keep it again.`)); console.log(`kept ${dir}. Go on.`); process.exit(0); }
-  set(s, 'shown', ''); save(p, 'shown', s, `v${v}: ${files.join(', ')}`); console.log(`kept ${dir}. Show it, ask, and wait.\nBegin your message with: ${place(s, p)}`); if (PIC.includes(s)) console.log(p.ui === 'vi' ? 'Give all three answers, every time: 1. Duyệt, hoặc chọn một số · 2. Nói tôi sửa gì · 3. Tự sửa trực tiếp: tôi mở trong Design của Claude (storyboard skill, claude-canvas.md) · Khác: bạn nói theo ý mình, ví dụ "duyệt số 2, chép sang Figma rồi làm tiếp".' : 'Give all three answers, every time: 1. Approve, or choose a number · 2. Tell me what to change · 3. Edit it yourself: I open it in Claude\'s Design (storyboard skill, claude-canvas.md) · Other: in your own words, such as "number 2, copy it to Figma, then go on".'); process.exit(0);
+  set(s, 'shown', ''); S(s).since = Date.now(); save(p, 'shown', s, `v${v}: ${files.join(', ')}`); console.log(`kept ${dir}. Show it, ask, and wait.\nBegin your message with: ${place(s, p)}`); if (PIC.includes(s)) console.log(p.ui === 'vi' ? 'Give all three answers, every time: 1. Duyệt, hoặc chọn một số · 2. Nói tôi sửa gì · 3. Tự sửa trực tiếp: tôi mở trong Design của Claude (storyboard skill, claude-canvas.md) · Khác: bạn nói theo ý mình, ví dụ "duyệt số 2, chép sang Figma rồi làm tiếp".' : 'Give all three answers, every time: 1. Approve, or choose a number · 2. Tell me what to change · 3. Edit it yourself: I open it in Claude\'s Design (storyboard skill, claude-canvas.md) · Other: in your own words, such as "number 2, copy it to Figma, then go on".'); process.exit(0);
 }
 if (cmd === 'approve') {
   const text = need('said', 'the person’s own words'); if (!args.length) step('');
   const list = args.map(step); if (list.some((s, i) => i && group(s) !== group(list[0]) && !S(s).brought)) die('These steps have their own approvals. One at a time.');
   if (p.way !== 'lazy') once(text, list);
+  // An approval is an answer: it takes a person longer than a few seconds, and it says yes or names what was chosen.
+  for (const s of list) if (!S(s).brought && !process.env.PROCESS_TEST && S(s).since && Date.now() - S(s).since < 8000) die(`${s} was shown ${Math.round((Date.now() - S(s).since) / 1000)} s ago. Nobody has seen it yet: end your message, and wait for the answer.`);
+  if ((!YES.test(text) || NAY.test(text)) && !list.some(s => S(s).brought) && !opt.because) die(`"${text}" does not say yes to ${list.join(', ')}. Ask for it. If they did mean yes: --because "how you know", and it is written down with their words.`);
+  if (/\?\s*$/.test(text) && !opt.because) die(`"${text}" is a question. Answer it, then ask for the yes.`);
   for (const s of list) { if (S(s).state !== 'shown' && !(chosen(p, s) && S(s).state === 'assumed' && S(s).files)) die(`${s} is ${S(s).state}: only what was shown can be approved.`); for (const f of S(s).files) if (!fs.existsSync(f.file) || hash(f.file) !== f.hash) die(`${f.file} changed since it was shown. Show it again.`); }
   for (const s of list) { const o = before(s).filter(x => !list.includes(x)); if (o.length) die(`Not yet: ${o.map(x => `${x} is ${S(x).state}`).join(', ')}.`); }
   if (list.includes('script')) { const t = S('script').files.filter(f => /\.(md|txt)$/.test(f.file)); if (t.length > 1 && opt.file !== 'all') { const pick = t.find(f => f.file === opt.file) || die(`Which version did they choose? --file ${t.map(f => f.file).join(' or --file ')}, or --file all: they want to see every idea as a sketch before they choose`); S('script').files = [pick]; } }
-  list.forEach(s => { set(s, 'approved', text); save(p, 'approved', s, text); }); status(p); if (list.includes('final')) console.log('Now ask: keep it as it is, or change a part? Script, sketch, look, storyboard, motion, music, voice, effects, or another shape (SKILL.md, part 7; redo <what>).'); process.exit(0);
+  list.forEach(s => { delete S(s).since; if (opt.because) S(s).because = opt.because; set(s, 'approved', opt.because ? `${text} (${opt.because})` : text); save(p, 'approved', s, text); }); status(p); if (list.includes('final')) console.log('Now ask: keep it as it is, or change a part? Script, sketch, look, storyboard, motion, music, voice, effects, or another shape (SKILL.md, part 7; redo <what>).'); process.exit(0);
 }
 if (cmd === 'copy') {
   const s = step(args[0]), t = need('said', 'their words'), to = need('to', 'none, illustrator, figma, aftereffects').split(',').map(x => x.trim()); if (!PIC.includes(s)) die('copy is for sketch, look and board.');

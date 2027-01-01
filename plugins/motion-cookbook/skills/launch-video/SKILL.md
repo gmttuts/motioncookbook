@@ -8,7 +8,7 @@ license: Apache-2.0
 
 A launch film makes one new thing understood and wanted, usually muted, in a feed, by someone who did not ask to see it. It is not a tour of the product.
 
-Read `references/craft.md` before designing scenes. `references/study.md` says where the rules come from and what they cannot tell you. The parts marked *(from use)* come from making one film with this skill, not from the study: treat them as advice.
+Read `references/craft.md` before designing scenes. `references/study.md` says where the rules come from and what they cannot tell you. The parts marked *(from use)* come from making one film with this skill, not from the study: treat them as advice. **Before the first scene moves read `references/movement.md`** (curves, frames, weight, camera, how an interface answers; code in `scripts/moves.js`, check with `scripts/pace.mjs`), and **before you choose letters `references/type.md`** (which face, which pair, tested Vietnamese faces, sizes and edges).
 
 ## Step by step is the standard
 
@@ -40,7 +40,7 @@ A launch film can have five usual jobs, and each makes a different film. Unless 
 
 | | Direction | The viewer is asking | Choose it when | Length to start from |
 |---|---|---|---|---|
-| **A** | **A new thing** | "What is this, and why would I want it?" | Nobody knows it yet: a product, app, service, model, tool, collection | 30–80 s |
+| **A** | **A new thing** | "What is this, and why would I want it?" | Nobody knows it yet: a product, app, service, model, tool, collection | 30–80 s; 15–20 for a feed, with one thing only |
 | **B** | **New in something you know** | "What changed for me?" | A feature, a version, a variant; the viewers know the parent | 25–60 s |
 | **C** | **Teaser** | "What is coming?" | It is not out yet, or may not be shown | 8–40 s |
 | **D** | **Be there on this date** | "What is it, when, where, is it for me?" | An event, an opening, a live show, a season, a webinar | 15–60 s |
@@ -146,12 +146,12 @@ Check the table, not the film, for these:
 - **No interface to rebuild** (a studio, a shop, a service) *(from use)*: the finished work is the product. Fill the frame with it. Give each piece about a second, begin on a moment that already moves, and add one name and nothing else. Three or four pieces are enough before the picture changes size.
 - One set of data through the whole film. Check the sums.
 - One accent colour. Change the ground when the story turns, not for decoration.
-- Set the main words at 60 to 120 px on a 1080p frame; nothing that must be read below 28 px. A claim that stands alone may be larger: part 4 of `references/craft.md`, which also says how to set words over a moving picture.
-- Vietnamese text: use a font with full diacritics, line height of at least 1.25 for stacked marks such as "Ễ" and "Ộ", and masks with room above the line. Break lines between phrases, never inside a compound word.
+- Set the line of the scene at 90 to 160 px on a 1080p frame; nothing that must be read below 28 px. A claim that stands alone may be larger: part 4 of `references/craft.md`, which also says how to set words over a moving picture.
+- Vietnamese text: use a font with full diacritics, line height 1.15 to 1.2 and 1.25 for capitals with stacked marks such as "Ễ" and "Ộ", and masks with room above the line (`references/type.md`). Break lines between phrases, never inside a compound word.
 - Every movement is a function of the frame number, so that a render can be repeated.
 - A ready scene from Motion Cookbook saves time for supporting shots: `kinetic-title`, `app-ui-phone`, `feature-trio`, `stat-count-up`, `scene-transitions`, `logo-sting`, `end-card-cta`; `product-launch-30s` is a whole film to take apart. Give the installed scene the film's own carrier, colours and data. A film made only of templates looks like it.
 
-Choose the music before the shot list is final (none at hand: name the tempo you planned for) and place sounds as part 7 of `references/craft.md` says. When the news is a large number, look at part 10.
+Who sets the time, voice, music or story, and when the track is chosen: part 7 of `references/craft.md`. Without a track, name the tempo you planned for. Place sounds as part 7 of `references/craft.md` says. When the news is a large number, look at part 10.
 
 ## 6. Look, measure, fix
 

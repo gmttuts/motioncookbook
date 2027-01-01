@@ -8,7 +8,7 @@ license: Apache-2.0
 
 A film of past work answers one question for someone who hires, pays or judges: *what would I get if I gave this person my project?* It shows taste as much as skill. The weakest shot sets the level people remember.
 
-Read `references/craft.md` for joins, time and endings. `references/study.md` says where the rules come from and what they cannot tell you.
+Read `references/craft.md` for joins, time and endings. `references/study.md` says where the rules come from and what they cannot tell you. **Before the first scene moves read `references/movement.md`** (curves, frames, weight, camera, how an interface answers; code in `scripts/moves.js`, check with `scripts/pace.mjs`), and **before you choose letters `references/type.md`** (which face, which pair, tested Vietnamese faces, sizes and edges).
 
 ## Step by step is the standard
 

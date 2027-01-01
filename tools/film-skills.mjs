@@ -9,7 +9,7 @@ import { fileURLToPath, pathToFileURL } from "node:url";
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), ".."), SHARED = join(ROOT, "tools/film-skills/shared"), SKILLS = join(ROOT, "plugins/motion-cookbook/skills");
 export const FILM_SKILLS = ["launch-video", "saas-explainer", "knowledge-explainer", "showreel", "logo-animation", "brand-motion", "advert-video", "title-sequence", "2d-animation"];
 export const PROCESS_SKILLS = ["motion-process", "storyboard"];
-const ALSO = { "motion-process": ["references/sfx.md", "scripts/sfx.mjs"] }; // the few shared parts the process skill needs as well
+const ALSO = { "motion-process": ["references/sfx.md", "scripts/sfx.mjs", "references/movement.md", "scripts/moves.js", "scripts/pace.mjs"], storyboard: ["references/type.md"] }; // the few shared parts that the process and the storyboard need as well
 const walk = (d) => readdirSync(d).flatMap((f) => (f.startsWith(".") ? [] : statSync(join(d, f)).isDirectory() ? walk(join(d, f)) : [join(d, f)]));
 
 export function filmSkills(check = false) {

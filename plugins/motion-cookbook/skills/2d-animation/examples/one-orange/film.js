@@ -1,0 +1,2 @@
+window.FILM_LANG = /lang=en/.test(location.search) ? "en" : "vi";
+(() => { const s = SHOP.T, L = []; let n = 0; const add = (d, f) => { L.push([n + d, f, n]); n += d; }; add(s.CUT1, SHOP.wide); L.push([s.GO, SHOP.near, 0], [5.7, SHOP.middle, 0]); n = 5.7; add(CAT.T.END, CAT.draw); add(ROAD.T.END, ROAD.draw); add(CARP.T.END, CARP.draw); add(END.T.END, END.draw); window.LEN = n; window.FILM = (c, t) => { const k = L.find((x) => t < x[0] - 1e-6) || L.at(-1); k[1](c, t - k[2]); }; })();
