@@ -81,13 +81,15 @@ One command, `styles <file>`, puts options side by side. The page and its pictur
 
 `"sketch": true` draws all of it in grey. **A sketch shows the whole film:** give the file `"duration"`, `"type"` and `"voice"`, and every frame `"id"`, `"name"`, `"duration"`, `"see"` and, if known, `"move"` and `"voice"`, like a scene of the board. They are printed under the pictures, and `styles` says when scenes or seconds are missing. `take styles.json <n>` makes `board.json` out of option n.
 
-`styles` also compares the options: `ALIKE` means that a person will see the same thing twice, `LOOK` that the drawing is the same and only its colours or surface change.
+`styles` also compares the options: `ALIKE` means that a person will see the same thing twice, `SAME` that two looks are one drawing in two coats (an error; for a logo, or with `--same-layout`, only a note), `LOOK` that the drawing is the same and only its colours or surface change.
 
 **`looks.json`: the same scenes in several looks.** Also `"board": "board.json"`. A frame is then the `id` of a scene of that board, drawn with this option's own `theme` and `fonts`, or `{ "layers": [] }` where the drawing differs. Use the same scenes in every option.
 
 ```json
 "board": "board.json",
-"options": [ { "name": "Giấy cắt lớp", "why": "…", "theme": { "bg": "#1B2E23" }, "frames": ["lotus", { "layers": [] }, "name"] } ]
+"options": [ { "name": "Giấy cắt lớp", "why": "…", "theme": { "bg": "#1B2E23" }, "frames": ["lotus", { "layers": [] }, "name"] },
+  { "name": "Hộp ô", "means": "2d", "why": "…", "fonts": { "main": { "family": "Geist", "weight": 600 } },
+    "frames": [ { "id": "ask", "layers": [ { "kind": "html", "src": "frames/bento-ask.html" } ] } ] } ]
 ```
 
 ## Commands

@@ -40,7 +40,7 @@ Take the first that fits; the film decides, not the list.
 | Script | Three openings, the strongest one written out | |
 | 2D, 3D or mixed | Before the sketch, after `storyboard.mjs machine`: 2D, unless the idea needs a real thing and this computer can draw it now or with three.js. No program is installed. Falls back Blender → three.js → 2D (storyboard skill, `means.md`) | They said it: "lazy, in 3D", "lazy, only 2D" |
 | Sketch | The idea of the script, shown in three ways in grey, each with every scene of the film; one carried on | They named a number |
-| Style frames | Three looks of the same two to four scenes of the sketch, with no `ALIKE` between them, from different groups of `looks.md`, or inside the group they named (with a person choosing five are recommended; here three show the range) | They named a number; a brand with strict rules: two |
+| Style frames | Three looks of the same two to four scenes of the sketch, with no `ALIKE` or `SAME` between them, proposed by `storyboard.mjs looks` and seen in its samples, or inside the group they named (with a person choosing five are recommended; here three show the range) | They named a number; a brand with strict rules: two |
 | Pictures | The brand's own first, then real screens built in HTML, then a look that needs no pictures | No service, whatever it costs. Never clip art in place of a missing photograph: choose another look |
 | Animatic | Skipped | |
 | Copy to Illustrator, Figma or After Effects | No. Offer it at the end | Lean: asked after the sketch |

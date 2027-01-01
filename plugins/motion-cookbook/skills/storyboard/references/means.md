@@ -2,7 +2,7 @@
 
 Asked **before the first sketch is drawn**, together with the number of sketches: it decides camera, cuts, time and tools. At the style frames it is too late; there people choose the look inside it (3D: paper, glass or heavy letters?).
 
-- **2D:** type, shapes, screens, photographs, footage. A tilted card, a photograph cut into layers or lit again is still 2D.
+- **2D:** type, shapes, screens, photographs, footage. A tilted card, a photograph cut into layers or lit again is still 2D. So is a rendered still used like a photograph: it moves as layers; a camera that goes around the object is 3D.
 - **3D:** things with volume, in one light, that a camera can go around.
 - **Mixed:** a 2D film in which one to three things or scenes are 3D. Name them.
 

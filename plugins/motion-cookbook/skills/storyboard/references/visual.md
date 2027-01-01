@@ -62,7 +62,7 @@ Heights as share of the frame height; px for 1080.
 
 1. Choose **one part**: the field, the button, the row, the card. 55 % of the strong launch films show parts, 5 % whole windows; the weak ones 22 % and 32 %.
 2. Build it in HTML from the real product: labels, order, radius, spacing, states (hover, selected, typing). Ask for screenshots if you cannot see it.
-3. **Write believable content**: a name, a price that is not round, a date, a half-typed sentence, somebody's comment. One story through the whole film.
+3. **Write believable content**: a name, a price that is not round, a date, a half-typed sentence, somebody's comment. Such sample content is allowed on a screen that is marked as an illustration, and you tell the person which of it you made up; claims about the brand (users, results, customers, prices of the product itself) are never made up. One story through the whole film.
 4. Enlarge until the main words are 50 to 110 px. Let neighbours run out of the frame: they say there is more.
 5. Give it a height: lifted card over the page, page over the ground.
 6. Around it at most one helper: a cursor 90 to 140 px, a name tag, a selection frame, a glow while something is thinking.
@@ -95,7 +95,7 @@ Light keeps its direction for the whole film.
 - **Light a photograph again** instead of laying a colour over it. `relight` (`assets/relight.js`, loaded when a frame uses it) takes the picture as material, works out where light falls, and only then lays on two tones: a dark house, one lamp, words thrown on a wall as light. The head of the file shows the call.
 - **Something printed or put into a photograph** (a poster, a sign, a flag) belongs there only if it has the room's perspective, the wall's own shadows over it (the same piece of the photograph on top, `mix-blend-mode: multiply`, a little contrast), two shadows of its own, things in front of it, and the picture's softness and grain.
 - A picture 1200 px wide is sharp to about half the frame. Nearer needs a larger file, or dark, light and movement that hide it.
-- No pictures at all? Choose a look that needs none (marked H or V in `looks.md`) and say what one good picture would add.
+- No pictures at all? Choose a look that needs none (`storyboard.mjs looks --made H,V`) and say what one good picture would add.
 
 ## By kind of film
 

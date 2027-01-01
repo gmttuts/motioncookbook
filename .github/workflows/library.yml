@@ -32,6 +32,7 @@ jobs:
       - run: node tools/film-skills.mjs --check
       - run: node tools/safety.test.mjs
       - run: node tools/process.test.mjs # a step of the film process is never left out without the person's words
+      - run: node tools/looks.test.mjs # 170 looks, each with its sample, and proposals that differ
       - run: node tools/safety.mjs # prompt injection and harmful instructions; every linked repository needs a safety record
 
   build:

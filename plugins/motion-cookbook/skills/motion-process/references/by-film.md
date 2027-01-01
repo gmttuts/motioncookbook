@@ -38,15 +38,15 @@ Numbers of the looks in the storyboard skill's `looks.md`; a place to begin, not
 
 | Film | Often right | Bold and still right | Usually wrong |
 |---|---|---|---|
-| Launch | 1 2 3 4 6 14 | 11 22 28 45 49 60 70 | Flat clip art, a window on a blurred gradient |
-| Software explainer | 1 5 7 9 12 | 8 27 33 48 52 58 | Drawn people with tablets |
-| Knowledge | 25 26 27 31 39 47 | 28 30 33 51 59 | A slide show with icons |
-| Showreel | 68 17 6 | 20 42 45 48 | Effects that hide the work |
-| Logo | 50 56 40 44 | 41 42 45 55 57 | Particles that become a logo for no reason |
-| Brand | 38 14 17 25 66 | 21 41 45 55 65 | A list of values over stock footage |
-| Advert | 4 14 40 49 67 | 23 36 51 53 69 | A feature list |
-| Title | 25 28 37 50 56 63 | 19 24 41 60 62 | Names in the middle over a picture |
-| 2D animation | 29 30 31 35 37 | 25 26 34 36 | The well-known flat office people |
+| Launch | 1 2 3 4 6 14 131 | 11 22 28 45 49 60 70 76 80 83 86 117 119 135 140 146 158 161 162 | Flat clip art, a window on a blurred gradient |
+| Software explainer | 1 5 7 9 12 127 131 132 | 8 27 33 48 52 58 90 95 117 126 129 133 134 156 | Drawn people with tablets |
+| Knowledge | 25 26 27 32 47 93 126 | 28 33 51 59 85 89 90 100 106 122 123 125 128 144 169 170 | A slide show with icons |
+| Showreel | 68 17 6 137 | 20 42 45 48 76 82 130 140 161 165 168 | Effects that hide the work |
+| Logo | 50 56 40 44 116 146 150 | 41 42 45 55 57 89 103 109 113 149 154 160 | Particles that become a logo for no reason |
+| Brand | 38 14 17 25 66 71 103 | 21 41 45 55 65 78 79 87 88 95 104 112 142 155 | A list of values over stock footage |
+| Advert | 4 14 40 49 67 140 144 | 23 36 51 53 69 91 96 105 110 134 147 149 159 163 | A feature list |
+| Title | 25 28 37 50 56 63 76 106 138 | 19 24 41 60 62 72 77 94 102 114 115 121 124 128 141 164 166 | Names in the middle over a picture |
+| 2D animation | 29 31 35 37 75 91 101 | 25 26 34 36 74 77 92 105 106 107 108 | The well-known flat office people |
 
 ## Where the film skills come in
 

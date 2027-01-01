@@ -4,6 +4,7 @@ import fs from 'node:fs'; import path from 'node:path'; import { fileURLToPath }
 import { load, fail, pad } from './core.mjs';
 const HELP = `node storyboard.mjs <command> <file>
   styles  styles.json   page with 3, 5, 10 or more options to choose from: sketches with every scene, or looks
+  looks   [kind] --n 5 --brand "Name"   proposes looks that are far apart; --page <folder> shows all 170 as pictures
   take    styles.json <n>  the chosen sketch becomes board.json, all scenes of it
   check   board.json    times, spoken lines, readability, missing pictures
   draw    board.json    check, then out/board-<stage>-round-<n>.html and .png and out/frames/*.svg
@@ -17,6 +18,7 @@ const HELP = `node storyboard.mjs <command> <file>
   figma | ae | ai   styles.json <n> or looks.json <n>   copy the chosen sketch or look; several numbers or "all" are fine
   figma | ae | ai | hyperframes | remotion | plan   board.json    hand over an approved board`;
 const [cmd, file, ...rest] = process.argv.slice(2);
+if (cmd === 'looks') { (await import('./looks.mjs')).run(process.argv.slice(3)); process.exit(0); }
 if (cmd === 'services') { (await import('./pictures.mjs')).services(); process.exit(0); }
 if (cmd === 'machine') { await (await import('./machine.mjs')).machine(); process.exit(0); }
 if (!cmd || !file) { console.log(HELP); process.exit(cmd ? 1 : 0); }
@@ -26,10 +28,14 @@ if (cmd === 'pictures') { await (await import('./pictures.mjs')).run(file, rest)
 const b = load(file), show = p => path.relative(process.cwd(), p) || p;
 const picture = async html => { const { shoot } = await import('./shoot.mjs'), png = html.replace(/html$/, 'png'); try { const m = await shoot(html, png); console.log('picture ', show(png)); if (cmd === 'draw') { const big = html.replace(/html$/, 'frames.png'); await shoot(html, big, { width: 2000, hash: '#look' }); console.log('frames  ', show(big)); } for (const x of m.o) if (x.hit) console.log(`WARN   scene ${x.n}: "${x.t}" crosses the edge of a shape or picture: look at it`); else if (x.x0 < -2 || x.x1 > x.w + 2) console.log(`WARN   scene ${x.n}: "${x.t}" runs out of the frame (${x.x0} to ${x.x1} of ${x.w}); fine only if cropped on purpose`); for (const f of m.f) if (!f.endsWith('loaded')) console.log('WARN   font not used or not loaded:', f); } catch (e) { console.log('No picture taken:', e.message); } };
 if (cmd === 'take') { const { take } = await import('./board.mjs'); take(b, +rest[0], rest[1]).forEach(l => console.log(l)); process.exit(0); }
-if (cmd === 'styles') { const { styles } = await import('./board.mjs'), h = await styles(b); console.log('page    ', show(h)); await picture(h);
+if (cmd === 'styles') { const { styles } = await import('./board.mjs'), h = await styles(b), film = b.board ? load(path.resolve(b.dir, b.board)) : b, coats = !!b.sketch || film.type === 'logo' || rest.includes('--same-layout'); let again = 0; console.log('page    ', show(h)); if (fs.existsSync(path.join(b.dir, 'out/html')) && JSON.stringify(b.options).includes('"html"')) console.log('frames   out/html/*.jpg at full size: look at each one'); await picture(h);
   try { const { alike } = await import('./alike.mjs'), P = v => Math.round(v * 100) + ' %', nm = x => [x.a, x.b].map(i => `${i + 1} "${b.options[i].name}"`).join(' and '), all = await alike(h, h.replace(/html$/, 'png')), same = x => (x.lines > .78 && x.colour < .3) || (x.place < .1 && x.colour < .15), coat = all.filter(x => !same(x) && x.lines > .78);
+    const near = [...all].sort((p, q) => q.lines - p.lines)[0]; if (near) console.log(`compared ${b.options.length} options; the closest two are ${nm(near)}: ${P(near.lines)} of the lines in the same place (good sheets: 35 to 60 %)`);
+    if (!coats && all.some(same)) again = 1;
     for (const x of all.filter(same)) console.log(`ALIKE  ${nm(x)}: ${P(x.lines)} of the lines stand in the same place, in nearly the same colours. A person sees one option twice: draw one of them again, made in another way.`);
-    if (coat.length) console.log(`LOOK   the same drawing under other colours or surfaces: ${coat.map(x => `${x.a + 1}-${x.b + 1}`).join(', ')}. Right for a logo. For any other film change distance, light or what things are made of as well.`); } catch (e) { console.log('Not compared:', e.message); } process.exit(0); }
+    if (coat.length && !coats) { again = 1; for (const x of coat) console.log(`SAME   ${nm(x)}: ${P(x.lines)} of the lines stand in the same place. That is one drawing in two coats, not two looks. Before anybody sees the sheet, compose one of them anew: something else is largest, nearer or further, other letters, other matter (looks.md, "Two looks are two films"). Only if the person asked for the same layout: --same-layout.`); }
+    else for (const x of b.sketch ? [] : all.filter(x => !same(x) && x.lines > .62 && !coats)) console.log(`CLOSE  ${nm(x)}: ${P(x.lines)} of the lines stand in the same place. Good sheets have 35 to 60 %.`);
+    if (coat.length && coats) console.log(`LOOK   the same drawing under other colours or surfaces: ${coat.map(x => `${x.a + 1}-${x.b + 1}`).join(', ')}. Right for a logo. For any other film change distance, light or what things are made of as well.`); } catch (e) { console.log('Not compared:', e.message); } process.exit(again); }
 const { bake, stamp } = await import('./bake.mjs'), { check: look, report } = await import('./check.mjs');
 if (cmd === 'round') { /* the raw file is kept, nothing to bake */ } else b.seen = await bake([[b, b.scenes]]);
 const check = b => [...look(b), ...(b.seen || [])];
